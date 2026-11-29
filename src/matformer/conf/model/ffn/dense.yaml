@@ -1,0 +1,6 @@
+# [ablation] Baseline dense FFN — no MoE, d_ffn = 4 * d_model.
+# Total = Activated = 8D².  Base for all comparisons.
+_target_: matformer.models.components.ffn.FFN
+d_model: ${model.d_model}
+dim_feedforward: ${eval:'4 * ${model.d_model}'}
+dropout: 0.0

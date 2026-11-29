@@ -1,0 +1,21 @@
+/data
+/results
+/outputs
+/checkpoints
+/notebooks/checkpoints*
+/notebooks/trained_*
+/paper_source
+/artifacts
+/wandb
+/.venv
+/.vscode
+/checkpoints
+/kube/launch/mlflow-secret.yaml
+__pycache__/
+*.py[cod]
+*.egg-info
+/smiles-vanilla
+CLAUDE.md
+# matformer.paper runner state and job logs
+/paper_runs
+.ruff_cache/

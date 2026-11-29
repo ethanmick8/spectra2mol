@@ -1,0 +1,6 @@
+{
+  "rows": 3994,
+  "grid": "linspace(400, 3982, 1791) cm^-1, zero outside measured range",
+  "sha256_y_float64": "fbba7bc464c9d6950a5bf3fb88629b348619026abef4d92576838f84f27d18d8",
+  "source_url": "https://webbook.nist.gov/cgi/cbook.cgi?JCAMP={id}&Index=0&Type=IR"
+}

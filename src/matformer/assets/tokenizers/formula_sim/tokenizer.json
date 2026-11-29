@@ -1,0 +1,227 @@
+{
+  "version": "1.0",
+  "truncation": null,
+  "padding": null,
+  "added_tokens": [
+    {
+      "id": 0,
+      "content": "<pad>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 1,
+      "content": "<unk>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 2,
+      "content": "<bos>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 3,
+      "content": "<eos>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    }
+  ],
+  "normalizer": null,
+  "pre_tokenizer": {
+    "type": "Sequence",
+    "pretokenizers": [
+      {
+        "type": "Split",
+        "pattern": {
+          "Regex": "(\\s)"
+        },
+        "behavior": "Removed",
+        "invert": false
+      }
+    ]
+  },
+  "post_processor": {
+    "type": "TemplateProcessing",
+    "single": [
+      {
+        "SpecialToken": {
+          "id": "<bos>",
+          "type_id": 0
+        }
+      },
+      {
+        "Sequence": {
+          "id": "A",
+          "type_id": 0
+        }
+      },
+      {
+        "SpecialToken": {
+          "id": "<eos>",
+          "type_id": 0
+        }
+      }
+    ],
+    "pair": [
+      {
+        "Sequence": {
+          "id": "A",
+          "type_id": 0
+        }
+      },
+      {
+        "Sequence": {
+          "id": "B",
+          "type_id": 1
+        }
+      }
+    ],
+    "special_tokens": {
+      "<bos>": {
+        "id": "<bos>",
+        "ids": [
+          2
+        ],
+        "tokens": [
+          "<bos>"
+        ]
+      },
+      "<eos>": {
+        "id": "<eos>",
+        "ids": [
+          3
+        ],
+        "tokens": [
+          "<eos>"
+        ]
+      }
+    }
+  },
+  "decoder": null,
+  "model": {
+    "type": "WordLevel",
+    "vocab": {
+      "<pad>": 0,
+      "<unk>": 1,
+      "<bos>": 2,
+      "<eos>": 3,
+      "N": 4,
+      "O": 5,
+      "N2": 6,
+      "C9": 7,
+      "O2": 8,
+      "C10": 9,
+      "C8": 10,
+      "C7": 11,
+      "C11": 12,
+      "S": 13,
+      "N3": 14,
+      "H14": 15,
+      "H12": 16,
+      "O3": 17,
+      "C6": 18,
+      "H16": 19,
+      "H13": 20,
+      "H10": 21,
+      "H11": 22,
+      "H15": 23,
+      "H18": 24,
+      "H17": 25,
+      "H9": 26,
+      "F": 27,
+      "H8": 28,
+      "Cl": 29,
+      "H19": 30,
+      "Br": 31,
+      "H20": 32,
+      "N4": 33,
+      "C12": 34,
+      "C5": 35,
+      "H7": 36,
+      "I": 37,
+      "H21": 38,
+      "O4": 39,
+      "H6": 40,
+      "F2": 41,
+      "H22": 42,
+      "S2": 43,
+      "C4": 44,
+      "F3": 45,
+      "H5": 46,
+      "H23": 47,
+      "H24": 48,
+      "P": 49,
+      "N5": 50,
+      "H4": 51,
+      "C13": 52,
+      "O5": 53,
+      "H25": 54,
+      "Cl2": 55,
+      "C3": 56,
+      "Br2": 57,
+      "H3": 58,
+      "H26": 59,
+      "N6": 60,
+      "I2": 61,
+      "H2": 62,
+      "F4": 63,
+      "O6": 64,
+      "S3": 65,
+      "C2": 66,
+      "H27": 67,
+      "F5": 68,
+      "Cl3": 69,
+      "Br3": 70,
+      "H": 71,
+      "P2": 72,
+      "S4": 73,
+      "N7": 74,
+      "F6": 75,
+      "O7": 76,
+      "H28": 77,
+      "I3": 78,
+      "C": 79,
+      "Br4": 80,
+      "N8": 81,
+      "Cl4": 82,
+      "S5": 83,
+      "F7": 84,
+      "O8": 85,
+      "P3": 86,
+      "S6": 87,
+      "I4": 88,
+      "N9": 89,
+      "Br5": 90,
+      "N10": 91,
+      "Br6": 92,
+      "P4": 93,
+      "I5": 94,
+      "O9": 95,
+      "I6": 96,
+      "S7": 97,
+      "Cl5": 98,
+      "N11": 99,
+      "O10": 100,
+      "P5": 101,
+      "N12": 102,
+      "O11": 103,
+      "O12": 104,
+      "P6": 105
+    },
+    "unk_token": "<unk>"
+  }
+}

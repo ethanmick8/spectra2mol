@@ -1,0 +1,10 @@
+# Fixed step budget (trainer.max_epochs x steps/epoch): warm-up to max_lr, cosine anneal.
+# Use for equal-budget comparisons (e.g. augmentation 0 vs 6 at equal optimiser steps);
+# disable EarlyStopping there so every run receives the same budget.
+_target_: torch.optim.lr_scheduler.OneCycleLR
+_partial_: True
+max_lr: 5.e-4
+pct_start: 0.3
+anneal_strategy: cos
+div_factor: 25
+final_div_factor: 1000

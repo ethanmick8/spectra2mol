@@ -1,0 +1,33 @@
+defaults:
+  - base
+
+_target_: matformer.data_modules.base.SmilesDataModule
+
+#patch_size: 27
+spectrum_mode: "continuous"
+#spectrum_mode: "ma_standardized"
+#spectrum_mode: "wu_normalized"
+truncated_length: ${eval:'${data.spectra_length} // ${data.patch_size} * ${data.patch_size}'}
+
+# Experimental-data overrides
+data_path: ${paths.ir_exp_data_high_res}
+batch_size: 64 #128 # 16
+test_verbosity: 1
+
+formula_tokenizer_path: ${paths.formula_tokenizer_exp}
+formula_vocab_size: 65 #106
+# Set true when using FormulaRegressionHead or IsomerContrastiveHead (atom count mode).
+# Bypasses formula tokenizer — batch[2] becomes [B, 10] H,C,O,N,S,P,F,Cl,Br,I counts.
+# Incompatible with FormulaAlignmentHead / formula_encoder / formula_decoder.
+formula_as_counts: False
+compute_fg_labels: True
+
+augmentations: ['smiles']
+n_smiles_augments: 6
+#augmentations: ['targeted_smiles', 'targeted_horiz_shift'] #['horiz_shift', 'smiles', 'targeted_horiz_shift', 'targeted_smiles']
+#targeted_aug_mode: brics # fg, brics, both
+#targeted_aug_max_augments: 6
+#targeted_aug_target_percentile: 0.5
+
+use_cache: false
+split_manifest: ${paths.splits}/nist_random.parquet # or nist_scaffold.parquet

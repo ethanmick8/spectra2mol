@@ -1,0 +1,4 @@
+# @package _global_
+# Screen budget: pretrain on 15% of the IBM-MD training split (test: 8 batches = 2,048 molecules)
+data:
+  train_fraction: 0.15

@@ -1,0 +1,9 @@
+# @package _global_
+# Full IBM-MD test (31,679 molecules, beam 10) of a pretrained checkpoint (run_id= or ckpt_path=)
+defaults:
+  - override /data: ibm_md
+
+mode: test
+analysis_level: core
+model:
+  testing_sample_num: 10

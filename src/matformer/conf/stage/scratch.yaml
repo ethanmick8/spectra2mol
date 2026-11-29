@@ -1,0 +1,7 @@
+# @package _global_
+# NIST training from random initialisation (no IBM-MD pretraining)
+defaults:
+  - override /data: nist
+
+mode: train
+analysis_level: core

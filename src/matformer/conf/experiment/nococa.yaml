@@ -1,0 +1,15 @@
+# @package _global_
+# Full model without the contrastive term (lambda = 0, cross-entropy only)
+defaults:
+  - override /model: transformer_vit
+  - override /model/ffn@model.decoder_layer.feed_forward: dense_moe_losn
+  - override /model/loss@model.loss_strategy: ce
+
+model:
+  encoder_depth: 6
+  encoder_fusion:
+    method: choquet_id
+  decoder_layer:
+    feed_forward:                   # dense MoE: 8 experts x D/2, all active, induced LOSN
+      gate_scale: false
+      l2_rank: true

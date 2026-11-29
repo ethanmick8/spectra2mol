@@ -1,0 +1,2950 @@
+{
+ "pre:dense_fusion:s1": {
+  "status": "done",
+  "tries": 1,
+  "started": 1794439784.3197768,
+  "submission": "raysubmit_EMZz9gFMmpxpveLg",
+  "lost": 1,
+  "run_id": "kj2pta5u",
+  "tops": {
+   "Top_1": 0.35156,
+   "Top_10": 0.66309,
+   "Top_5": 0.57861
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=78, best_value=0.3310546875, epochs_trained=89, global_steps=198292, final_lr=1e-06, lr_reductions=9, fit_minutes=1256.0068098743757, best_loss_epoch=55, best_loss=0.22707104682922363",
+  "finished": 1794515585.6114748
+ },
+ "ibm:dense_fusion:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_zzaeKmiyvCbsjNGz",
+  "started": 1794515586.3814056,
+  "run_id": "kj2pta5u",
+  "tops": {
+   "Top_1": 0.34629,
+   "Top_10": 0.65564,
+   "Top_5": 0.5807
+  },
+  "convergence": null,
+  "finished": 1794517034.8370223
+ },
+ "nist:dense_fusion:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_Ldz2qcsQzvvEZTMe",
+  "started": 1794517035.566066,
+  "run_id": "xdvfcn0h",
+  "tops": {
+   "Top_1": 0.4433,
+   "Top_10": 0.7732,
+   "Top_5": 0.69588
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=34, best_value=0.4215938448905945, epochs_trained=45, global_steps=15345, final_lr=1e-06, lr_reductions=9, fit_minutes=38.75180900096893, best_loss_epoch=7, best_loss=0.4085588753223419",
+  "finished": 1794519571.9184403
+ },
+ "pre:full:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_m3jQTFMF5dJgfi3E",
+  "started": 1794439784.5268872,
+  "lost": 1,
+  "run_id": "2hfmou36",
+  "tops": {
+   "Top_1": 0.34277,
+   "Top_10": 0.64014,
+   "Top_5": 0.56592
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=75, best_value=0.322998046875, epochs_trained=86, global_steps=191608, final_lr=7.8125e-06, lr_reductions=6, fit_minutes=1476.7306401610374, best_loss_epoch=64, best_loss=0.23026417195796967",
+  "finished": 1794528770.7931085
+ },
+ "ibm:full:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_3P7vzA4wBgkTVTfb",
+  "started": 1794528771.5147548,
+  "run_id": "2hfmou36",
+  "tops": {
+   "Top_1": 0.33669,
+   "Top_10": 0.64282,
+   "Top_5": 0.56507
+  },
+  "convergence": null,
+  "finished": 1794530219.935998
+ },
+ "nist:full:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_MdeEv82ewgd89c5U",
+  "started": 1794530220.6657226,
+  "run_id": "4gl8zrxh",
+  "tops": {
+   "Top_1": 0.44072,
+   "Top_10": 0.77577,
+   "Top_5": 0.70876
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=17, best_value=0.3958868980407715, epochs_trained=28, global_steps=9548, final_lr=1.5625e-05, lr_reductions=5, fit_minutes=29.8987261335055, best_loss_epoch=4, best_loss=0.41550910472869873",
+  "finished": 1794532153.7710922
+ },
+ "nist_noaug:full:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_7sdrMaw5NJv6a3Ty",
+  "started": 1794532154.5136662,
+  "run_id": "v48owduy",
+  "tops": {
+   "Top_1": 0.28093,
+   "Top_10": 0.62371,
+   "Top_5": 0.52835
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=28, best_value=0.3084833025932312, epochs_trained=39, global_steps=1911, final_lr=3.90625e-06, lr_reductions=7, fit_minutes=9.323067784309387, best_loss_epoch=10, best_loss=0.37315136194229126",
+  "finished": 1794532879.1115236
+ },
+ "nist_scaffold:full:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_FZfw9mVp6at2PdgV",
+  "started": 1794532879.856743,
+  "run_id": "5pdbevgu",
+  "tops": {
+   "Top_1": 0.0,
+   "Top_10": 0.04156,
+   "Top_5": 0.03377
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=7, best_value=0.013333333656191826, epochs_trained=18, global_steps=6174, final_lr=3.125e-05, lr_reductions=4, fit_minutes=18.998418633143107, best_loss_epoch=0, best_loss=0.9375982284545898",
+  "finished": 1794534208.7867925
+ },
+ "pre:dense:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_CH2Lh8UmQqRVimfZ",
+  "started": 1794444013.0388896,
+  "run_id": "s1voabrw",
+  "tops": {
+   "Top_1": 0.31934,
+   "Top_10": 0.62793,
+   "Top_5": 0.55371
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=76, best_value=0.297607421875, epochs_trained=87, global_steps=193836, final_lr=1.953125e-06, lr_reductions=8, fit_minutes=992.2857280015945, best_loss_epoch=55, best_loss=0.23724199831485748",
+  "finished": 1794503948.1312814
+ },
+ "ibm:dense:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_KVYVXx9GdR5xNLn6",
+  "started": 1794503948.4960911,
+  "run_id": "s1voabrw",
+  "tops": {
+   "Top_1": 0.3127,
+   "Top_10": 0.62903,
+   "Top_5": 0.54958
+  },
+  "convergence": null,
+  "finished": 1794505517.9894989
+ },
+ "nist:dense:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_xPeVY7Z4ZaqvBPnb",
+  "started": 1794505518.364405,
+  "run_id": "vtdts8ke",
+  "tops": {
+   "Top_1": 0.36856,
+   "Top_10": 0.73711,
+   "Top_5": 0.66753
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=33, best_value=0.36503857374191284, epochs_trained=44, global_steps=15004, final_lr=1e-06, lr_reductions=9, fit_minutes=35.007327270507815, best_loss_epoch=3, best_loss=0.4297714829444885",
+  "finished": 1794507813.8159223
+ },
+ "nist_scaffold:dense:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_be7ihTNTNtk8qYax",
+  "started": 1794507814.1821709,
+  "run_id": "l0ape32x",
+  "tops": {
+   "Top_1": 0.01039,
+   "Top_10": 0.03377,
+   "Top_5": 0.02338
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=5, best_value=0.005333333276212215, epochs_trained=16, global_steps=5488, final_lr=6.25e-05, lr_reductions=3, fit_minutes=11.859902528921763, best_loss_epoch=0, best_loss=0.9625905752182007",
+  "finished": 1794508660.0198948
+ },
+ "pre:nofusion:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_nfhACu2GbJXSLsHy",
+  "started": 1794508660.441232,
+  "run_id": "ow78qcff",
+  "tops": {
+   "Top_1": 0.28516,
+   "Top_10": 0.60889,
+   "Top_5": 0.52637
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=72, best_value=0.273193359375, epochs_trained=83, global_steps=184924, final_lr=7.8125e-06, lr_reductions=6, fit_minutes=1033.1646833380064, best_loss_epoch=59, best_loss=0.24334263801574707",
+  "finished": 1794570938.1619275
+ },
+ "ibm:nofusion:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_fGmJTL3VuA9hEH17",
+  "started": 1794570938.9186575,
+  "run_id": "ow78qcff",
+  "tops": {
+   "Top_1": 0.29553,
+   "Top_10": 0.60999,
+   "Top_5": 0.53057
+  },
+  "convergence": null,
+  "finished": 1794572628.8813004
+ },
+ "nist:nofusion:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_ew9XMZN88MGNzt8C",
+  "started": 1794572629.6465771,
+  "run_id": "ms1ho1dj",
+  "tops": {
+   "Top_1": 0.33763,
+   "Top_10": 0.69588,
+   "Top_5": 0.61598
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=14, best_value=0.331619530916214, epochs_trained=25, global_steps=8525, final_lr=1.5625e-05, lr_reductions=5, fit_minutes=24.611150189240774, best_loss_epoch=3, best_loss=0.4295346736907959",
+  "finished": 1794574320.6034524
+ },
+ "pre:nococa:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_V6cDBW9zK5AJj9e6",
+  "started": 1794541098.7199678,
+  "last_error": "ray.exceptions.OutOfMemoryError: Task was killed due to the node running low on memory.",
+  "ooms": 1,
+  "run_id": "chp1ew7z",
+  "tops": {
+   "Top_1": 0.38965,
+   "Top_10": 0.67822,
+   "Top_5": 0.61426
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=72, best_value=0.386474609375, epochs_trained=83, global_steps=184924, final_lr=1e-06, lr_reductions=9, fit_minutes=1144.2568466623625, best_loss_epoch=35, best_loss=0.21847456693649292",
+  "finished": 1794610066.1349561
+ },
+ "ibm:nococa:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_67xAH5HJ3SCheUmr",
+  "started": 1794610066.8599846,
+  "run_id": "chp1ew7z",
+  "tops": {
+   "Top_1": 0.3877,
+   "Top_10": 0.68781,
+   "Top_5": 0.61662
+  },
+  "convergence": null,
+  "finished": 1794611756.7900503
+ },
+ "nist:nococa:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_b4M4fg2uVaX3kBN4",
+  "started": 1794611757.5192595,
+  "run_id": "41zkmyfy",
+  "tops": {
+   "Top_1": 0.41495,
+   "Top_10": 0.72938,
+   "Top_5": 0.6701
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=26, best_value=0.45501285791397095, epochs_trained=37, global_steps=12617, final_lr=1.953125e-06, lr_reductions=8, fit_minutes=24.711767760912576, best_loss_epoch=3, best_loss=0.4230593144893646",
+  "finished": 1794613448.1152427
+ },
+ "pre:full_formula:s1": {
+  "status": "done",
+  "tries": 1,
+  "gen": 3,
+  "note": "11-19: rerun with contrastive weight 0.1 (fixed padding mask)",
+  "submission": "raysubmit_q9pyqyUbtuqRdAhT",
+  "started": 1795105173.6593754,
+  "pool": "b",
+  "run_id": "r9a8a907",
+  "tops": {
+   "Top_1": 0.47314,
+   "Top_10": 0.77734,
+   "Top_5": 0.7168
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=49, best_value=0.46875, epochs_trained=60, global_steps=133680, final_lr=3.90625e-06, lr_reductions=7, fit_minutes=1406.5873652378718, best_loss_epoch=32, best_loss=0.14926481246948242",
+  "finished": 1795189831.5125685
+ },
+ "ibm:full_formula:s1": {
+  "status": "done",
+  "tries": 1,
+  "gen": 0,
+  "note": "11-19: rerun with contrastive weight 0.1 (fixed padding mask)",
+  "submission": "raysubmit_phYmJjKfLCjfpzvM",
+  "started": 1795189833.4896367,
+  "pool": "b",
+  "run_id": "r9a8a907",
+  "tops": {
+   "Top_1": 0.50298,
+   "Top_10": 0.80618,
+   "Top_5": 0.74532
+  },
+  "convergence": null,
+  "finished": 1795191411.8606577
+ },
+ "nist:full_formula:s1": {
+  "status": "done",
+  "tries": 1,
+  "gen": 0,
+  "note": "11-19: rerun with contrastive weight 0.1 (fixed padding mask) | 11-20: length-16 run; rerun at 12 submitted manually as rev_*_s1_nist_fl12",
+  "submission": "raysubmit_y1Ape6UjiKTFr5es",
+  "started": 1795191413.9413404,
+  "pool": "b",
+  "run_id": "fih0hadb",
+  "tops": {
+   "Top_1": 0.58247,
+   "Top_10": 0.89175,
+   "Top_5": 0.83505
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=12, best_value=0.5244215726852417, epochs_trained=23, global_steps=7843, final_lr=6.25e-05, lr_reductions=3, fit_minutes=36.18651573657989, best_loss_epoch=7, best_loss=0.3213854730129242",
+  "finished": 1795193725.2548733
+ },
+ "pre:dense_formula:s1": {
+  "status": "done",
+  "tries": 1,
+  "gen": 3,
+  "note": "11-19: rerun with contrastive weight 0.1 (fixed padding mask)",
+  "submission": "raysubmit_bVQ625w6ATDEpF4K",
+  "started": 1795105174.5490983,
+  "pool": "b",
+  "run_id": "r188fdd7",
+  "tops": {
+   "Top_1": 0.51709,
+   "Top_10": 0.82324,
+   "Top_5": 0.77197
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=45, best_value=0.5146484375, epochs_trained=56, global_steps=124768, final_lr=1.5625e-05, lr_reductions=5, fit_minutes=757.3679059346517, best_loss_epoch=36, best_loss=0.1305321902036667",
+  "finished": 1795151048.4395258
+ },
+ "ibm:dense_formula:s1": {
+  "status": "done",
+  "tries": 1,
+  "gen": 0,
+  "note": "11-19: rerun with contrastive weight 0.1 (fixed padding mask)",
+  "submission": "raysubmit_zQAiS4W8qrh6uayA",
+  "started": 1795151051.3320565,
+  "pool": "b",
+  "run_id": "r188fdd7",
+  "tops": {
+   "Top_1": 0.54519,
+   "Top_10": 0.84037,
+   "Top_5": 0.78715
+  },
+  "convergence": null,
+  "finished": 1795152664.1067076
+ },
+ "nist:dense_formula:s1": {
+  "status": "done",
+  "tries": 1,
+  "gen": 0,
+  "note": "11-19: rerun with contrastive weight 0.1 (fixed padding mask) | 11-20: length-16 run; rerun at 12 submitted manually as rev_*_s1_nist_fl12",
+  "submission": "raysubmit_9EQCFZE9YSYBtiUH",
+  "started": 1795152666.3856947,
+  "pool": "b",
+  "run_id": "95ejv7u4",
+  "tops": {
+   "Top_1": 0.5799,
+   "Top_10": 0.85052,
+   "Top_5": 0.80155
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=19, best_value=0.5218508839607239, epochs_trained=30, global_steps=10230, final_lr=1.5625e-05, lr_reductions=5, fit_minutes=28.41934649149577, best_loss_epoch=6, best_loss=0.31274715065956116",
+  "finished": 1795154497.7361007
+ },
+ "pre:fu_mean:s1": {
+  "status": "done",
+  "tries": 2,
+  "submission": "raysubmit_m1BBe4SyVu21QMmK",
+  "started": 1795029980.693231,
+  "pool": "a",
+  "last_error": "\u001b[36m(execute_workflow pid=9894)\u001b[0m OSError: [Errno 122] Disk quota exceeded",
+  "gen": 1,
+  "run_id": "r4a2bd57",
+  "tops": {
+   "Top_1": 0.32324,
+   "Top_10": 0.61328,
+   "Top_5": 0.52588
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=66, best_value=0.287841796875, epochs_trained=77, global_steps=171556, final_lr=3.90625e-06, lr_reductions=7, fit_minutes=1172.9353275378546, best_loss_epoch=53, best_loss=0.2363954782485962",
+  "finished": 1795100715.7732234
+ },
+ "ibm:fu_mean:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_AXk2PbsGwig5RDaM",
+  "started": 1795100717.764515,
+  "pool": "a",
+  "run_id": "r4a2bd57",
+  "tops": {
+   "Top_1": 0.31456,
+   "Top_10": 0.6253,
+   "Top_5": 0.54696
+  },
+  "convergence": null,
+  "finished": 1795102417.375639
+ },
+ "nist:fu_mean:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_8DVLU7XdkJTLUSdi",
+  "started": 1795102419.4827151,
+  "pool": "a",
+  "run_id": "3cvctzfb",
+  "tops": {
+   "Top_1": 0.40979,
+   "Top_10": 0.76546,
+   "Top_5": 0.67784
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=33, best_value=0.38817480206489563, epochs_trained=44, global_steps=15004, final_lr=1e-06, lr_reductions=9, fit_minutes=53.05817010402679, best_loss_epoch=6, best_loss=0.4321959316730499",
+  "finished": 1795105789.6495907
+ },
+ "pre:fu_gate:s1": {
+  "status": "done",
+  "tries": 2,
+  "submission": "raysubmit_YE2h2q1xW5QWqVZ4",
+  "started": 1795030105.7285914,
+  "pool": "a",
+  "last_error": "\u001b[36m(execute_workflow pid=10946)\u001b[0m OSError: [Errno 122] Disk quota exceeded",
+  "gen": 1,
+  "run_id": "r9f11ce7",
+  "tops": {
+   "Top_1": 0.32324,
+   "Top_10": 0.64404,
+   "Top_5": 0.55859
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=83, best_value=0.314697265625, epochs_trained=94, global_steps=209432, final_lr=1e-06, lr_reductions=9, fit_minutes=1450.9780417323113, best_loss_epoch=56, best_loss=0.23152737319469452",
+  "finished": 1795117620.024051
+ },
+ "ibm:fu_gate:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_3U4UCLT4cM1yFEYe",
+  "started": 1795117622.6705625,
+  "pool": "a",
+  "run_id": "r9f11ce7",
+  "tops": {
+   "Top_1": 0.33132,
+   "Top_10": 0.6397,
+   "Top_5": 0.56334
+  },
+  "convergence": null,
+  "finished": 1795119338.3154023
+ },
+ "nist:fu_gate:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_Y2SVhxk8E6dPrdUM",
+  "started": 1795119341.0334466,
+  "pool": "a",
+  "run_id": "znuqo8ls",
+  "tops": {
+   "Top_1": 0.39175,
+   "Top_10": 0.73711,
+   "Top_5": 0.68814
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=33, best_value=0.42930591106414795, epochs_trained=44, global_steps=15004, final_lr=1e-06, lr_reductions=9, fit_minutes=48.2951956431071, best_loss_epoch=6, best_loss=0.42258647084236145",
+  "finished": 1795122441.2364912
+ },
+ "pre:fu_losn:s1": {
+  "status": "held",
+  "tries": 0,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens)"
+ },
+ "ibm:fu_losn:s1": {
+  "status": "held",
+  "tries": 0,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens)"
+ },
+ "nist:fu_losn:s1": {
+  "status": "held",
+  "tries": 0,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens)"
+ },
+ "pre:fu_additive:s1": {
+  "status": "held",
+  "tries": 0,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens)"
+ },
+ "ibm:fu_additive:s1": {
+  "status": "held",
+  "tries": 0,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens)"
+ },
+ "nist:fu_additive:s1": {
+  "status": "held",
+  "tries": 0,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens)"
+ },
+ "scratch:full:s1": {
+  "status": "done",
+  "tries": 1,
+  "started": 1794433852.7652726,
+  "submission": "raysubmit_xzM46c2p4dszzVZm",
+  "run_id": "yyvztmzb",
+  "tops": {
+   "Top_1": 0.27062,
+   "Top_10": 0.59794,
+   "Top_5": 0.53608
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=41, best_value=0.26221078634262085, epochs_trained=52, global_steps=17732, final_lr=3.90625e-06, lr_reductions=7, fit_minutes=45.35107751687368, best_loss_epoch=24, best_loss=0.5211901068687439",
+  "finished": 1794436786.3281054
+ },
+ "pre:dense_fusion:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_BLEmu4vafadKisBV",
+  "started": 1794679269.9861994,
+  "last_error": "\u001b[33m(raylet, ip=10.244.135.61)\u001b[0m OSError: Failed to download runtime_env file package gcs://_ray_pkg_acab402783c41a36.zip from the GCS to the Ray worker node. The package may have prematurely been ",
+  "lost": 2,
+  "run_id": "h2ts6t52",
+  "tops": {
+   "Top_1": 0.34473,
+   "Top_10": 0.64844,
+   "Top_5": 0.56836
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=73, best_value=0.336181640625, epochs_trained=84, global_steps=187152, final_lr=1.953125e-06, lr_reductions=8, fit_minutes=820.8411187291146, best_loss_epoch=58, best_loss=0.2239156812429428",
+  "finished": 1794728815.8950722
+ },
+ "ibm:dense_fusion:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_LaP3NzwpZ6vWAUNS",
+  "started": 1794728816.9835665,
+  "run_id": "h2ts6t52",
+  "tops": {
+   "Top_1": 0.3442,
+   "Top_10": 0.65554,
+   "Top_5": 0.58105
+  },
+  "convergence": null,
+  "finished": 1794730511.698753
+ },
+ "nist:dense_fusion:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_jrmhwrZU1jE6kJ36",
+  "started": 1794730512.789997,
+  "run_id": "i0s6rzsu",
+  "tops": {
+   "Top_1": 0.46134,
+   "Top_10": 0.75,
+   "Top_5": 0.6933
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=21, best_value=0.41388174891471863, epochs_trained=32, global_steps=10912, final_lr=7.8125e-06, lr_reductions=6, fit_minutes=21.045993642012277, best_loss_epoch=3, best_loss=0.4240066707134247",
+  "finished": 1794731966.6028843
+ },
+ "pre:full:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_JbaTsX312vFiHiwe",
+  "started": 1794731967.6990905,
+  "run_id": "w8sq0rpm",
+  "tops": {
+   "Top_1": 0.33057,
+   "Top_10": 0.64502,
+   "Top_5": 0.56592
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=69, best_value=0.310791015625, epochs_trained=80, global_steps=178240, final_lr=1.953125e-06, lr_reductions=8, fit_minutes=1143.011983303229, best_loss_epoch=51, best_loss=0.22480100393295288",
+  "finished": 1794800795.7407591
+ },
+ "ibm:full:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_Ng9hFyBev365ajce",
+  "started": 1794800797.532598,
+  "run_id": "w8sq0rpm",
+  "tops": {
+   "Top_1": 0.33445,
+   "Top_10": 0.64383,
+   "Top_5": 0.56754
+  },
+  "convergence": null,
+  "finished": 1794802385.0632043
+ },
+ "nist:full:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_naWHXaTcdjvPQwhm",
+  "started": 1794801781.1858075,
+  "run_id": "xmikgwc0",
+  "tops": {
+   "Top_1": 0.45103,
+   "Top_10": 0.75773,
+   "Top_5": 0.6933
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=36, best_value=0.4498714506626129, epochs_trained=47, global_steps=16027, final_lr=1e-06, lr_reductions=9, fit_minutes=40.045517853895824, best_loss_epoch=9, best_loss=0.40477612614631653",
+  "finished": 1794804321.3273032
+ },
+ "nist_noaug:full:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_t3fyBpf2VaASFDMP",
+  "started": 1794802385.8930671,
+  "run_id": "6leqyljr",
+  "tops": {
+   "Top_1": 0.29639,
+   "Top_10": 0.60052,
+   "Top_5": 0.50773
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=29, best_value=0.3084833025932312, epochs_trained=40, global_steps=1960, final_lr=3.90625e-06, lr_reductions=7, fit_minutes=8.588222086429596, best_loss_epoch=9, best_loss=0.35884004831314087",
+  "finished": 1794802990.4456015
+ },
+ "nist_scaffold:full:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_WupknLtyHC4AHgfv",
+  "started": 1794802990.996349,
+  "run_id": "n5jqa9rs",
+  "tops": {
+   "Top_1": 0.00519,
+   "Top_10": 0.03117,
+   "Top_5": 0.02078
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=10, best_value=0.013333333656191826, epochs_trained=21, global_steps=7203, final_lr=3.125e-05, lr_reductions=4, fit_minutes=19.68921678463618, best_loss_epoch=0, best_loss=0.9740583300590515",
+  "finished": 1794804322.48064
+ },
+ "pre:dense:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_zULu5KXDYG5cBxTQ",
+  "started": 1794753645.5912983,
+  "run_id": "rcfs4519",
+  "tops": {
+   "Top_1": 0.29199,
+   "Top_10": 0.60742,
+   "Top_5": 0.53076
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=70, best_value=0.276123046875, epochs_trained=81, global_steps=180468, final_lr=3.90625e-06, lr_reductions=7, fit_minutes=798.0507909854254, best_loss_epoch=53, best_loss=0.2456483691930771",
+  "finished": 1794801780.6364062
+ },
+ "ibm:dense:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_EQSzEDt9mzphKctE",
+  "started": 1794804323.3152666,
+  "run_id": "rcfs4519",
+  "tops": {
+   "Top_1": 0.29158,
+   "Top_10": 0.60453,
+   "Top_5": 0.52401
+  },
+  "convergence": null,
+  "finished": 1794805774.6226807
+ },
+ "nist:dense:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_jbxJJhk8Tk237rD9",
+  "started": 1794805653.980227,
+  "run_id": "g02jq5x1",
+  "tops": {
+   "Top_1": 0.33247,
+   "Top_10": 0.74227,
+   "Top_5": 0.66753
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=20, best_value=0.331619530916214, epochs_trained=31, global_steps=10571, final_lr=1.5625e-05, lr_reductions=5, fit_minutes=18.045992048581443, best_loss_epoch=6, best_loss=0.4226870536804199",
+  "finished": 1794806865.0573878
+ },
+ "nist_scaffold:dense:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_auwq8X6eZgBWBXJy",
+  "started": 1794805775.4445405,
+  "run_id": "5168vy4g",
+  "tops": {
+   "Top_1": 0.00519,
+   "Top_10": 0.03636,
+   "Top_5": 0.01818
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=5, best_value=0.013333333656191826, epochs_trained=16, global_steps=5488, final_lr=6.25e-05, lr_reductions=3, fit_minutes=10.134722316265107, best_loss_epoch=0, best_loss=0.9268958568572998",
+  "finished": 1794806500.9925826
+ },
+ "pre:nofusion:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_jpk3ieiNbwGrj5J5",
+  "started": 1794857577.5857987,
+  "last_error": "ray.exceptions.OutOfMemoryError: Task was killed due to the node running low on memory.",
+  "ooms": 0,
+  "run_id": "rafe4750",
+  "tops": {
+   "Top_1": 0.28076,
+   "Top_10": 0.59277,
+   "Top_5": 0.49902
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=73, best_value=0.269287109375, epochs_trained=84, global_steps=187152, final_lr=1.953125e-06, lr_reductions=8, fit_minutes=1058.1340143362681, best_loss_epoch=58, best_loss=0.24804969131946564",
+  "finished": 1794921408.6922283
+ },
+ "ibm:nofusion:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_g9sqSRNMXwpQi5w2",
+  "started": 1794921409.5164046,
+  "run_id": "rafe4750",
+  "tops": {
+   "Top_1": 0.2806,
+   "Top_10": 0.59131,
+   "Top_5": 0.51081
+  },
+  "convergence": null,
+  "finished": 1794922979.9844494
+ },
+ "nist:nofusion:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_D7X4eDtMNiPDwS9M",
+  "started": 1794922980.8560944,
+  "run_id": "495zlnhq",
+  "tops": {
+   "Top_1": 0.31701,
+   "Top_10": 0.68041,
+   "Top_5": 0.61856
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=15, best_value=0.3341902196407318, epochs_trained=26, global_steps=8866, final_lr=1.5625e-05, lr_reductions=5, fit_minutes=24.106891985734304, best_loss_epoch=4, best_loss=0.4424799680709839",
+  "finished": 1794924551.9964862
+ },
+ "pre:nococa:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_QvCxzYzWvZyKefz9",
+  "started": 1794857577.8698852,
+  "run_id": "rc87adcb",
+  "tops": {
+   "Top_1": 0.39795,
+   "Top_10": 0.69727,
+   "Top_5": 0.61084
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=54, best_value=0.372314453125, epochs_trained=65, global_steps=144820, final_lr=1.953125e-06, lr_reductions=8, fit_minutes=832.0844077666601, best_loss_epoch=31, best_loss=0.21522442996501923",
+  "finished": 1794907853.937542
+ },
+ "ibm:nococa:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_5EEWPSjKm3Lqi1Ge",
+  "started": 1794907854.490349,
+  "run_id": "rc87adcb",
+  "tops": {
+   "Top_1": 0.3854,
+   "Top_10": 0.68973,
+   "Top_5": 0.61678
+  },
+  "convergence": null,
+  "finished": 1794909425.2007744
+ },
+ "nist:nococa:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_cUuQcCeiqHTbTtap",
+  "started": 1794909425.7521052,
+  "run_id": "mbjke5x2",
+  "tops": {
+   "Top_1": 0.42784,
+   "Top_10": 0.76289,
+   "Top_5": 0.69845
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=13, best_value=0.40102827548980713, epochs_trained=24, global_steps=8184, final_lr=3.125e-05, lr_reductions=4, fit_minutes=18.873911233743033, best_loss_epoch=3, best_loss=0.4491053819656372",
+  "finished": 1794910755.4631085
+ },
+ "pre:full_formula:s2": {
+  "status": "done",
+  "tries": 1,
+  "gen": 3,
+  "note": "11-19: rerun with contrastive weight 0.1 (fixed padding mask)",
+  "submission": "raysubmit_XzMKyz43Fkp2PmxQ",
+  "started": 1795105175.4381108,
+  "pool": "b",
+  "run_id": "r0c1c973",
+  "tops": {
+   "Top_1": 0.49951,
+   "Top_10": 0.80273,
+   "Top_5": 0.75781
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=61, best_value=0.489013671875, epochs_trained=72, global_steps=160416, final_lr=1e-06, lr_reductions=9, fit_minutes=1651.878083284696, best_loss_epoch=34, best_loss=0.13855479657649994",
+  "finished": 1795204528.144902
+ },
+ "ibm:full_formula:s2": {
+  "status": "done",
+  "tries": 1,
+  "gen": 0,
+  "note": "11-19: rerun with contrastive weight 0.1 (fixed padding mask)",
+  "submission": "raysubmit_WKY7PMrvwgMR121K",
+  "started": 1795204529.870665,
+  "pool": "b",
+  "run_id": "r0c1c973",
+  "tops": {
+   "Top_1": 0.52593,
+   "Top_10": 0.8231,
+   "Top_5": 0.7677
+  },
+  "convergence": null,
+  "finished": 1795206112.1110756
+ },
+ "nist:full_formula:s2": {
+  "status": "done",
+  "tries": 1,
+  "gen": 0,
+  "note": "11-19: rerun with contrastive weight 0.1 (fixed padding mask)",
+  "submission": "raysubmit_t7nVe533mRQGtizH",
+  "started": 1795204530.7857964,
+  "pool": "b",
+  "run_id": "zr95b4sz",
+  "tops": {
+   "Top_1": 0.61082,
+   "Top_10": 0.88918,
+   "Top_5": 0.87113
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=17, best_value=0.5835475325584412, epochs_trained=28, global_steps=9548, final_lr=1.5625e-05, lr_reductions=5, fit_minutes=33.39192796945572, best_loss_epoch=5, best_loss=0.28439345955848694",
+  "finished": 1795206723.4312813
+ },
+ "pre:dense_formula:s2": {
+  "status": "done",
+  "tries": 1,
+  "gen": 6,
+  "note": "11-19: rerun with contrastive weight 0.1 (fixed padding mask)",
+  "submission": "raysubmit_FUUagA7Qjb2uteTd",
+  "started": 1795105176.330778,
+  "pool": "b",
+  "run_id": "raece02a",
+  "tops": {
+   "Top_1": 0.52051,
+   "Top_10": 0.81738,
+   "Top_5": 0.7666
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=56, best_value=0.515625, epochs_trained=67, global_steps=149276, final_lr=3.90625e-06, lr_reductions=7, fit_minutes=896.664427347978, best_loss_epoch=38, best_loss=0.1310718059539795",
+  "finished": 1795159271.641315
+ },
+ "ibm:dense_formula:s2": {
+  "status": "done",
+  "tries": 1,
+  "gen": 0,
+  "note": "11-19: rerun with contrastive weight 0.1 (fixed padding mask)",
+  "submission": "raysubmit_1C8YqYAZYKuuAeFY",
+  "started": 1795159273.4261055,
+  "pool": "b",
+  "run_id": "raece02a",
+  "tops": {
+   "Top_1": 0.54683,
+   "Top_10": 0.83863,
+   "Top_5": 0.78765
+  },
+  "convergence": null,
+  "finished": 1795160883.4025497
+ },
+ "nist:dense_formula:s2": {
+  "status": "done",
+  "tries": 1,
+  "note": "11-20: rerun with data.max_formula_len=12 (pretrain padding); length-16 run iigtvzbf tops {'Top_1': 0.60309, 'Top_10': 0.88144, 'Top_5': 0.83505}",
+  "submission": "raysubmit_egpH8MrG2BGJwgvt",
+  "started": 1795195656.7987266,
+  "pool": "b",
+  "run_id": "gsn4pcvd",
+  "tops": {
+   "Top_1": 0.62887,
+   "Top_10": 0.89433,
+   "Top_5": 0.87113
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=11, best_value=0.5835475325584412, epochs_trained=22, global_steps=7502, final_lr=3.125e-05, lr_reductions=4, fit_minutes=20.810100507736205, best_loss_epoch=8, best_loss=0.29042795300483704",
+  "finished": 1795197357.6332881
+ },
+ "pre:fu_mean:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_Wuj11CaDVxQcE4sz",
+  "started": 1795089634.662525,
+  "pool": "a",
+  "run_id": "rb53cbb5",
+  "tops": {
+   "Top_1": 0.354,
+   "Top_10": 0.65771,
+   "Top_5": 0.59033
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=97, best_value=0.337890625, epochs_trained=108, global_steps=240624, final_lr=1e-06, lr_reductions=9, fit_minutes=1168.6003059546154, best_loss_epoch=71, best_loss=0.22284771502017975",
+  "finished": 1795160027.8638535
+ },
+ "ibm:fu_mean:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_PKjQVHKunVy5Ukza",
+  "started": 1795160029.32426,
+  "pool": "a",
+  "run_id": "rb53cbb5",
+  "tops": {
+   "Top_1": 0.35686,
+   "Top_10": 0.6612,
+   "Top_5": 0.58613
+  },
+  "convergence": null,
+  "finished": 1795161495.8777115
+ },
+ "nist:fu_mean:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_PdmG2ymdLctu7W3z",
+  "started": 1795160030.215015,
+  "pool": "a",
+  "run_id": "l6povpsg",
+  "tops": {
+   "Top_1": 0.43041,
+   "Top_10": 0.74485,
+   "Top_5": 0.70361
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=19, best_value=0.4113110601902008, epochs_trained=30, global_steps=10230, final_lr=7.8125e-06, lr_reductions=6, fit_minutes=13.53796401421229, best_loss_epoch=3, best_loss=0.4060819149017334",
+  "finished": 1795161008.4260833
+ },
+ "pre:fu_gate:s2": {
+  "status": "done",
+  "tries": 1,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens); 11-21: released after screens finished",
+  "submission": "raysubmit_WPLZxUhS92JhUcCX",
+  "started": 1795287759.348023,
+  "pool": "b",
+  "run_id": "r5bfa4fc",
+  "tops": {
+   "Top_1": 0.36426,
+   "Top_10": 0.66064,
+   "Top_5": 0.59424
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=84, best_value=0.349609375, epochs_trained=95, global_steps=211660, final_lr=1e-06, lr_reductions=9, fit_minutes=1192.0407499631247, best_loss_epoch=56, best_loss=0.22036655247211456",
+  "finished": 1795359577.4279575
+ },
+ "ibm:fu_gate:s2": {
+  "status": "done",
+  "tries": 1,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens); 11-21: released after screens finished",
+  "submission": "raysubmit_nyFysN15pYSunxy7",
+  "started": 1795359580.2369661,
+  "pool": "a",
+  "run_id": "r5bfa4fc",
+  "tops": {
+   "Top_1": 0.36532,
+   "Top_10": 0.67193,
+   "Top_5": 0.59819
+  },
+  "convergence": null,
+  "finished": 1795361294.8873289
+ },
+ "nist:fu_gate:s2": {
+  "status": "done",
+  "tries": 1,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens); 11-21: released after screens finished",
+  "submission": "raysubmit_E3NfqgU7KDWEgQ2m",
+  "started": 1795359581.1416957,
+  "pool": "b",
+  "run_id": "j4wl57mc",
+  "tops": {
+   "Top_1": 0.47165,
+   "Top_10": 0.75258,
+   "Top_5": 0.6933
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=19, best_value=0.40102827548980713, epochs_trained=30, global_steps=10230, final_lr=7.8125e-06, lr_reductions=6, fit_minutes=35.3298659324646, best_loss_epoch=3, best_loss=0.40755191445350647",
+  "finished": 1795361908.170336
+ },
+ "pre:fu_losn:s2": {
+  "status": "held",
+  "tries": 0,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens)"
+ },
+ "ibm:fu_losn:s2": {
+  "status": "held",
+  "tries": 0,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens)"
+ },
+ "nist:fu_losn:s2": {
+  "status": "held",
+  "tries": 0,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens)"
+ },
+ "pre:fu_additive:s2": {
+  "status": "held",
+  "tries": 0,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens)"
+ },
+ "ibm:fu_additive:s2": {
+  "status": "held",
+  "tries": 0,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens)"
+ },
+ "nist:fu_additive:s2": {
+  "status": "held",
+  "tries": 0,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens)"
+ },
+ "scratch:full:s2": {
+  "status": "done",
+  "tries": 2,
+  "started": 1794439783.749747,
+  "submission": "raysubmit_s6cb4XbfT5bVv8EM",
+  "last_error": "\u001b[36m(execute_workflow pid=2775118, ip=10.244.174.127)\u001b[0m Exception ignored in atexit callback: <function _start_and_connect_service.<locals>.teardown_atexit at 0x77c9be7f9f30>",
+  "lost": 1,
+  "run_id": "c25bkmq4",
+  "tops": {
+   "Top_1": 0.29639,
+   "Top_10": 0.60309,
+   "Top_5": 0.54897
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=41, best_value=0.27506425976753235, epochs_trained=52, global_steps=17732, final_lr=1.953125e-06, lr_reductions=8, fit_minutes=67.48901078303655, best_loss_epoch=22, best_loss=0.5158124566078186",
+  "finished": 1794444012.6625185
+ },
+ "pre:dense_fusion:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_1Ws69ZY8rnTPAfv9",
+  "started": 1794910756.0139287,
+  "run_id": "re2a1737",
+  "tops": {
+   "Top_1": 0.30713,
+   "Top_10": 0.62109,
+   "Top_5": 0.54102
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=63, best_value=0.2939453125, epochs_trained=74, global_steps=164872, final_lr=1e-06, lr_reductions=9, fit_minutes=909.4417837818463, best_loss_epoch=44, best_loss=0.2384820431470871",
+  "finished": 1794965583.573437
+ },
+ "ibm:dense_fusion:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_tmYWVPircEUs44iZ",
+  "started": 1794965585.4861705,
+  "pool": "a",
+  "run_id": "re2a1737",
+  "tops": {
+   "Top_1": 0.31257,
+   "Top_10": 0.61877,
+   "Top_5": 0.54178
+  },
+  "convergence": null,
+  "finished": 1794967173.8140502
+ },
+ "nist:dense_fusion:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_BgxrfhPMrpL5GQDX",
+  "started": 1794967175.761357,
+  "pool": "a",
+  "run_id": "lgzhu1lr",
+  "tops": {
+   "Top_1": 0.39433,
+   "Top_10": 0.74742,
+   "Top_5": 0.67526
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=18, best_value=0.3984575867652893, epochs_trained=29, global_steps=9889, final_lr=7.8125e-06, lr_reductions=6, fit_minutes=25.961947770913444, best_loss_epoch=2, best_loss=0.435030460357666",
+  "finished": 1794968889.4881177
+ },
+ "pre:full:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_TrEvUZpQSMerSVwc",
+  "started": 1794924552.8235826,
+  "run_id": "r861c25f",
+  "tops": {
+   "Top_1": 0.34912,
+   "Top_10": 0.63818,
+   "Top_5": 0.57324
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=90, best_value=0.315185546875, epochs_trained=101, global_steps=225028, final_lr=1e-06, lr_reductions=9, fit_minutes=1533.0171409805616, best_loss_epoch=67, best_loss=0.22956497967243195",
+  "finished": 1795016858.5084894
+ },
+ "ibm:full:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_TifwMqeS3eJm26iK",
+  "started": 1795016861.0105546,
+  "pool": "a",
+  "run_id": "r861c25f",
+  "tops": {
+   "Top_1": 0.33833,
+   "Top_10": 0.64298,
+   "Top_5": 0.56984
+  },
+  "convergence": null,
+  "finished": 1795018571.2166414
+ },
+ "nist:full:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_71tzZQPNi5gtmZhr",
+  "started": 1795018573.7172914,
+  "pool": "a",
+  "run_id": "l7wmflat",
+  "tops": {
+   "Top_1": 0.42526,
+   "Top_10": 0.77577,
+   "Top_5": 0.72423
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=21, best_value=0.42930591106414795, epochs_trained=32, global_steps=10912, final_lr=7.8125e-06, lr_reductions=6, fit_minutes=33.357762614885964, best_loss_epoch=5, best_loss=0.409646213054657",
+  "finished": 1795020748.5262454
+ },
+ "nist_noaug:full:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_THfXna75z116H6VG",
+  "started": 1795021279.207075,
+  "pool": "a",
+  "lost": 5,
+  "last_error": "OSError: Failed to download runtime_env file package gcs://_ray_pkg_a36bb1cb98633f82.zip from the GCS to the Ray worker node. The package may have prematurely been deleted from the GCS due to a long u",
+  "run_id": "durichcb",
+  "tops": {
+   "Top_1": 0.25515,
+   "Top_10": 0.56443,
+   "Top_5": 0.5
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=32, best_value=0.30077120661735535, epochs_trained=43, global_steps=2107, final_lr=3.90625e-06, lr_reductions=7, fit_minutes=8.275761572519938, best_loss_epoch=13, best_loss=0.36348170042037964",
+  "finished": 1795021892.650526
+ },
+ "nist_scaffold:full:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_1eac2qHnyeHTDcj3",
+  "started": 1795021279.753525,
+  "pool": "a",
+  "last_error": "OSError: Failed to download runtime_env file package gcs://_ray_pkg_a36bb1cb98633f82.zip from the GCS to the Ray worker node. The package may have prematurely been deleted from the GCS due to a long u",
+  "lost": 4,
+  "run_id": "lpz3j94o",
+  "tops": {
+   "Top_1": 0.0026,
+   "Top_10": 0.02857,
+   "Top_5": 0.02597
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=11, best_value=0.01600000075995922, epochs_trained=22, global_steps=7546, final_lr=1.5625e-05, lr_reductions=5, fit_minutes=15.803571395079295, best_loss_epoch=0, best_loss=0.9975624084472656",
+  "finished": 1795022383.5481772
+ },
+ "pre:dense:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_KMaS1iTHCLGQExdR",
+  "started": 1795043945.7775774,
+  "pool": "a",
+  "lost": 1,
+  "run_id": "rddf69fa",
+  "tops": {
+   "Top_1": 0.3418,
+   "Top_10": 0.63965,
+   "Top_5": 0.55713
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=62, best_value=0.307373046875, epochs_trained=73, global_steps=162644, final_lr=7.8125e-06, lr_reductions=6, fit_minutes=62.7781726360321, best_loss_epoch=51, best_loss=0.2273731529712677",
+  "finished": 1795047954.5070364
+ },
+ "ibm:dense:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_8JmcjH6Wn11JbH5g",
+  "started": 1795047955.935208,
+  "pool": "a",
+  "run_id": "rddf69fa",
+  "tops": {
+   "Top_1": 0.32785,
+   "Top_10": 0.64671,
+   "Top_5": 0.56867
+  },
+  "convergence": null,
+  "finished": 1795049534.5680876
+ },
+ "nist:dense:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_MUn34xFLzDSQSMXE",
+  "started": 1795049536.0419247,
+  "pool": "a",
+  "run_id": "yzicetmk",
+  "tops": {
+   "Top_1": 0.42268,
+   "Top_10": 0.75773,
+   "Top_5": 0.70361
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=22, best_value=0.3727506399154663, epochs_trained=33, global_steps=11253, final_lr=3.90625e-06, lr_reductions=7, fit_minutes=30.130444463094076, best_loss_epoch=3, best_loss=0.4136880040168762",
+  "finished": 1795051479.5282595
+ },
+ "nist_scaffold:dense:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_syAeVNzLwBy2dvJT",
+  "started": 1795051480.9772706,
+  "pool": "a",
+  "run_id": "p4w9ekpu",
+  "tops": {
+   "Top_1": 0.01039,
+   "Top_10": 0.03896,
+   "Top_5": 0.03117
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=5, best_value=0.01600000075995922, epochs_trained=16, global_steps=5488, final_lr=6.25e-05, lr_reductions=3, fit_minutes=14.580190217494964, best_loss_epoch=0, best_loss=0.8999963998794556",
+  "finished": 1795052574.6735418
+ },
+ "pre:nofusion:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_KGUtsLuXEqTfKmbc",
+  "started": 1795052576.1542816,
+  "pool": "a",
+  "lost": 1,
+  "run_id": "rbd7785a",
+  "tops": {
+   "Top_1": 0.35205,
+   "Top_10": 0.64746,
+   "Top_5": 0.57129
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=73, best_value=0.314453125, epochs_trained=84, global_steps=187152, final_lr=1e-06, lr_reductions=9, fit_minutes=248.5401909748713, best_loss_epoch=51, best_loss=0.22306878864765167",
+  "finished": 1795067760.9049685
+ },
+ "ibm:nofusion:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_UC48Y4Qbzg6vmNbD",
+  "started": 1795067762.4103303,
+  "pool": "a",
+  "run_id": "rbd7785a",
+  "tops": {
+   "Top_1": 0.33353,
+   "Top_10": 0.65438,
+   "Top_5": 0.57625
+  },
+  "convergence": null,
+  "finished": 1795069462.6666236
+ },
+ "nist:nofusion:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_GC9wbftB9w4ZZxvU",
+  "started": 1795069464.2018664,
+  "pool": "a",
+  "run_id": "t2p6te45",
+  "tops": {
+   "Top_1": 0.40979,
+   "Top_10": 0.73969,
+   "Top_5": 0.68814
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=20, best_value=0.41645243763923645, epochs_trained=31, global_steps=10571, final_lr=1.5625e-05, lr_reductions=5, fit_minutes=37.88832657734553, best_loss_epoch=6, best_loss=0.422128289937973",
+  "finished": 1795071894.3944433
+ },
+ "pre:nococa:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_KiPEPCnZNhUiiJX1",
+  "started": 1795071895.8221502,
+  "pool": "a",
+  "lost": 1,
+  "run_id": "r65adfdc",
+  "tops": {
+   "Top_1": 0.37012,
+   "Top_10": 0.68555,
+   "Top_5": 0.61426
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=47, best_value=0.378173828125, epochs_trained=58, global_steps=129224, final_lr=1.5625e-05, lr_reductions=5, fit_minutes=228.30492209593456, best_loss_epoch=33, best_loss=0.2177007496356964",
+  "finished": 1795085864.6907492
+ },
+ "ibm:nococa:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_exd26dJ83X7feP3s",
+  "started": 1795085866.1247747,
+  "pool": "a",
+  "run_id": "r65adfdc",
+  "tops": {
+   "Top_1": 0.38148,
+   "Top_10": 0.68471,
+   "Top_5": 0.61492
+  },
+  "convergence": null,
+  "finished": 1795087566.2674975
+ },
+ "nist:nococa:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_KWmLuRNnGEdkevjs",
+  "started": 1795087567.713213,
+  "pool": "a",
+  "run_id": "erhir0mk",
+  "tops": {
+   "Top_1": 0.45103,
+   "Top_10": 0.74742,
+   "Top_5": 0.67784
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=20, best_value=0.4190231263637543, epochs_trained=31, global_steps=10571, final_lr=7.8125e-06, lr_reductions=6, fit_minutes=32.32241412798564, best_loss_epoch=2, best_loss=0.428849995136261",
+  "finished": 1795089633.2102582
+ },
+ "pre:full_formula:s3": {
+  "status": "done",
+  "tries": 1,
+  "gen": 2,
+  "note": "11-19: rerun with contrastive weight 0.1 (fixed padding mask)",
+  "submission": "raysubmit_MYugE7eAYur8kcDz",
+  "started": 1795154499.9822402,
+  "pool": "b",
+  "run_id": "r539f043",
+  "tops": {
+   "Top_1": 0.47461,
+   "Top_10": 0.78906,
+   "Top_5": 0.72656
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=43, best_value=0.474609375, epochs_trained=54, global_steps=120312, final_lr=1.5625e-05, lr_reductions=5, fit_minutes=1044.567225297292, best_loss_epoch=34, best_loss=0.14305348694324493",
+  "finished": 1795217517.501883
+ },
+ "ibm:full_formula:s3": {
+  "status": "done",
+  "tries": 1,
+  "gen": 0,
+  "note": "11-19: rerun with contrastive weight 0.1 (fixed padding mask)",
+  "submission": "raysubmit_SNvfDWANRPxACGGX",
+  "started": 1795217519.571797,
+  "pool": "b",
+  "run_id": "r539f043",
+  "tops": {
+   "Top_1": 0.51053,
+   "Top_10": 0.81628,
+   "Top_5": 0.75545
+  },
+  "convergence": null,
+  "finished": 1795218974.1663823
+ },
+ "nist:full_formula:s3": {
+  "status": "done",
+  "tries": 1,
+  "gen": 0,
+  "note": "11-19: rerun with contrastive weight 0.1 (fixed padding mask)",
+  "submission": "raysubmit_3tZ52LhiUG54MQGQ",
+  "started": 1795217520.456271,
+  "pool": "b",
+  "run_id": "lg6xw99f",
+  "tops": {
+   "Top_1": 0.60825,
+   "Top_10": 0.9201,
+   "Top_5": 0.87113
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=18, best_value=0.5501285195350647, epochs_trained=29, global_steps=9889, final_lr=1.5625e-05, lr_reductions=5, fit_minutes=22.992048978805542, best_loss_epoch=5, best_loss=0.2886975109577179",
+  "finished": 1795219097.0214338
+ },
+ "pre:dense_formula:s3": {
+  "status": "done",
+  "tries": 1,
+  "gen": 2,
+  "note": "11-19: rerun with contrastive weight 0.1 (fixed padding mask)",
+  "submission": "raysubmit_EFbjjv3wJs4JyzRv",
+  "started": 1795162713.46938,
+  "pool": "b",
+  "run_id": "r07f1fe5",
+  "tops": {
+   "Top_1": 0.53906,
+   "Top_10": 0.82227,
+   "Top_5": 0.77002
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=87, best_value=0.528076171875, epochs_trained=98, global_steps=218344, final_lr=1e-06, lr_reductions=9, fit_minutes=981.4785227855047, best_loss_epoch=42, best_loss=0.12998060882091522",
+  "finished": 1795221892.9409142
+ },
+ "ibm:dense_formula:s3": {
+  "status": "done",
+  "tries": 1,
+  "gen": 0,
+  "note": "11-19: rerun with contrastive weight 0.1 (fixed padding mask)",
+  "submission": "raysubmit_taBZfkBhMCR1GUWN",
+  "started": 1795221894.6753325,
+  "pool": "b",
+  "run_id": "r07f1fe5",
+  "tops": {
+   "Top_1": 0.56328,
+   "Top_10": 0.84517,
+   "Top_5": 0.79684
+  },
+  "convergence": null,
+  "finished": 1795223104.932826
+ },
+ "nist:dense_formula:s3": {
+  "status": "done",
+  "tries": 1,
+  "gen": 0,
+  "note": "11-19: rerun with contrastive weight 0.1 (fixed padding mask)",
+  "submission": "raysubmit_nx2ZnU6Ubp7TEJwh",
+  "started": 1795221895.561168,
+  "pool": "b",
+  "run_id": "llvy95t4",
+  "tops": {
+   "Top_1": 0.62887,
+   "Top_10": 0.88402,
+   "Top_5": 0.84794
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=13, best_value=0.5886889696121216, epochs_trained=24, global_steps=8184, final_lr=3.125e-05, lr_reductions=4, fit_minutes=9.232236949602763, best_loss_epoch=4, best_loss=0.28453221917152405",
+  "finished": 1795222622.0715675
+ },
+ "pre:fu_mean:s3": {
+  "status": "done",
+  "tries": 1,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens); 11-21: released after screens finished",
+  "submission": "raysubmit_WLx3RATCbq8MYY6W",
+  "started": 1795297225.935778,
+  "pool": "a",
+  "run_id": "rc948f51",
+  "tops": {
+   "Top_1": 0.3374,
+   "Top_10": 0.64893,
+   "Top_5": 0.57568
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=83, best_value=0.32275390625, epochs_trained=94, global_steps=209432, final_lr=1e-06, lr_reductions=9, fit_minutes=1188.3838634093602, best_loss_epoch=60, best_loss=0.22772251069545746",
+  "finished": 1795368792.4169288
+ },
+ "ibm:fu_mean:s3": {
+  "status": "done",
+  "tries": 1,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens); 11-21: released after screens finished",
+  "submission": "raysubmit_y2TbNEvzfv17siw5",
+  "started": 1795368794.97853,
+  "pool": "a",
+  "run_id": "rc948f51",
+  "tops": {
+   "Top_1": 0.33751,
+   "Top_10": 0.64478,
+   "Top_5": 0.57249
+  },
+  "convergence": null,
+  "finished": 1795370261.5673728
+ },
+ "nist:fu_mean:s3": {
+  "status": "done",
+  "tries": 1,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens); 11-21: released after screens finished",
+  "submission": "raysubmit_ijVDQNFk7xuquyQ4",
+  "started": 1795368795.868378,
+  "pool": "b",
+  "run_id": "ayfhehpw",
+  "tops": {
+   "Top_1": 0.41495,
+   "Top_10": 0.74227,
+   "Top_5": 0.69588
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=16, best_value=0.4267352223396301, epochs_trained=27, global_steps=9207, final_lr=1.5625e-05, lr_reductions=5, fit_minutes=31.485825355847677, best_loss_epoch=4, best_loss=0.42755845189094543",
+  "finished": 1795370873.4641318
+ },
+ "pre:fu_gate:s3": {
+  "status": "done",
+  "tries": 1,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens); 11-21: released after screens finished",
+  "submission": "raysubmit_GdNeFphWM61hyv5K",
+  "started": 1795298336.5076938,
+  "pool": "a",
+  "run_id": "rbcb520f",
+  "tops": {
+   "Top_1": 0.3291,
+   "Top_10": 0.64062,
+   "Top_5": 0.55518
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=69, best_value=0.30224609375, epochs_trained=80, global_steps=178240, final_lr=3.90625e-06, lr_reductions=7, fit_minutes=1062.3916330178579, best_loss_epoch=56, best_loss=0.23324468731880188",
+  "finished": 1795362415.5379865
+ },
+ "ibm:fu_gate:s3": {
+  "status": "done",
+  "tries": 1,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens); 11-21: released after screens finished",
+  "submission": "raysubmit_nTUXNJHxzFjk4UE1",
+  "started": 1795362417.8569245,
+  "pool": "a",
+  "run_id": "rbcb520f",
+  "tops": {
+   "Top_1": 0.32353,
+   "Top_10": 0.63136,
+   "Top_5": 0.55459
+  },
+  "convergence": null,
+  "finished": 1795364006.9916902
+ },
+ "nist:fu_gate:s3": {
+  "status": "done",
+  "tries": 1,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens); 11-21: released after screens finished",
+  "submission": "raysubmit_5g4x8SdnKfEr3mM5",
+  "started": 1795362418.754003,
+  "pool": "a",
+  "run_id": "9gi83l5b",
+  "tops": {
+   "Top_1": 0.40206,
+   "Top_10": 0.76289,
+   "Top_5": 0.68041
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=17, best_value=0.3984575867652893, epochs_trained=28, global_steps=9548, final_lr=1.5625e-05, lr_reductions=5, fit_minutes=27.927044812838236, best_loss_epoch=5, best_loss=0.41797804832458496",
+  "finished": 1795364252.8857408
+ },
+ "pre:fu_losn:s3": {
+  "status": "held",
+  "tries": 0,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens)"
+ },
+ "ibm:fu_losn:s3": {
+  "status": "held",
+  "tries": 0,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens)"
+ },
+ "nist:fu_losn:s3": {
+  "status": "held",
+  "tries": 0,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens)"
+ },
+ "pre:fu_additive:s3": {
+  "status": "held",
+  "tries": 0,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens)"
+ },
+ "ibm:fu_additive:s3": {
+  "status": "held",
+  "tries": 0,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens)"
+ },
+ "nist:fu_additive:s3": {
+  "status": "held",
+  "tries": 0,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens)"
+ },
+ "scratch:full:s3": {
+  "status": "done",
+  "tries": 1,
+  "started": 1794433853.0526235,
+  "submission": "raysubmit_VEVQRshJsiESCisf",
+  "run_id": "nxtk2h4i",
+  "tops": {
+   "Top_1": 0.30155,
+   "Top_10": 0.61856,
+   "Top_5": 0.5567
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=28, best_value=0.2956298291683197, epochs_trained=39, global_steps=13299, final_lr=7.8125e-06, lr_reductions=6, fit_minutes=37.47606963713964, best_loss_epoch=16, best_loss=0.5025879740715027",
+  "finished": 1794436299.0323708
+ },
+ "base:alberts2025:scaffold": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_nkBmKPtQZf25ECsc",
+  "started": 1794433853.3318312,
+  "run_id": null,
+  "tops": {},
+  "convergence": null,
+  "finished": 1794435332.6834457
+ },
+ "base:alberts2024_noformula:top1sel": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_Zeb5RsePbb2zvAKR",
+  "started": 1794435333.1399086,
+  "run_id": null,
+  "tops": {},
+  "convergence": null,
+  "finished": 1794436786.928423
+ },
+ "base:alberts2024_formula:top1sel": {
+  "status": "done",
+  "tries": 2,
+  "submission": "raysubmit_GDp38ZZCWJRLGKZ4",
+  "started": 1794436663.9666104,
+  "last_error": "RuntimeError: CUDA error: out of memory",
+  "run_id": null,
+  "tops": {},
+  "convergence": null,
+  "finished": 1794437306.0818138
+ },
+ "base:alberts2025:s2": {
+  "status": "done",
+  "tries": 1,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens); 11-21: released after screens finished",
+  "submission": "raysubmit_g3KYKYS2LkYgpwnu",
+  "started": 1795532906.3809776,
+  "pool": "b",
+  "lost": 1,
+  "run_id": null,
+  "tops": {},
+  "convergence": null,
+  "finished": 1795633383.894737
+ },
+ "base:alberts2025:s3": {
+  "status": "done",
+  "tries": 1,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens); 11-21: released after screens finished",
+  "submission": "raysubmit_gAvAWgNTwR7guzfC",
+  "started": 1795532907.302425,
+  "pool": "b",
+  "lost": 1,
+  "run_id": null,
+  "tops": {},
+  "convergence": null,
+  "finished": 1795633506.2285192
+ },
+ "nist_theiraug:full:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_prjHqJX5hXj4EcE1",
+  "started": 1794534209.5408044,
+  "run_id": "7e6vs5ck",
+  "tops": {
+   "Top_1": 0.38918,
+   "Top_10": 0.73711,
+   "Top_5": 0.64691
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=12, best_value=0.4215938448905945, epochs_trained=23, global_steps=7843, final_lr=3.125e-05, lr_reductions=4, fit_minutes=24.53872429529826, best_loss_epoch=4, best_loss=0.35475805401802063",
+  "finished": 1794535780.7003653
+ },
+ "pre:full_theiraug:s1": {
+  "status": "done",
+  "tries": 2,
+  "submission": "raysubmit_8CWqrEn5VStaxPnf",
+  "started": 1795021894.0092473,
+  "last_error": "",
+  "ooms": 1,
+  "lost": 4,
+  "gen": 1,
+  "pool": "a",
+  "run_id": "reb21237",
+  "tops": {
+   "Top_1": 0.2876,
+   "Top_10": 0.58789,
+   "Top_5": 0.52539
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=18, best_value=0.244140625, epochs_trained=29, global_steps=453444, final_lr=0.000125, lr_reductions=2, fit_minutes=300.9227506995201, best_loss_epoch=18, best_loss=0.28480711579322815",
+  "finished": 1795040535.6796412
+ },
+ "ibm:full_theiraug:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_BSSGZ178VL8Fwm44",
+  "started": 1795040536.852539,
+  "pool": "a",
+  "run_id": "reb21237",
+  "tops": {
+   "Top_1": 0.29474,
+   "Top_10": 0.57934,
+   "Top_5": 0.52338
+  },
+  "convergence": null,
+  "finished": 1795041997.3782682
+ },
+ "nist:full_theiraug:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_XLvDxkv7wsSGPTSb",
+  "started": 1795041633.2154195,
+  "pool": "a",
+  "last_error": "\u001b[36m(execute_workflow pid=119271)\u001b[0m raise ConnectionResetError('Connection lost')",
+  "ooms": 1,
+  "run_id": "ir2cpbv0",
+  "tops": {
+   "Top_1": 0.26031,
+   "Top_10": 0.59278,
+   "Top_5": 0.51289
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=4, best_value=0.25192803144454956, epochs_trained=15, global_steps=5115, final_lr=0.000125, lr_reductions=2, fit_minutes=17.577550530433655, best_loss_epoch=3, best_loss=0.42717787623405457",
+  "finished": 1795042849.6725252
+ },
+ "nist_theiraug:full_theiraug:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_DX39s3csrEtfFaew",
+  "started": 1795041998.8510823,
+  "pool": "a",
+  "run_id": "hrbf821r",
+  "tops": {
+   "Top_1": 0.35567,
+   "Top_10": 0.73711,
+   "Top_5": 0.65722
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=12, best_value=0.39074549078941345, epochs_trained=23, global_steps=7843, final_lr=3.125e-05, lr_reductions=4, fit_minutes=29.60905412832896, best_loss_epoch=2, best_loss=0.3615443706512451",
+  "finished": 1795043944.316371
+ },
+ "nist_theiraug:full:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_etR65WAXev6K3KP7",
+  "started": 1794804323.0305994,
+  "run_id": "spsjo0uj",
+  "tops": {
+   "Top_1": 0.40979,
+   "Top_10": 0.74742,
+   "Top_5": 0.68041
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=17, best_value=0.42930591106414795, epochs_trained=28, global_steps=9548, final_lr=1.5625e-05, lr_reductions=5, fit_minutes=20.66214864253998, best_loss_epoch=3, best_loss=0.33238452672958374",
+  "finished": 1794805653.7033265
+ },
+ "pre:full_theiraug:s2": {
+  "status": "done",
+  "tries": 2,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens); 11-21: released after screens finished",
+  "submission": "raysubmit_5EfmnmfRbHGW34Fw",
+  "started": 1795367062.8161523,
+  "pool": "a",
+  "last_error": "",
+  "gen": 1,
+  "run_id": "rdb8bdbb",
+  "tops": {
+   "Top_1": 0.39648,
+   "Top_10": 0.67871,
+   "Top_5": 0.6377
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=36, best_value=0.35302734375, epochs_trained=47, global_steps=734892, final_lr=1.953125e-06, lr_reductions=8, fit_minutes=2750.013161031405, best_loss_epoch=20, best_loss=0.2559605836868286",
+  "finished": 1795532776.1593592
+ },
+ "ibm:full_theiraug:s2": {
+  "status": "done",
+  "tries": 1,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens); 11-21: released after screens finished",
+  "submission": "raysubmit_8MP7bVwEqkEF7BJq",
+  "started": 1795532901.8834882,
+  "pool": "b",
+  "run_id": "rdb8bdbb",
+  "tops": {
+   "Top_1": 0.39389,
+   "Top_10": 0.67186,
+   "Top_5": 0.62767
+  },
+  "convergence": null,
+  "finished": 1795534255.0394783
+ },
+ "nist:full_theiraug:s2": {
+  "status": "done",
+  "tries": 1,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens); 11-21: released after screens finished",
+  "submission": "raysubmit_ejawX3QR5VpSiXSE",
+  "started": 1795532902.7722368,
+  "pool": "a",
+  "run_id": "5psh1brz",
+  "tops": {
+   "Top_1": 0.44072,
+   "Top_10": 0.78093,
+   "Top_5": 0.72938
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=28, best_value=0.45501285791397095, epochs_trained=39, global_steps=13299, final_lr=3.90625e-06, lr_reductions=7, fit_minutes=34.22171725034714, best_loss_epoch=9, best_loss=0.4023035764694214",
+  "finished": 1795535118.2594101
+ },
+ "nist_theiraug:full_theiraug:s2": {
+  "status": "done",
+  "tries": 1,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens); 11-21: released after screens finished",
+  "submission": "raysubmit_JuAQ9hpPgfVHvUbY",
+  "started": 1795532903.6764991,
+  "pool": "a",
+  "run_id": "yyz7wfww",
+  "tops": {
+   "Top_1": 0.39948,
+   "Top_10": 0.75258,
+   "Top_5": 0.68557
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=15, best_value=0.41645243763923645, epochs_trained=26, global_steps=8866, final_lr=1.5625e-05, lr_reductions=5, fit_minutes=25.66608780225118, best_loss_epoch=4, best_loss=0.35849258303642273",
+  "finished": 1795534625.4663496
+ },
+ "nist_theiraug:full:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_M73wXsdqz381vbur",
+  "started": 1795021280.3050911,
+  "pool": "a",
+  "last_error": "OSError: Failed to download runtime_env file package gcs://_ray_pkg_a36bb1cb98633f82.zip from the GCS to the Ray worker node. The package may have prematurely been deleted from the GCS due to a long u",
+  "lost": 4,
+  "run_id": "1k17b7wk",
+  "tops": {
+   "Top_1": 0.36082,
+   "Top_10": 0.7268,
+   "Top_5": 0.63402
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=15, best_value=0.39331620931625366, epochs_trained=26, global_steps=8866, final_lr=1.5625e-05, lr_reductions=5, fit_minutes=18.161959155400595, best_loss_epoch=2, best_loss=0.3487388789653778",
+  "finished": 1795022508.3899527
+ },
+ "pre:full_theiraug:s3": {
+  "status": "done",
+  "tries": 2,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens); 11-21: released after screens finished",
+  "submission": "raysubmit_arRQE4zZkWc9siYz",
+  "started": 1795379068.40539,
+  "pool": "b",
+  "last_error": "\u001b[36m(execute_workflow pid=1834412)\u001b[0m ConnectionResetError: [Errno 104] Connection reset by peer",
+  "gen": 1,
+  "run_id": "rc142da8",
+  "tops": {
+   "Top_1": 0.28809,
+   "Top_10": 0.56592,
+   "Top_5": 0.50732
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=13, best_value=0.233154296875, epochs_trained=24, global_steps=375264, final_lr=0.000125, lr_reductions=2, fit_minutes=990.8270309487979, best_loss_epoch=13, best_loss=0.2838324010372162",
+  "finished": 1795454390.053288
+ },
+ "ibm:full_theiraug:s3": {
+  "status": "done",
+  "tries": 1,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens); 11-21: released after screens finished",
+  "submission": "raysubmit_tSKZ28GuZHERj78k",
+  "started": 1795454403.9191248,
+  "pool": "a",
+  "run_id": "rc142da8",
+  "tops": {
+   "Top_1": 0.28448,
+   "Top_10": 0.57587,
+   "Top_5": 0.51712
+  },
+  "convergence": null,
+  "finished": 1795455968.8771553
+ },
+ "nist:full_theiraug:s3": {
+  "status": "done",
+  "tries": 1,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens); 11-21: released after screens finished",
+  "submission": "raysubmit_a8kSKDBmXXCgeN6b",
+  "started": 1795454404.8137536,
+  "pool": "a",
+  "run_id": "32pdmy5j",
+  "tops": {
+   "Top_1": 0.44072,
+   "Top_10": 0.75773,
+   "Top_5": 0.70361
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=25, best_value=0.4370180070400238, epochs_trained=36, global_steps=12276, final_lr=3.90625e-06, lr_reductions=7, fit_minutes=28.440803484121957, best_loss_epoch=5, best_loss=0.40409180521965027",
+  "finished": 1795456338.762112
+ },
+ "nist_theiraug:full_theiraug:s3": {
+  "status": "done",
+  "tries": 1,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens); 11-21: released after screens finished",
+  "submission": "raysubmit_6ECBtZhcsDjskwvQ",
+  "started": 1795454405.730157,
+  "pool": "b",
+  "run_id": "5tui3ojy",
+  "tops": {
+   "Top_1": 0.3634,
+   "Top_10": 0.72938,
+   "Top_5": 0.6701
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=16, best_value=0.38046273589134216, epochs_trained=27, global_steps=9207, final_lr=1.5625e-05, lr_reductions=5, fit_minutes=34.218335433801016, best_loss_epoch=4, best_loss=0.35488468408584595",
+  "finished": 1795456585.9332776
+ },
+ "base:alberts2025_ouraug:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_Mg9SYHNnT3nVpeit",
+  "started": 1794439784.1270075,
+  "lost": 1,
+  "run_id": null,
+  "tops": {},
+  "convergence": null,
+  "finished": 1794583377.779019
+ },
+ "base:alberts2025_ouraug:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_HkdPHK4rgUCFNYnd",
+  "started": 1794833333.9494965,
+  "last_error": "",
+  "lost": 3,
+  "run_id": null,
+  "tops": {},
+  "convergence": null,
+  "finished": 1794857576.707049,
+  "note": "rerun: seed was not applied (DEFAULT_SEED)"
+ },
+ "base:alberts2025_ouraug:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_FfHNYKEsb2nE6xUx",
+  "started": 1794833334.5107021,
+  "last_error": "",
+  "lost": 3,
+  "run_id": null,
+  "tops": {},
+  "convergence": null,
+  "finished": 1794857577.304994,
+  "note": "rerun: seed was not applied (DEFAULT_SEED)"
+ },
+ "_pool_b_up": true,
+ "pre:full_l0:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_xU7xQ5XTvysCky6j",
+  "started": 1795042851.1063633,
+  "pool": "a",
+  "run_id": "r6374bb7",
+  "tops": {
+   "Top_1": 0.33545,
+   "Top_10": 0.6333,
+   "Top_5": 0.56201
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=98, best_value=0.322021484375, epochs_trained=109, global_steps=242852, final_lr=1e-06, lr_reductions=9, fit_minutes=1823.4356513420742, best_loss_epoch=62, best_loss=0.23515865206718445",
+  "finished": 1795152541.904
+ },
+ "ibm:full_l0:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_7Hwsi3KnBDHm7y7T",
+  "started": 1795152543.1156228,
+  "pool": "a",
+  "run_id": "r6374bb7",
+  "tops": {
+   "Top_1": 0.32346,
+   "Top_10": 0.63326,
+   "Top_5": 0.55687
+  },
+  "convergence": null,
+  "finished": 1795154008.344828
+ },
+ "nist:full_l0:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_kvDG4uU1iRRHupHQ",
+  "started": 1795154009.5679557,
+  "pool": "a",
+  "run_id": "f0jcz3cq",
+  "tops": {
+   "Top_1": 0.43041,
+   "Top_10": 0.76031,
+   "Top_5": 0.69072
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=43, best_value=0.4267352223396301, epochs_trained=54, global_steps=18414, final_lr=1e-06, lr_reductions=9, fit_minutes=37.27633979320526, best_loss_epoch=8, best_loss=0.41141247749328613",
+  "finished": 1795156336.4755363
+ },
+ "pre:full_l0:s2": {
+  "status": "done",
+  "tries": 1,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens); 11-21: released after screens finished",
+  "submission": "raysubmit_eGyewmRAwtHWHVKr",
+  "started": 1795287760.2871017,
+  "pool": "b",
+  "run_id": "r32dbcd6",
+  "tops": {
+   "Top_1": 0.32764,
+   "Top_10": 0.64502,
+   "Top_5": 0.56787
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=73, best_value=0.315673828125, epochs_trained=84, global_steps=187152, final_lr=1.953125e-06, lr_reductions=8, fit_minutes=1432.2716918826104, best_loss_epoch=55, best_loss=0.2266511619091034",
+  "finished": 1795373939.2145824
+ },
+ "ibm:full_l0:s2": {
+  "status": "done",
+  "tries": 1,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens); 11-21: released after screens finished",
+  "submission": "raysubmit_TtHdr6F1Q4s2UdYb",
+  "started": 1795373940.6633718,
+  "pool": "a",
+  "run_id": "r32dbcd6",
+  "tops": {
+   "Top_1": 0.33808,
+   "Top_10": 0.64538,
+   "Top_5": 0.56826
+  },
+  "convergence": null,
+  "finished": 1795375654.2831452
+ },
+ "nist:full_l0:s2": {
+  "status": "done",
+  "tries": 1,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens); 11-21: released after screens finished",
+  "submission": "raysubmit_nUuvtaAtMpabGnSb",
+  "started": 1795373941.5504007,
+  "pool": "b",
+  "run_id": "4tapi044",
+  "tops": {
+   "Top_1": 0.45876,
+   "Top_10": 0.76031,
+   "Top_5": 0.70876
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=27, best_value=0.4113110601902008, epochs_trained=38, global_steps=12958, final_lr=7.8125e-06, lr_reductions=6, fit_minutes=36.99904761314392, best_loss_epoch=9, best_loss=0.4071787893772125",
+  "finished": 1795376265.1416583
+ },
+ "pre:full_l0:s3": {
+  "status": "done",
+  "tries": 1,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens); 11-21: released after screens finished",
+  "submission": "raysubmit_SC6CKeT53EZJt7Da",
+  "started": 1795298763.8765066,
+  "pool": "a",
+  "run_id": "r656d514",
+  "tops": {
+   "Top_1": 0.34229,
+   "Top_10": 0.64258,
+   "Top_5": 0.56152
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=83, best_value=0.318115234375, epochs_trained=94, global_steps=209432, final_lr=1e-06, lr_reductions=9, fit_minutes=1369.170538453261, best_loss_epoch=56, best_loss=0.22928833961486816",
+  "finished": 1795381159.9736607
+ },
+ "ibm:full_l0:s3": {
+  "status": "done",
+  "tries": 1,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens); 11-21: released after screens finished",
+  "submission": "raysubmit_hKcxuzzyRfg1HcSd",
+  "started": 1795381161.1644025,
+  "pool": "a",
+  "run_id": "r656d514",
+  "tops": {
+   "Top_1": 0.3336,
+   "Top_10": 0.63986,
+   "Top_5": 0.56479
+  },
+  "convergence": null,
+  "finished": 1795382747.677232
+ },
+ "nist:full_l0:s3": {
+  "status": "done",
+  "tries": 1,
+  "note": "11-19: held (weight-1.0 arm deprioritised for non-additivity screens); 11-21: released after screens finished",
+  "submission": "raysubmit_xzG3zjyhfrgV2Hyp",
+  "started": 1795381162.045109,
+  "pool": "a",
+  "run_id": "yjndxua5",
+  "tops": {
+   "Top_1": 0.47165,
+   "Top_10": 0.76804,
+   "Top_5": 0.70876
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=29, best_value=0.43187659978866577, epochs_trained=40, global_steps=13640, final_lr=1.953125e-06, lr_reductions=8, fit_minutes=31.584368828932444, best_loss_epoch=5, best_loss=0.3980560004711151",
+  "finished": 1795383236.6498768
+ },
+ "_phase1": {
+  "status": "done"
+ },
+ "_phase2": {
+  "status": "done"
+ },
+ "pre:full_cw01:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_japYn9QxadhhBr1Z",
+  "started": 1795454502.0439086,
+  "pool": "b",
+  "run_id": "r57d98e0",
+  "tops": {
+   "Top_1": 0.38428,
+   "Top_10": 0.69092,
+   "Top_5": 0.60986
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=64, best_value=0.385498046875, epochs_trained=75, global_steps=167100, final_lr=1e-06, lr_reductions=9, fit_minutes=874.8255178888638, best_loss_epoch=32, best_loss=0.2157008796930313",
+  "finished": 1795507285.9720201
+ },
+ "ibm:full_cw01:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_KrFUy2dJ81dxfwb9",
+  "started": 1795532900.9934466,
+  "pool": "a",
+  "lost": 1,
+  "run_id": "r57d98e0",
+  "tops": {
+   "Top_1": 0.3848,
+   "Top_10": 0.68708,
+   "Top_5": 0.61631
+  },
+  "convergence": null,
+  "finished": 1795534626.0652084
+ },
+ "nist:full_cw01:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_zk8e6MAAu8JWrHhr",
+  "started": 1795516600.3209949,
+  "pool": "a",
+  "run_id": "cv8c2zxy",
+  "tops": {
+   "Top_1": 0.43557,
+   "Top_10": 0.75773,
+   "Top_5": 0.71134
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=20, best_value=0.4267352223396301, epochs_trained=31, global_steps=10571, final_lr=7.8125e-06, lr_reductions=6, fit_minutes=32.493126555283865, best_loss_epoch=4, best_loss=0.4382193982601166",
+  "finished": 1795518680.206341
+ },
+ "pre:nofusion_ce:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_xA6zF85MdzXJqwth",
+  "started": 1795455970.9441833,
+  "pool": "a",
+  "run_id": "r7d60360",
+  "tops": {
+   "Top_1": 0.40186,
+   "Top_10": 0.71289,
+   "Top_5": 0.64795
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=56, best_value=0.40869140625, epochs_trained=67, global_steps=149276, final_lr=3.90625e-06, lr_reductions=7, fit_minutes=715.0075799465179, best_loss_epoch=38, best_loss=0.20306812226772308",
+  "finished": 1795499191.7886364
+ },
+ "ibm:nofusion_ce:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_uCnTFsXqf6EErTBr",
+  "started": 1795499193.5027509,
+  "pool": "a",
+  "run_id": "r7d60360",
+  "tops": {
+   "Top_1": 0.4061,
+   "Top_10": 0.71044,
+   "Top_5": 0.64175
+  },
+  "convergence": null,
+  "finished": 1795501149.5763862
+ },
+ "nist:nofusion_ce:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_RLHkQRLCN7Q9pexJ",
+  "started": 1795501151.3232522,
+  "pool": "a",
+  "run_id": "xjn2ovr6",
+  "tops": {
+   "Top_1": 0.39948,
+   "Top_10": 0.69588,
+   "Top_5": 0.64691
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=13, best_value=0.40102827548980713, epochs_trained=24, global_steps=8184, final_lr=1.5625e-05, lr_reductions=5, fit_minutes=17.218523796399435, best_loss_epoch=2, best_loss=0.445124089717865",
+  "finished": 1795502374.1973464
+ },
+ "pre:full_cw01:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_v21CYEg7xgQqmq3T",
+  "started": 1795456340.7474828,
+  "pool": "a",
+  "run_id": "r24d1c9f",
+  "tops": {
+   "Top_1": 0.38477,
+   "Top_10": 0.68213,
+   "Top_5": 0.6123
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=55, best_value=0.36767578125, epochs_trained=66, global_steps=147048, final_lr=1.953125e-06, lr_reductions=8, fit_minutes=999.2493118087451, best_loss_epoch=36, best_loss=0.21450474858283997",
+  "finished": 1795516598.4935722
+ },
+ "ibm:full_cw01:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_ECK8TF3k5mUGxqZG",
+  "started": 1795518681.9089959,
+  "pool": "a",
+  "run_id": "r24d1c9f",
+  "tops": {
+   "Top_1": 0.37877,
+   "Top_10": 0.68512,
+   "Top_5": 0.61141
+  },
+  "convergence": null,
+  "finished": 1795520271.3040352
+ },
+ "nist:full_cw01:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_SMWQK9UsxQpHP1xM",
+  "started": 1795520273.0885808,
+  "pool": "a",
+  "run_id": "5tvy6f72",
+  "tops": {
+   "Top_1": 0.4433,
+   "Top_10": 0.72938,
+   "Top_5": 0.68299
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=17, best_value=0.4113110601902008, epochs_trained=28, global_steps=9548, final_lr=1.5625e-05, lr_reductions=5, fit_minutes=29.593612019220988, best_loss_epoch=4, best_loss=0.4355579614639282",
+  "finished": 1795522230.3548262
+ },
+ "pre:nofusion_ce:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_kQM35MdYPcin5xT6",
+  "started": 1795456587.97265,
+  "pool": "b",
+  "run_id": "r5da7db8",
+  "tops": {
+   "Top_1": 0.39844,
+   "Top_10": 0.70752,
+   "Top_5": 0.62646
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=56, best_value=0.403564453125, epochs_trained=67, global_steps=149276, final_lr=3.90625e-06, lr_reductions=7, fit_minutes=499.44523960351944, best_loss_epoch=39, best_loss=0.20290978252887726",
+  "finished": 1795486821.4443536
+ },
+ "ibm:nofusion_ce:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_zubpe5nDaybcqi6J",
+  "started": 1795486823.1659405,
+  "pool": "b",
+  "run_id": "r5da7db8",
+  "tops": {
+   "Top_1": 0.40535,
+   "Top_10": 0.70652,
+   "Top_5": 0.63702
+  },
+  "convergence": null,
+  "finished": 1795488657.3152263
+ },
+ "nist:nofusion_ce:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_hWKBKsyd2W8gCj94",
+  "started": 1795488659.0803046,
+  "pool": "b",
+  "run_id": "q6twcbnp",
+  "tops": {
+   "Top_1": 0.43557,
+   "Top_10": 0.74227,
+   "Top_5": 0.69072
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=14, best_value=0.3958868980407715, epochs_trained=25, global_steps=8525, final_lr=1.5625e-05, lr_reductions=5, fit_minutes=19.981187311808267, best_loss_epoch=2, best_loss=0.44481536746025085",
+  "finished": 1795490127.3418531
+ },
+ "pre:full_cw01:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_dqjsQVeD5g61B8Kc",
+  "started": 1795532904.5663536,
+  "pool": "a",
+  "lost": 1,
+  "run_id": "re10e05e",
+  "tops": {
+   "Top_1": 0.37744,
+   "Top_10": 0.67871,
+   "Top_5": 0.59961
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=47, best_value=0.375244140625, epochs_trained=58, global_steps=129224, final_lr=7.8125e-06, lr_reductions=6, fit_minutes=26.436917165915172, best_loss_epoch=33, best_loss=0.21228568255901337",
+  "finished": 1795534748.9958436
+ },
+ "ibm:full_cw01:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_X3Nh7r2uHp4KJWjB",
+  "started": 1795534750.4271002,
+  "pool": "a",
+  "run_id": "re10e05e",
+  "tops": {
+   "Top_1": 0.37659,
+   "Top_10": 0.68197,
+   "Top_5": 0.61003
+  },
+  "convergence": null,
+  "finished": 1795536216.2903423
+ },
+ "nist:full_cw01:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_cEikxcbzTe2RLWYp",
+  "started": 1795534751.3314009,
+  "pool": "a",
+  "run_id": "hg4iceg0",
+  "tops": {
+   "Top_1": 0.41237,
+   "Top_10": 0.74485,
+   "Top_5": 0.67526
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=27, best_value=0.4344472885131836, epochs_trained=38, global_steps=12958, final_lr=1.953125e-06, lr_reductions=8, fit_minutes=20.281553574403127, best_loss_epoch=3, best_loss=0.43385425209999084",
+  "finished": 1795536094.5077522
+ },
+ "pre:nofusion_ce:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_wRJH6HibQ2F7dNEb",
+  "started": 1795532905.4897695,
+  "pool": "b",
+  "lost": 1,
+  "run_id": "r9e66f70",
+  "tops": {
+   "Top_1": 0.41602,
+   "Top_10": 0.71631,
+   "Top_5": 0.64648
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=58, best_value=0.406982421875, epochs_trained=69, global_steps=153732, final_lr=3.90625e-06, lr_reductions=7, fit_minutes=89.95243351459503, best_loss_epoch=39, best_loss=0.20077583193778992",
+  "finished": 1795538581.888366
+ },
+ "ibm:nofusion_ce:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_YCfeD28pKywhHw6i",
+  "started": 1795538584.419997,
+  "pool": "b",
+  "run_id": "r9e66f70",
+  "tops": {
+   "Top_1": 0.40746,
+   "Top_10": 0.71195,
+   "Top_5": 0.64336
+  },
+  "convergence": null,
+  "finished": 1795542750.2079194
+ },
+ "nist:nofusion_ce:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_v3nC2hFJmd39VEpb",
+  "started": 1795542752.7897017,
+  "pool": "b",
+  "run_id": "36d5g3iy",
+  "tops": {
+   "Top_1": 0.39175,
+   "Top_10": 0.73711,
+   "Top_5": 0.67526
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=11, best_value=0.4190231263637543, epochs_trained=22, global_steps=7502, final_lr=3.125e-05, lr_reductions=4, fit_minutes=19.246095875898998, best_loss_epoch=4, best_loss=0.44444966316223145",
+  "finished": 1795545693.4953945
+ },
+ "_phase5": {
+  "status": "done"
+ },
+ "pre:dense_fusion_ce:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_g6hUCY1PwkBSt4PW",
+  "started": 1795536733.922066,
+  "pool": "a",
+  "run_id": "r85b5f4f",
+  "tops": {
+   "Top_1": 0.38428,
+   "Top_10": 0.67188,
+   "Top_5": 0.60059
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=59, best_value=0.3837890625, epochs_trained=70, global_steps=155960, final_lr=1.953125e-06, lr_reductions=8, fit_minutes=1003.2635798096657, best_loss_epoch=37, best_loss=0.21562950313091278",
+  "finished": 1795597236.1127453
+ },
+ "ibm:dense_fusion_ce:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_i6uhJhhbkxJ7F7rx",
+  "started": 1795597238.1023111,
+  "pool": "a",
+  "run_id": "r85b5f4f",
+  "tops": {
+   "Top_1": 0.38597,
+   "Top_10": 0.68809,
+   "Top_5": 0.61647
+  },
+  "convergence": null,
+  "finished": 1795601881.219401
+ },
+ "nist:dense_fusion_ce:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_F9gzy7pL9n8tWDqZ",
+  "started": 1795597239.028176,
+  "pool": "a",
+  "run_id": "p86q6ndx",
+  "tops": {
+   "Top_1": 0.44845,
+   "Top_10": 0.75258,
+   "Top_5": 0.6933
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=26, best_value=0.42930591106414795, epochs_trained=37, global_steps=12617, final_lr=1.953125e-06, lr_reductions=8, fit_minutes=27.437767426172893, best_loss_epoch=3, best_loss=0.4326792061328888",
+  "finished": 1795599806.8415232
+ },
+ "pre:dense_ce:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_ZuTnFCBWmiWBrhie",
+  "started": 1795536734.8373988,
+  "pool": "a",
+  "run_id": "rb2e3cba",
+  "tops": {
+   "Top_1": 0.40088,
+   "Top_10": 0.71436,
+   "Top_5": 0.63281
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=60, best_value=0.40185546875, epochs_trained=71, global_steps=158188, final_lr=1e-06, lr_reductions=9, fit_minutes=753.6113579233487, best_loss_epoch=37, best_loss=0.2058948278427124",
+  "finished": 1795582239.718766
+ },
+ "ibm:dense_ce:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_MhGUZKAcVVm4NzYU",
+  "started": 1795582241.9864962,
+  "pool": "a",
+  "run_id": "rb2e3cba",
+  "tops": {
+   "Top_1": 0.39812,
+   "Top_10": 0.70422,
+   "Top_5": 0.63301
+  },
+  "convergence": null,
+  "finished": 1795585195.7248495
+ },
+ "nist:dense_ce:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_Y7ZCnDvbwwsJ7s4h",
+  "started": 1795582861.5276973,
+  "pool": "b",
+  "run_id": "fagoqoqf",
+  "tops": {
+   "Top_1": 0.40722,
+   "Top_10": 0.74227,
+   "Top_5": 0.6701
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=16, best_value=0.4267352223396301, epochs_trained=27, global_steps=9207, final_lr=1.5625e-05, lr_reductions=5, fit_minutes=14.958834632237751, best_loss_epoch=5, best_loss=0.4465334713459015",
+  "finished": 1795586792.7966952
+ },
+ "pre:dense_fusion_ce:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_Zw2USXvzKdRNhNry",
+  "started": 1795536735.732271,
+  "pool": "a",
+  "run_id": "r2c37cdf",
+  "tops": {
+   "Top_1": 0.38574,
+   "Top_10": 0.68408,
+   "Top_5": 0.60352
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=51, best_value=0.384521484375, epochs_trained=62, global_steps=138136, final_lr=3.90625e-06, lr_reductions=7, fit_minutes=910.5797817468643, best_loss_epoch=36, best_loss=0.21501053869724274",
+  "finished": 1795591718.1799428
+ },
+ "ibm:dense_fusion_ce:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_mpWGTQhpSB9XvUhc",
+  "started": 1795591720.4344912,
+  "pool": "a",
+  "run_id": "r2c37cdf",
+  "tops": {
+   "Top_1": 0.38527,
+   "Top_10": 0.68708,
+   "Top_5": 0.61504
+  },
+  "convergence": null,
+  "finished": 1795595275.0007815
+ },
+ "nist:dense_fusion_ce:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_iQ76qBDgwdE3pmbb",
+  "started": 1795591844.315708,
+  "pool": "b",
+  "run_id": "kw3iwuvq",
+  "tops": {
+   "Top_1": 0.42268,
+   "Top_10": 0.72938,
+   "Top_5": 0.66237
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=22, best_value=0.4190231263637543, epochs_trained=33, global_steps=11253, final_lr=3.90625e-06, lr_reductions=7, fit_minutes=20.338366425037385, best_loss_epoch=2, best_loss=0.4348357617855072",
+  "finished": 1795594907.7945766
+ },
+ "pre:dense_ce:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_6pu6ZqwF4m37YtK2",
+  "started": 1795536736.612165,
+  "pool": "a",
+  "run_id": "r2f40bc7",
+  "tops": {
+   "Top_1": 0.40332,
+   "Top_10": 0.71045,
+   "Top_5": 0.6377
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=62, best_value=0.39501953125, epochs_trained=73, global_steps=162644, final_lr=1e-06, lr_reductions=9, fit_minutes=773.8736768563589, best_loss_epoch=36, best_loss=0.19856543838977814",
+  "finished": 1795583479.8137724
+ },
+ "ibm:dense_ce:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_eM1rzG2Ek5vW4Vf6",
+  "started": 1795585197.9977098,
+  "pool": "a",
+  "run_id": "r2f40bc7",
+  "tops": {
+   "Top_1": 0.40661,
+   "Top_10": 0.70817,
+   "Top_5": 0.63954
+  },
+  "convergence": null,
+  "finished": 1795587407.0725856
+ },
+ "nist:dense_ce:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_SmG8Q3N6BrBaLR9L",
+  "started": 1795583481.2450953,
+  "pool": "a",
+  "run_id": "3vw1wi7g",
+  "tops": {
+   "Top_1": 0.41753,
+   "Top_10": 0.73196,
+   "Top_5": 0.67526
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=25, best_value=0.4215938448905945, epochs_trained=36, global_steps=12276, final_lr=3.90625e-06, lr_reductions=7, fit_minutes=20.276831976572673, best_loss_epoch=3, best_loss=0.4304903745651245",
+  "finished": 1795585811.164186
+ },
+ "pre:dense_fusion_ce:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_czBGeepmD6kyWyN9",
+  "started": 1795536737.5226123,
+  "pool": "b",
+  "run_id": "r20fe56d",
+  "tops": {
+   "Top_1": 0.40186,
+   "Top_10": 0.70508,
+   "Top_5": 0.62549
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=60, best_value=0.39208984375, epochs_trained=71, global_steps=158188, final_lr=1e-06, lr_reductions=9, fit_minutes=856.4106862187385, best_loss_epoch=37, best_loss=0.21326757967472076",
+  "finished": 1795588398.3485262
+ },
+ "ibm:dense_fusion_ce:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_ALbzfBxeBDUGD3Q7",
+  "started": 1795590116.9722636,
+  "pool": "b",
+  "run_id": "r20fe56d",
+  "tops": {
+   "Top_1": 0.39544,
+   "Top_10": 0.69623,
+   "Top_5": 0.62395
+  },
+  "convergence": null,
+  "finished": 1795591842.3063426
+ },
+ "nist:dense_fusion_ce:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_NXsh4tm8aHsjXrgP",
+  "started": 1795588400.3228087,
+  "pool": "b",
+  "run_id": "tufdgncm",
+  "tops": {
+   "Top_1": 0.42526,
+   "Top_10": 0.73969,
+   "Top_5": 0.66495
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=15, best_value=0.42930591106414795, epochs_trained=26, global_steps=8866, final_lr=1.5625e-05, lr_reductions=5, fit_minutes=12.57073209285736, best_loss_epoch=2, best_loss=0.42990535497665405",
+  "finished": 1795590362.1983025
+ },
+ "pre:dense_ce:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_aeQNjzsdZMrvQFqK",
+  "started": 1795545696.0208805,
+  "pool": "b",
+  "run_id": "r5db1b9f",
+  "tops": {
+   "Top_1": 0.39893,
+   "Top_10": 0.70557,
+   "Top_5": 0.62744
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=52, best_value=0.389404296875, epochs_trained=63, global_steps=140364, final_lr=3.90625e-06, lr_reductions=7, fit_minutes=582.0030616164207, best_loss_epoch=35, best_loss=0.2051170915365219",
+  "finished": 1795582860.36378
+ },
+ "ibm:dense_ce:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_Qk28Xb8itWvgCneh",
+  "started": 1795586795.0451474,
+  "pool": "b",
+  "run_id": "r5db1b9f",
+  "tops": {
+   "Top_1": 0.39559,
+   "Top_10": 0.70217,
+   "Top_5": 0.63051
+  },
+  "convergence": null,
+  "finished": 1795590115.2304878
+ },
+ "nist:dense_ce:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_5raUpdwTyDEd3yg5",
+  "started": 1795585812.6096423,
+  "pool": "a",
+  "run_id": "iqljky7s",
+  "tops": {
+   "Top_1": 0.39175,
+   "Top_10": 0.74485,
+   "Top_5": 0.68041
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=21, best_value=0.41388174891471863, epochs_trained=32, global_steps=10912, final_lr=7.8125e-06, lr_reductions=6, fit_minutes=17.079118049144746, best_loss_epoch=3, best_loss=0.4328248202800751",
+  "finished": 1795587899.616798
+ },
+ "pre:nofusion_cw01:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_VGmFNdqqszjHJPi2",
+  "started": 1795587409.0750227,
+  "pool": "a",
+  "run_id": "r80ca5d8",
+  "tops": {
+   "Top_1": 0.3877,
+   "Top_10": 0.69434,
+   "Top_5": 0.625
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=55, best_value=0.39501953125, epochs_trained=66, global_steps=147048, final_lr=1.953125e-06, lr_reductions=8, fit_minutes=955.2626083850861, best_loss_epoch=36, best_loss=0.2077389508485794",
+  "finished": 1795645411.807957
+ },
+ "ibm:nofusion_cw01:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_WdUyHQ2vMBkvMXUp",
+  "started": 1795645413.8874164,
+  "pool": "a",
+  "run_id": "r80ca5d8",
+  "tops": {
+   "Top_1": 0.3973,
+   "Top_10": 0.70179,
+   "Top_5": 0.62991
+  },
+  "convergence": null,
+  "finished": 1795647112.0897105
+ },
+ "nist:nofusion_cw01:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_mtAZevLkLdnxVxZR",
+  "started": 1795645414.7825053,
+  "pool": "a",
+  "run_id": "xfxgzcpq",
+  "tops": {
+   "Top_1": 0.42784,
+   "Top_10": 0.7268,
+   "Top_5": 0.67784
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=20, best_value=0.41645243763923645, epochs_trained=31, global_steps=10571, final_lr=7.8125e-06, lr_reductions=6, fit_minutes=20.740666389465332, best_loss_epoch=5, best_loss=0.44346731901168823",
+  "finished": 1795646869.940015
+ },
+ "pre:nofusion_cw01:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_H7HUK7xHW6iqtUNc",
+  "started": 1795587901.0573053,
+  "pool": "a",
+  "run_id": "r8d20e9a",
+  "tops": {
+   "Top_1": 0.39551,
+   "Top_10": 0.7041,
+   "Top_5": 0.62891
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=63, best_value=0.41162109375, epochs_trained=74, global_steps=164872, final_lr=1e-06, lr_reductions=9, fit_minutes=982.1788538018862, best_loss_epoch=40, best_loss=0.20401383936405182",
+  "finished": 1795648093.7737496
+ },
+ "ibm:nofusion_cw01:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_u9thxEXucJGZWt99",
+  "started": 1795648095.4890723,
+  "pool": "a",
+  "run_id": "r8d20e9a",
+  "tops": {
+   "Top_1": 0.40569,
+   "Top_10": 0.70744,
+   "Top_5": 0.64023
+  },
+  "convergence": null,
+  "finished": 1795649668.0631716
+ },
+ "nist:nofusion_cw01:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_HZT9xR3ccu9Ke37H",
+  "started": 1795648096.385043,
+  "pool": "a",
+  "run_id": "39rmewxx",
+  "tops": {
+   "Top_1": 0.43557,
+   "Top_10": 0.74485,
+   "Top_5": 0.66237
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=14, best_value=0.43187659978866577, epochs_trained=25, global_steps=8525, final_lr=3.125e-05, lr_reductions=4, fit_minutes=12.165763294696808, best_loss_epoch=5, best_loss=0.4455225169658661",
+  "finished": 1795648943.9137754
+ },
+ "pre:nofusion_cw01:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_whRfukfGX13qR8AY",
+  "started": 1795590363.9275875,
+  "pool": "b",
+  "run_id": "rd15fca3",
+  "tops": {
+   "Top_1": 0.40674,
+   "Top_10": 0.70117,
+   "Top_5": 0.63135
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=56, best_value=0.3955078125, epochs_trained=67, global_steps=149276, final_lr=3.90625e-06, lr_reductions=7, fit_minutes=606.9326418836912, best_loss_epoch=38, best_loss=0.20172201097011566",
+  "finished": 1795627719.521898
+ },
+ "ibm:nofusion_cw01:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_ZvhyAZcJYh7CFXKs",
+  "started": 1795627721.5017664,
+  "pool": "b",
+  "run_id": "rd15fca3",
+  "tops": {
+   "Top_1": 0.40317,
+   "Top_10": 0.70927,
+   "Top_5": 0.63796
+  },
+  "convergence": null,
+  "finished": 1795629442.614182
+ },
+ "nist:nofusion_cw01:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_QTRehDWYZSrGNUxe",
+  "started": 1795629444.684431,
+  "pool": "b",
+  "run_id": "vv0y2u8g",
+  "tops": {
+   "Top_1": 0.38402,
+   "Top_10": 0.71392,
+   "Top_5": 0.64433
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=16, best_value=0.41645243763923645, epochs_trained=27, global_steps=9207, final_lr=1.5625e-05, lr_reductions=5, fit_minutes=20.45834781328837, best_loss_epoch=4, best_loss=0.4465413987636566",
+  "finished": 1795630798.0707061
+ },
+ "pre:dense_ce_sin:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_WhEjh7Ss8e4RkMRE",
+  "started": 1795602049.0220807,
+  "pool": "a",
+  "run_id": "r9775fc8",
+  "tops": {
+   "Top_1": 0.02637,
+   "Top_10": 0.12012,
+   "Top_5": 0.08838
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=1, best_value=0.021484375, epochs_trained=12, global_steps=26736, final_lr=0.000125, lr_reductions=2, fit_minutes=111.4131904999415, best_loss_epoch=1, best_loss=0.4944866895675659",
+  "finished": 1795609924.8645108
+ },
+ "ibm:dense_ce_sin:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_RdMcc8R6ard8Kuvz",
+  "started": 1795609926.6039073,
+  "pool": "a",
+  "run_id": "r9775fc8",
+  "tops": {
+   "Top_1": 0.03109,
+   "Top_10": 0.12175,
+   "Top_5": 0.09495
+  },
+  "convergence": null,
+  "finished": 1795611526.4926708
+ },
+ "nist:dense_ce_sin:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_ZdSsUkjnfLmHEjw1",
+  "started": 1795610175.7468019,
+  "pool": "a",
+  "run_id": "3gnsf1ba",
+  "tops": {
+   "Top_1": 0.00258,
+   "Top_10": 0.00258,
+   "Top_5": 0.00258
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=0, best_value=0.0025706940796226263, epochs_trained=11, global_steps=3751, final_lr=0.000125, lr_reductions=2, fit_minutes=5.7838338971138, best_loss_epoch=0, best_loss=1.6031662225723267",
+  "finished": 1795610666.1178308
+ },
+ "pre:dense_ce_sin:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_ABvx5BCLVB64pK3Q",
+  "started": 1795602049.9134247,
+  "pool": "a",
+  "run_id": "rdb46f9b",
+  "tops": {
+   "Top_1": 0.0542,
+   "Top_10": 0.18262,
+   "Top_5": 0.14404
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=1, best_value=0.03662109375, epochs_trained=12, global_steps=26736, final_lr=0.000125, lr_reductions=2, fit_minutes=111.89585637648901, best_loss_epoch=1, best_loss=0.44559115171432495",
+  "finished": 1795610174.2928925
+ },
+ "ibm:dense_ce_sin:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_b9maGvrvCAc4tirS",
+  "started": 1795611528.2617967,
+  "pool": "a",
+  "run_id": "rdb46f9b",
+  "tops": {
+   "Top_1": 0.05275,
+   "Top_10": 0.18403,
+   "Top_5": 0.14458
+  },
+  "convergence": null,
+  "finished": 1795613120.7640848
+ },
+ "nist:dense_ce_sin:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_zZng8JdHgWaM2rLV",
+  "started": 1795610667.5575328,
+  "pool": "a",
+  "run_id": "ffza92nq",
+  "tops": {
+   "Top_1": 0.0,
+   "Top_10": 0.00258,
+   "Top_5": 0.0
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=0, best_value=0.0, epochs_trained=11, global_steps=3751, final_lr=0.000125, lr_reductions=2, fit_minutes=5.0305999676386515, best_loss_epoch=0, best_loss=1.7384707927703857",
+  "finished": 1795611157.8995855
+ },
+ "pre:dense_ce_sin:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_7QWEM2XttKrhG9ir",
+  "started": 1795602050.8281233,
+  "pool": "b",
+  "run_id": "r16ac6b0",
+  "tops": {
+   "Top_1": 0.05664,
+   "Top_10": 0.15918,
+   "Top_5": 0.12842
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=1, best_value=0.027587890625, epochs_trained=12, global_steps=26736, final_lr=0.000125, lr_reductions=2, fit_minutes=62.30020464261373, best_loss_epoch=1, best_loss=0.48295941948890686",
+  "finished": 1795606095.742388
+ },
+ "ibm:dense_ce_sin:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_D3bdPqgdbLsfvjW8",
+  "started": 1795606096.9222045,
+  "pool": "b",
+  "run_id": "r16ac6b0",
+  "tops": {
+   "Top_1": 0.04126,
+   "Top_10": 0.14429,
+   "Top_5": 0.11295
+  },
+  "convergence": null,
+  "finished": 1795607690.034329
+ },
+ "nist:dense_ce_sin:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_cbw8aMy7a3A22fg1",
+  "started": 1795607691.2702136,
+  "pool": "b",
+  "run_id": "a3984c77",
+  "tops": {
+   "Top_1": 0.0,
+   "Top_10": 0.00258,
+   "Top_5": 0.0
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=0, best_value=0.0, epochs_trained=11, global_steps=3751, final_lr=0.000125, lr_reductions=2, fit_minutes=3.981412915388743, best_loss_epoch=0, best_loss=1.777263879776001",
+  "finished": 1795608181.895709
+ },
+ "pre:dense_ce_learned:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_sAFiGdP6i9SLQx6P",
+  "started": 1795608201.6768322,
+  "pool": "b",
+  "run_id": "r3c826b7",
+  "tops": {
+   "Top_1": 0.37744,
+   "Top_10": 0.66211,
+   "Top_5": 0.58447
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=66, best_value=0.3701171875, epochs_trained=77, global_steps=171556, final_lr=1.953125e-06, lr_reductions=8, fit_minutes=375.1801186879476, best_loss_epoch=46, best_loss=0.22569502890110016",
+  "finished": 1795630936.559327
+ },
+ "ibm:dense_ce_learned:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_hMjyj4zPFBF8SdZQ",
+  "started": 1795630938.3883133,
+  "pool": "b",
+  "run_id": "r3c826b7",
+  "tops": {
+   "Top_1": 0.37126,
+   "Top_10": 0.67019,
+   "Top_5": 0.59986
+  },
+  "convergence": null,
+  "finished": 1795632530.4769971
+ },
+ "nist:dense_ce_learned:s1": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_m7JXrNwmkF8nxW3t",
+  "started": 1795630939.28208,
+  "pool": "b",
+  "run_id": "r19gsj4n",
+  "tops": {
+   "Top_1": 0.36856,
+   "Top_10": 0.70103,
+   "Top_5": 0.61598
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=11, best_value=0.3856041133403778, epochs_trained=22, global_steps=7502, final_lr=3.125e-05, lr_reductions=4, fit_minutes=7.823853925863902, best_loss_epoch=1, best_loss=0.44492384791374207",
+  "finished": 1795631552.0810707
+ },
+ "pre:dense_ce_learned:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_3j5SuyFS8A6gvYrw",
+  "started": 1795611159.3453345,
+  "pool": "a",
+  "run_id": "reaf2e3d",
+  "tops": {
+   "Top_1": 0.31494,
+   "Top_10": 0.62549,
+   "Top_5": 0.54395
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=33, best_value=0.300537109375, epochs_trained=44, global_steps=98032, final_lr=0.000125, lr_reductions=2, fit_minutes=402.2360469261805, best_loss_epoch=33, best_loss=0.2291795313358307",
+  "finished": 1795635578.934784
+ },
+ "ibm:dense_ce_learned:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_39jPGXVEmHHCX2XP",
+  "started": 1795635580.4011621,
+  "pool": "a",
+  "run_id": "reaf2e3d",
+  "tops": {
+   "Top_1": 0.32113,
+   "Top_10": 0.63203,
+   "Top_5": 0.55567
+  },
+  "convergence": null,
+  "finished": 1795637404.2471206
+ },
+ "nist:dense_ce_learned:s2": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_9Kf4MGjgcqhchSLP",
+  "started": 1795635581.312492,
+  "pool": "b",
+  "run_id": "obxji8ve",
+  "tops": {
+   "Top_1": 0.0,
+   "Top_10": 0.0,
+   "Top_5": 0.0
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=0, best_value=0.0, epochs_trained=11, global_steps=3751, final_lr=0.000125, lr_reductions=2, fit_minutes=3.0994392156600954, best_loss_epoch=0, best_loss=2.5752179622650146",
+  "finished": 1795635946.5858266
+ },
+ "pre:dense_ce_learned:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_NQS52dZG2GYdbXjP",
+  "started": 1795613122.5257022,
+  "pool": "a",
+  "run_id": "re4395df",
+  "tops": {
+   "Top_1": 0.3374,
+   "Top_10": 0.65625,
+   "Top_5": 0.5918
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=33, best_value=0.322021484375, epochs_trained=44, global_steps=98032, final_lr=0.000125, lr_reductions=2, fit_minutes=403.41570215622585, best_loss_epoch=32, best_loss=0.21735699474811554",
+  "finished": 1795637530.031755
+ },
+ "ibm:dense_ce_learned:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_nJJptBAkzqSRS4Uq",
+  "started": 1795637531.1875646,
+  "pool": "a",
+  "run_id": "re4395df",
+  "tops": {
+   "Top_1": 0.34632,
+   "Top_10": 0.65835,
+   "Top_5": 0.58452
+  },
+  "convergence": null,
+  "finished": 1795639230.4355211
+ },
+ "nist:dense_ce_learned:s3": {
+  "status": "done",
+  "tries": 1,
+  "submission": "raysubmit_azrGtnHvfPPBak23",
+  "started": 1795637532.0793624,
+  "pool": "a",
+  "run_id": "bivxhap3",
+  "tops": {
+   "Top_1": 0.0,
+   "Top_10": 0.0,
+   "Top_5": 0.0
+  },
+  "convergence": "stop_reason=early_stopping, best_epoch=0, best_value=0.0, epochs_trained=11, global_steps=3751, final_lr=0.000125, lr_reductions=2, fit_minutes=5.528251584370931, best_loss_epoch=0, best_loss=2.9596383571624756",
+  "finished": 1795638018.3075674
+ },
+ "_phase4": {
+  "status": "done"
+ }
+}

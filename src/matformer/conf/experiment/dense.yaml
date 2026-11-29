@@ -1,0 +1,8 @@
+# @package _global_
+# Dense FFN decoder, no fusion, lambda = 1 ('Ours, baseline')
+defaults:
+  - override /model: transformer_vit
+
+model:
+  encoder_depth: 6
+  encoder_fusion: null              # decoder reads the last encoder layer only

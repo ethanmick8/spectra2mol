@@ -1,0 +1,8 @@
+_target_: pytorch_lightning.loggers.WandbLogger
+project: ${project_name}
+name: ${run_name}            # Hydra variable for run name
+id: ${run_id}
+resume: "allow"
+save_dir: ${paths.outputs} # W&B local files on the data PVC
+offline: False           # Set to True for air-gapped clusters
+log_model: False

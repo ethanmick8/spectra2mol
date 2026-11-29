@@ -1,0 +1,3 @@
+_target_: matformer.models.components.patching.LinearPatchEmbedding
+patch_size: ${data.patch_size}
+d_model: ${model.d_model}

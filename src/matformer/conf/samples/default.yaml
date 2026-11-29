@@ -1,0 +1,26 @@
+# mode=predict_samples — run a trained checkpoint (run_id= or ckpt_path=) on standalone CSV spectra.
+# Each CSV is two columns: wavenumber, value (header optional). Pass them on the command line:
+#   python -m matformer.main mode=predict_samples +experiment=full_cw01 ckpt_path=... 'samples.csv_paths=[a.csv,b.csv]'
+
+csv_paths: []
+
+# Wavenumber grid the checkpoint was trained on — CSVs are resampled onto it.
+# Must match the `x` column of the training parquet, otherwise every band lands
+# at the wrong position. IR_exp_data_filtered_v2.parquet (ir_exp_data_high_res)
+# is linspace(400, 3982, 1791); the model then sees the first
+# data.truncated_length points of that grid.
+grid_min: 400.0
+grid_max: 3982.0
+grid_points: 1791
+
+# Candidates shown per sample; capped by the model's beam width
+# (model.testing_sample_num).
+top_k: 10
+
+# Set true when the CSV value column is transmittance (or %T) rather than
+# absorbance — converts via A = -log10(T) before resampling. Getting this wrong
+# inverts every band, so check the source of the files.
+transmittance: false
+
+# Name for the separate W&B run; null → "${run_name}_samples"
+wandb_run_name: null

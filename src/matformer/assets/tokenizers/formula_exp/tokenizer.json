@@ -1,0 +1,186 @@
+{
+  "version": "1.0",
+  "truncation": null,
+  "padding": null,
+  "added_tokens": [
+    {
+      "id": 0,
+      "content": "<pad>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 1,
+      "content": "<unk>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 2,
+      "content": "<bos>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 3,
+      "content": "<eos>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    }
+  ],
+  "normalizer": null,
+  "pre_tokenizer": {
+    "type": "Sequence",
+    "pretokenizers": [
+      {
+        "type": "Split",
+        "pattern": {
+          "Regex": "(\\s)"
+        },
+        "behavior": "Removed",
+        "invert": false
+      }
+    ]
+  },
+  "post_processor": {
+    "type": "TemplateProcessing",
+    "single": [
+      {
+        "SpecialToken": {
+          "id": "<bos>",
+          "type_id": 0
+        }
+      },
+      {
+        "Sequence": {
+          "id": "A",
+          "type_id": 0
+        }
+      },
+      {
+        "SpecialToken": {
+          "id": "<eos>",
+          "type_id": 0
+        }
+      }
+    ],
+    "pair": [
+      {
+        "Sequence": {
+          "id": "A",
+          "type_id": 0
+        }
+      },
+      {
+        "Sequence": {
+          "id": "B",
+          "type_id": 1
+        }
+      }
+    ],
+    "special_tokens": {
+      "<bos>": {
+        "id": "<bos>",
+        "ids": [
+          2
+        ],
+        "tokens": [
+          "<bos>"
+        ]
+      },
+      "<eos>": {
+        "id": "<eos>",
+        "ids": [
+          3
+        ],
+        "tokens": [
+          "<eos>"
+        ]
+      }
+    }
+  },
+  "decoder": null,
+  "model": {
+    "type": "WordLevel",
+    "vocab": {
+      "<pad>": 0,
+      "<unk>": 1,
+      "<bos>": 2,
+      "<eos>": 3,
+      "O": 4,
+      "N": 5,
+      "O2": 6,
+      "C8": 7,
+      "C7": 8,
+      "C9": 9,
+      "C6": 10,
+      "C10": 11,
+      "H12": 12,
+      "H10": 13,
+      "S": 14,
+      "Cl": 15,
+      "H14": 16,
+      "N2": 17,
+      "H16": 18,
+      "O3": 19,
+      "H8": 20,
+      "H9": 21,
+      "H6": 22,
+      "C5": 23,
+      "H7": 24,
+      "C11": 25,
+      "H18": 26,
+      "H11": 27,
+      "Cl2": 28,
+      "C4": 29,
+      "C12": 30,
+      "H5": 31,
+      "H20": 32,
+      "H13": 33,
+      "O4": 34,
+      "H4": 35,
+      "H15": 36,
+      "H3": 37,
+      "H22": 38,
+      "N3": 39,
+      "C3": 40,
+      "H17": 41,
+      "Cl3": 42,
+      "S2": 43,
+      "H24": 44,
+      "H2": 45,
+      "H19": 46,
+      "Cl4": 47,
+      "C13": 48,
+      "C2": 49,
+      "H26": 50,
+      "H21": 51,
+      "N4": 52,
+      "O5": 53,
+      "Cl6": 54,
+      "H": 55,
+      "Cl5": 56,
+      "H23": 57,
+      "H25": 58,
+      "H28": 59,
+      "C": 60,
+      "N5": 61,
+      "S4": 62,
+      "Br": 63,
+      "H27": 64
+    },
+    "unk_token": "<unk>"
+  }
+}

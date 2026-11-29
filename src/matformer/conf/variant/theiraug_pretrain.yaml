@@ -1,0 +1,7 @@
+# @package _global_
+# Pretraining augmentation of Alberts et al. 2025: their views and SMILES, plus their pseudo-experimental spectra of the training molecules (built by baselines/alberts/run_mma.py)
+data:
+  augmentations: [smiles]
+  spectral_views: [shift, smooth]
+  n_smiles_augments: 2
+  extra_train_path: ${paths.outputs}/mma/data/full_pseudo.parquet

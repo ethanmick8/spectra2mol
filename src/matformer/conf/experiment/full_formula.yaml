@@ -1,0 +1,25 @@
+# @package _global_
+# Full model with the molecular formula as input, lambda = 0.1
+defaults:
+  - override /model: transformer_vit
+  - override /model/ffn@model.decoder_layer.feed_forward: dense_moe_losn
+
+model:
+  encoder_depth: 6
+  encoder_fusion:
+    method: choquet_id
+  decoder_layer:
+    feed_forward:                   # dense MoE: 8 experts x D/2, all active, induced LOSN
+      gate_scale: false
+      l2_rank: true
+  loss_strategy:
+    weights:
+      contrastive: 0.1            # lambda
+  formula_encoder: true             # formula tokens prepended to the spectrum patches
+
+# The formula vocabulary of IBM-MD (106 tokens) is kept for NIST. Formulas are padded to 12 tokens in every
+# stage: the paper's pretrains read a data cache built at this length (their logged configs say 16).
+data:
+  formula_tokenizer_path: ${paths.formula_tokenizer_sim}
+  formula_vocab_size: 106
+  max_formula_len: 12

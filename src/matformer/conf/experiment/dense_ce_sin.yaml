@@ -1,0 +1,15 @@
+# @package _global_
+# Plain backbone with sinusoidal absolute positions instead of RoPE (does not train; see ESI)
+# Kept for the record: the sinusoidal input encoding scales embeddings by sqrt(d_model), so this arm stops at
+# epoch 1.
+defaults:
+  - override /model: transformer_vit
+  - override /model/loss@model.loss_strategy: ce
+
+model:
+  encoder_depth: 6
+  encoder_fusion: null              # decoder reads the last encoder layer only
+  encoder_layer:
+    pos_enc: sin
+  decoder_layer:
+    pos_enc: sin

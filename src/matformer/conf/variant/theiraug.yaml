@@ -1,0 +1,5 @@
+# @package _global_
+# Fine-tuning augmentation of Alberts et al. 2025 ('combined': shifted and smoothed spectral views, 2 SMILES)
+data:
+  spectral_views: [shift, smooth]
+  n_smiles_augments: 2

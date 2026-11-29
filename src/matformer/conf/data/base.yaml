@@ -1,0 +1,56 @@
+# primary data configuration, override for EXP, GAN data
+
+batch_size: 256
+n_cpus: 5
+data_path: ${paths.ir_sim_data}
+val_split: 0.2
+smiles_column: 'smiles'
+ir_column: 'y'
+ir_seq_len: 400
+spectra_length: 1791 #1625 # controlling resolution of spectra (preprocessing)
+patch_size: 75 # for patch-based transformers
+augmentations: [] #['horiz', 'smiles']
+trained_vocab_path: ${paths.ape_vocab}
+test_verbosity: 1 # evaluate every test batch (subsampling makes reported metrics partial)
+
+# isomer oracle loss (set use_isomer_loss: true to enable)
+#use_isomer_loss: true
+max_isomers_per_sample: 8
+
+# CycleGAN domain transfer (optional)
+gan_checkpoint: null # "${paths.project_root}/results/checkpoints/vdb2r7uz/best-model.ckpt" # null
+gan_generator: "genX"  # "genX" (sim->exp) or "genY" (exp->sim)
+gan_truncated_length: 1776  # length the GAN was trained at (must be divisible by 4)
+
+# tokenization, featurization
+
+formula_tokenizer_path: ${paths.formula_tokenizer_sim}
+formula_vocab_size: 106 # hardcoded, different for EXP
+max_formula_len: 16 # fixed padded length (BOS + element tokens + EOS); null = longest train formula + 4 (legacy: varies with the training subset and shifts the patch positions)
+
+#tokenizer:
+#  _target_: matformer.utils.tokenization.APETokenizer
+
+#tokenizer:  # legacy: SmilesTokenizer, vocab.txt, 591 tokens
+#  _target_: deepchem.feat.smiles_tokenizer.SmilesTokenizer
+#  vocab_file: ${paths.smiles_vocab}
+
+tokenizer:  # WordLevel tokenizer
+  _target_: transformers.AutoTokenizer.from_pretrained
+  pretrained_model_name_or_path: ${paths.ma_tokenizer}
+
+#tokenizer:
+#  _target_: transformers.AutoTokenizer.from_pretrained
+#  pretrained_model_name_or_path: ncfrey/ChemGPT-19M
+
+smiles_vocab_size: 47 # hardcoded, same for EXP
+max_smiles_len: 100
+
+remove_outlier_min_count: 0 # set to 0 to skip removal
+split_manifest: null # molecule-grouped split manifest; null = legacy random split (warns)
+spectral_views: [] # on-the-fly training views: shift (2) and/or smooth (one per sigma); Alberts 2025 'combined'
+smooth_sigmas: [0.75, 1.25]
+extra_train_path: null # parquet (smiles_column + ir_column) added to train once, unaugmented
+aug_seed: ${seed} # deterministic SMILES enumeration per run seed
+compute_frag_weights: false # only the ce_frag loss uses fragment-rarity weights
+cache_dir: ${paths.data_cache}

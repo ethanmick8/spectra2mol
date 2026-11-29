@@ -1,0 +1,5 @@
+# @package _global_
+# Decoder operator screen (ESI): dense FFN (GELU, 2,048). Three-layer encoder with induced-LOSN layer fusion, lambda = 1,
+# trained on NIST from scratch (+stage=scratch).
+defaults:
+  - override /model: transformer_vit

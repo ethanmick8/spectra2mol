@@ -1,0 +1,168 @@
+{
+  "version": "1.0",
+  "truncation": null,
+  "padding": null,
+  "added_tokens": [
+    {
+      "id": 0,
+      "content": "<pad>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 1,
+      "content": "<unk>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 2,
+      "content": "<bos>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 3,
+      "content": "<eos>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    }
+  ],
+  "normalizer": null,
+  "pre_tokenizer": {
+    "type": "Sequence",
+    "pretokenizers": [
+      {
+        "type": "Split",
+        "pattern": {
+          "Regex": "(\\[[^\\]]+]|Br?|Cl?|N|O|S|P|F|I|b|c|n|o|s|p|\\(|\\)|\\.|=|#|-|\\+|\\\\\\\\|\\/|:|~|@|\\?|>|\\*|\\$|\\%[0-9]{2}|[0-9])"
+        },
+        "behavior": "Isolated",
+        "invert": false
+      }
+    ]
+  },
+  "post_processor": {
+    "type": "TemplateProcessing",
+    "single": [
+      {
+        "SpecialToken": {
+          "id": "<bos>",
+          "type_id": 0
+        }
+      },
+      {
+        "Sequence": {
+          "id": "A",
+          "type_id": 0
+        }
+      },
+      {
+        "SpecialToken": {
+          "id": "<eos>",
+          "type_id": 0
+        }
+      }
+    ],
+    "pair": [
+      {
+        "Sequence": {
+          "id": "A",
+          "type_id": 0
+        }
+      },
+      {
+        "Sequence": {
+          "id": "B",
+          "type_id": 1
+        }
+      }
+    ],
+    "special_tokens": {
+      "<bos>": {
+        "id": "<bos>",
+        "ids": [
+          2
+        ],
+        "tokens": [
+          "<bos>"
+        ]
+      },
+      "<eos>": {
+        "id": "<eos>",
+        "ids": [
+          3
+        ],
+        "tokens": [
+          "<eos>"
+        ]
+      }
+    }
+  },
+  "decoder": null,
+  "model": {
+    "type": "WordLevel",
+    "vocab": {
+      "<pad>": 0,
+      "<unk>": 1,
+      "<bos>": 2,
+      "<eos>": 3,
+      "C": 4,
+      "c": 5,
+      "(": 6,
+      ")": 7,
+      "1": 8,
+      "O": 9,
+      "=": 10,
+      "2": 11,
+      "N": 12,
+      "n": 13,
+      "3": 14,
+      "F": 15,
+      "Cl": 16,
+      "-": 17,
+      "S": 18,
+      "4": 19,
+      "#": 20,
+      "[C@@H]": 21,
+      "[C@H]": 22,
+      "[nH]": 23,
+      "Br": 24,
+      "s": 25,
+      "o": 26,
+      "/": 27,
+      "I": 28,
+      "5": 29,
+      "[C@]": 30,
+      "[N+]": 31,
+      "P": 32,
+      "[C@@]": 33,
+      "\\": 34,
+      "[O-]": 35,
+      "[N-]": 36,
+      "[n+]": 37,
+      "6": 38,
+      "[S@]": 39,
+      "[C]": 40,
+      "[O]": 41,
+      "[C-]": 42,
+      "[N]": 43,
+      "[P+]": 44,
+      "[S@@]": 45,
+      "p": 46
+    },
+    "unk_token": "<unk>"
+  }
+}

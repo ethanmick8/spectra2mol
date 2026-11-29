@@ -1,0 +1,398 @@
+{
+ "screenA_dense_s1": {
+  "run_id": "0dbjcs96",
+  "created": "2026-10-27T17:50:12Z",
+  "logged_top1": 0.12886597216129303,
+  "n_runs": 1
+ },
+ "screenA_dense_s2": {
+  "run_id": "7btdca6m",
+  "created": "2026-10-27T22:39:18Z",
+  "logged_top1": 0.16237112879753113,
+  "n_runs": 1
+ },
+ "screenA_dense_s3": {
+  "run_id": "bm7l877w",
+  "created": "2026-10-28T00:56:51Z",
+  "logged_top1": 0.13659793138504028,
+  "n_runs": 1
+ },
+ "screenA_sum_s1": {
+  "run_id": "gqnbixef",
+  "created": "2026-10-27T17:31:22Z",
+  "logged_top1": 0.219072163105011,
+  "n_runs": 1
+ },
+ "screenA_sum_s2": {
+  "run_id": "5lspcqki",
+  "created": "2026-10-27T22:48:19Z",
+  "logged_top1": 0.20618556439876556,
+  "n_runs": 1
+ },
+ "screenA_sum_s3": {
+  "run_id": "kaboac2o",
+  "created": "2026-10-28T01:05:21Z",
+  "logged_top1": 0.2319587618112564,
+  "n_runs": 1
+ },
+ "screenA_softmax_s1": {
+  "run_id": "yru7io7r",
+  "created": "2026-11-04T19:38:25Z",
+  "logged_top1": 0.13917525112628937,
+  "n_runs": 2
+ },
+ "screenA_softmax_s2": {
+  "run_id": "g0bsvlc0",
+  "created": "2026-11-04T20:01:09Z",
+  "logged_top1": 0.16237112879753113,
+  "n_runs": 2
+ },
+ "screenA_softmax_s3": {
+  "run_id": "7zmammez",
+  "created": "2026-11-04T20:25:47Z",
+  "logged_top1": 0.12628865242004395,
+  "n_runs": 2
+ },
+ "screenA_losn_s1": {
+  "run_id": "qwpqu77j",
+  "created": "2026-10-27T18:06:26Z",
+  "logged_top1": 0.11855670064687729,
+  "n_runs": 1
+ },
+ "screenA_losn_s2": {
+  "run_id": "12a6rh13",
+  "created": "2026-10-27T23:18:13Z",
+  "logged_top1": 0.1855670064687729,
+  "n_runs": 1
+ },
+ "screenA_losn_s3": {
+  "run_id": "6ld0279l",
+  "created": "2026-10-28T01:23:17Z",
+  "logged_top1": 0.1855670064687729,
+  "n_runs": 1
+ },
+ "screenA_losn_gs_s1": {
+  "run_id": "ud2q2muv",
+  "created": "2026-10-27T18:38:12Z",
+  "logged_top1": 0.15721648931503296,
+  "n_runs": 1
+ },
+ "screenA_losn_gs_s2": {
+  "run_id": "qljgj0i5",
+  "created": "2026-10-27T23:27:10Z",
+  "logged_top1": 0.1340206116437912,
+  "n_runs": 1
+ },
+ "screenA_losn_gs_s3": {
+  "run_id": "zcjxccue",
+  "created": "2026-10-28T01:32:01Z",
+  "logged_top1": 0.15463916957378387,
+  "n_runs": 1
+ },
+ "screenA_elos_s1": {
+  "run_id": "8ms5ob0i",
+  "created": "2026-10-27T22:57:17Z",
+  "logged_top1": 0.18041236698627472,
+  "n_runs": 1
+ },
+ "screenA_elos_s2": {
+  "run_id": "ng6kz8k2",
+  "created": "2026-10-27T23:35:24Z",
+  "logged_top1": 0.14690721035003662,
+  "n_runs": 1
+ },
+ "screenA_elos_s3": {
+  "run_id": "xnc9vljz",
+  "created": "2026-10-28T01:40:47Z",
+  "logged_top1": 0.08505154401063919,
+  "n_runs": 1
+ },
+ "screenA_chimp_s1": {
+  "run_id": "yjutkkzs",
+  "created": "2026-10-27T19:16:08Z",
+  "logged_top1": 0.23969072103500366,
+  "n_runs": 1
+ },
+ "screenA_chimp_s2": {
+  "run_id": "j5b2649g",
+  "created": "2026-10-27T23:47:23Z",
+  "logged_top1": 0.14690721035003662,
+  "n_runs": 1
+ },
+ "screenA_chimp_s3": {
+  "run_id": "u2w344st",
+  "created": "2026-10-28T01:49:32Z",
+  "logged_top1": 0.13659793138504028,
+  "n_runs": 1
+ },
+ "screenA_chimp_id_s1": {
+  "run_id": "jivwxuzp",
+  "created": "2026-10-27T20:48:54Z",
+  "logged_top1": 0.1855670064687729,
+  "n_runs": 1
+ },
+ "screenA_chimp_id_s2": {
+  "run_id": "q8e0maj5",
+  "created": "2026-10-28T00:21:49Z",
+  "logged_top1": 0.16237112879753113,
+  "n_runs": 1
+ },
+ "screenA_chimp_id_s3": {
+  "run_id": "ad6uelyh",
+  "created": "2026-10-28T02:20:13Z",
+  "logged_top1": 0.21134020388126373,
+  "n_runs": 1
+ },
+ "screenD_e6_none_s1": {
+  "run_id": "uc3pso2b",
+  "created": "2026-10-30T09:15:09Z",
+  "logged_top1": 0.05101171135902405,
+  "n_runs": 2
+ },
+ "screenD_e6_none_s2": {
+  "run_id": "64p0qxer",
+  "created": "2026-10-30T09:15:09Z",
+  "logged_top1": 0.0537264421582222,
+  "n_runs": 1
+ },
+ "screenD_e6_none_s3": {
+  "run_id": "vlgic4hh",
+  "created": "2026-10-30T13:45:30Z",
+  "logged_top1": 0.055146943777799606,
+  "n_runs": 1
+ },
+ "screenD_e6_losn_s1": {
+  "run_id": "i43vbg1h",
+  "created": "2026-10-30T09:15:09Z",
+  "logged_top1": 0.06325957179069519,
+  "n_runs": 2
+ },
+ "screenD_e6_losn_s2": {
+  "run_id": "88dvlwgr",
+  "created": "2026-10-30T09:15:09Z",
+  "logged_top1": 0.058493006974458694,
+  "n_runs": 1
+ },
+ "screenD_e6_losn_s3": {
+  "run_id": "2aiy5sy1",
+  "created": "2026-10-30T13:45:30Z",
+  "logged_top1": 0.05947157368063927,
+  "n_runs": 1
+ },
+ "screenD_e6_choquet_id_s1": {
+  "run_id": "swwzks4a",
+  "created": "2026-10-30T11:27:11Z",
+  "logged_top1": 0.062217872589826584,
+  "n_runs": 1
+ },
+ "screenD_e6_choquet_id_s2": {
+  "run_id": "8xg4eq97",
+  "created": "2026-10-30T13:45:30Z",
+  "logged_top1": 0.06161810830235481,
+  "n_runs": 1
+ },
+ "screenD_e6_choquet_id_s3": {
+  "run_id": "7vudfs9z",
+  "created": "2026-10-30T13:45:30Z",
+  "logged_top1": 0.06433283537626266,
+  "n_runs": 1
+ },
+ "screenD_e8_none_s1": {
+  "run_id": "5r036pj2",
+  "created": "2026-10-30T22:07:28Z",
+  "logged_top1": 0.0517578125,
+  "n_runs": 1
+ },
+ "screenD_e8_none_s2": {
+  "run_id": "y1fqcxtd",
+  "created": "2026-10-30T22:07:28Z",
+  "logged_top1": 0.04833984375,
+  "n_runs": 1
+ },
+ "screenD_e8_none_s3": {
+  "run_id": "5szhcrp9",
+  "created": "2026-10-31T00:26:08Z",
+  "logged_top1": 0.05419921875,
+  "n_runs": 1
+ },
+ "screenD_e8_losn_s1": {
+  "run_id": "te82oz16",
+  "created": "2026-10-30T22:07:28Z",
+  "logged_top1": 0.056640625,
+  "n_runs": 1
+ },
+ "screenD_e8_losn_s2": {
+  "run_id": "0lm5m1nj",
+  "created": "2026-10-31T00:12:25Z",
+  "logged_top1": 0.0576171875,
+  "n_runs": 1
+ },
+ "screenD_e8_losn_s3": {
+  "run_id": "gxmd4g9x",
+  "created": "2026-10-31T00:42:27Z",
+  "logged_top1": 0.07080078125,
+  "n_runs": 1
+ },
+ "screenD_e8_choquet_id_s1": {
+  "run_id": "ficjji40",
+  "created": "2026-10-30T22:07:26Z",
+  "logged_top1": 0.0615234375,
+  "n_runs": 1
+ },
+ "screenD_e8_choquet_id_s2": {
+  "run_id": "a0qb6lt3",
+  "created": "2026-10-31T00:22:36Z",
+  "logged_top1": 0.056640625,
+  "n_runs": 1
+ },
+ "screenD_e8_choquet_id_s3": {
+  "run_id": "bwr8ri3l",
+  "created": "2026-10-31T02:29:24Z",
+  "logged_top1": 0.0634765625,
+  "n_runs": 1
+ },
+ "screenPB_pb_sin_s1": {
+  "run_id": "zl8tcjjs",
+  "created": "2026-11-25T04:49:25Z",
+  "logged_top1": 0.13659793138504028,
+  "n_runs": 1
+ },
+ "screenPB_pb_sin_s2": {
+  "run_id": "7m976gup",
+  "created": "2026-11-25T07:26:39Z",
+  "logged_top1": 0.17783504724502563,
+  "n_runs": 1
+ },
+ "screenPB_pb_sin_s3": {
+  "run_id": "i1lhersz",
+  "created": "2026-11-25T09:39:35Z",
+  "logged_top1": 0.020618556067347527,
+  "n_runs": 1
+ },
+ "screenPB_pb_learned_s1": {
+  "run_id": "dzad3o3m",
+  "created": "2026-11-25T08:54:27Z",
+  "logged_top1": 0.13917525112628937,
+  "n_runs": 1
+ },
+ "screenPB_pb_learned_s2": {
+  "run_id": "wgrbq7u4",
+  "created": "2026-11-25T08:26:21Z",
+  "logged_top1": 0.10567010194063187,
+  "n_runs": 1
+ },
+ "screenPB_pb_learned_s3": {
+  "run_id": "p1lynb15",
+  "created": "2026-11-25T09:43:18Z",
+  "logged_top1": 0.17783504724502563,
+  "n_runs": 1
+ },
+ "screenPB_pb_patch25_s1": {
+  "run_id": "ge9owv0k",
+  "created": "2026-11-25T05:39:33Z",
+  "logged_top1": 0.280927836894989,
+  "n_runs": 1
+ },
+ "screenPB_pb_patch25_s2": {
+  "run_id": "itde4pwg",
+  "created": "2026-11-25T08:59:31Z",
+  "logged_top1": 0.15463916957378387,
+  "n_runs": 1
+ },
+ "screenPB_pb_patch25_s3": {
+  "run_id": "5iy89o77",
+  "created": "2026-11-25T10:07:18Z",
+  "logged_top1": 0.29123711585998535,
+  "n_runs": 1
+ },
+ "screenPB_pb_patch150_s1": {
+  "run_id": "2hjw9vm3",
+  "created": "2026-11-25T06:15:33Z",
+  "logged_top1": 0.2706185579299927,
+  "n_runs": 1
+ },
+ "screenPB_pb_patch150_s2": {
+  "run_id": "eu6a6dne",
+  "created": "2026-11-25T09:16:04Z",
+  "logged_top1": 0.2835051417350769,
+  "n_runs": 1
+ },
+ "screenPB_pb_patch150_s3": {
+  "run_id": "2hnvvjdx",
+  "created": "2026-11-25T10:16:38Z",
+  "logged_top1": 0.280927836894989,
+  "n_runs": 1
+ },
+ "screenNC_nc_full_s1": {
+  "run_id": "jp5edyfg",
+  "created": "2026-11-24T17:51:08Z",
+  "logged_top1": 0.29381442070007324,
+  "n_runs": 1
+ },
+ "screenNC_nc_full_s2": {
+  "run_id": "6dvi3p0u",
+  "created": "2026-11-25T04:59:37Z",
+  "logged_top1": 0.33762887120246887,
+  "n_runs": 1
+ },
+ "screenNC_nc_full_s3": {
+  "run_id": "cxvvuvi8",
+  "created": "2026-11-25T07:30:15Z",
+  "logged_top1": 0.32216495275497437,
+  "n_runs": 1
+ },
+ "screenNC_nc_none_s1": {
+  "run_id": "neplalmk",
+  "created": "2026-11-24T16:42:48Z",
+  "logged_top1": 0.3041236996650696,
+  "n_runs": 1
+ },
+ "screenNC_nc_none_s2": {
+  "run_id": "v7dawjng",
+  "created": "2026-11-25T06:04:50Z",
+  "logged_top1": 0.25773194432258606,
+  "n_runs": 1
+ },
+ "screenNC_nc_none_s3": {
+  "run_id": "jlep6x68",
+  "created": "2026-11-25T08:21:08Z",
+  "logged_top1": 0.3041236996650696,
+  "n_runs": 1
+ },
+ "screenNC_nc_dense_fusion_s1": {
+  "run_id": "kq22ild1",
+  "created": "2026-11-25T08:55:20Z",
+  "logged_top1": 0.3144329786300659,
+  "n_runs": 1
+ },
+ "screenNC_nc_dense_fusion_s2": {
+  "run_id": "ku2wgqrs",
+  "created": "2026-11-25T06:32:04Z",
+  "logged_top1": 0.34020617604255676,
+  "n_runs": 1
+ },
+ "screenNC_nc_dense_fusion_s3": {
+  "run_id": "8nvyex1a",
+  "created": "2026-11-25T09:13:14Z",
+  "logged_top1": 0.35567009449005127,
+  "n_runs": 1
+ },
+ "screenNC_nc_dense_s1": {
+  "run_id": "nbxqgs40",
+  "created": "2026-11-24T18:40:50Z",
+  "logged_top1": 0.29123711585998535,
+  "n_runs": 1
+ },
+ "screenNC_nc_dense_s2": {
+  "run_id": "yi39bh68",
+  "created": "2026-11-25T07:01:32Z",
+  "logged_top1": 0.27577319741249084,
+  "n_runs": 1
+ },
+ "screenNC_nc_dense_s3": {
+  "run_id": "162yer0z",
+  "created": "2026-11-25T09:31:48Z",
+  "logged_top1": 0.27577319741249084,
+  "n_runs": 1
+ }
+}

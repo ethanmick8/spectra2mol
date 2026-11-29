@@ -1,0 +1,761 @@
+[
+ {
+  "jid": "nist:full:s1",
+  "rid": "4gl8zrxh",
+  "args": [
+   "data=nist",
+   "model=transformer_vit",
+   "model/ffn@model.decoder_layer.feed_forward=dense_moe_losn",
+   "++model.decoder_layer.feed_forward.gate_scale=false",
+   "++model.decoder_layer.feed_forward.l2_rank=true",
+   "model.encoder_depth=6",
+   "model.encoder_fusion.method=choquet_id",
+   "seed=1"
+  ]
+ },
+ {
+  "jid": "nist:full:s2",
+  "rid": "xmikgwc0",
+  "args": [
+   "data=nist",
+   "model=transformer_vit",
+   "model/ffn@model.decoder_layer.feed_forward=dense_moe_losn",
+   "++model.decoder_layer.feed_forward.gate_scale=false",
+   "++model.decoder_layer.feed_forward.l2_rank=true",
+   "model.encoder_depth=6",
+   "model.encoder_fusion.method=choquet_id",
+   "seed=2"
+  ]
+ },
+ {
+  "jid": "nist:full:s3",
+  "rid": "l7wmflat",
+  "args": [
+   "data=nist",
+   "model=transformer_vit",
+   "model/ffn@model.decoder_layer.feed_forward=dense_moe_losn",
+   "++model.decoder_layer.feed_forward.gate_scale=false",
+   "++model.decoder_layer.feed_forward.l2_rank=true",
+   "model.encoder_depth=6",
+   "model.encoder_fusion.method=choquet_id",
+   "seed=3"
+  ]
+ },
+ {
+  "jid": "nist:dense:s1",
+  "rid": "vtdts8ke",
+  "args": [
+   "data=nist",
+   "model=transformer_vit",
+   "model.encoder_depth=6",
+   "~model.encoder_fusion",
+   "seed=1"
+  ]
+ },
+ {
+  "jid": "nist:dense:s2",
+  "rid": "g02jq5x1",
+  "args": [
+   "data=nist",
+   "model=transformer_vit",
+   "model.encoder_depth=6",
+   "~model.encoder_fusion",
+   "seed=2"
+  ]
+ },
+ {
+  "jid": "nist:dense:s3",
+  "rid": "yzicetmk",
+  "args": [
+   "data=nist",
+   "model=transformer_vit",
+   "model.encoder_depth=6",
+   "~model.encoder_fusion",
+   "seed=3"
+  ]
+ },
+ {
+  "jid": "nist:nofusion:s1",
+  "rid": "ms1ho1dj",
+  "args": [
+   "data=nist",
+   "model=transformer_vit",
+   "model/ffn@model.decoder_layer.feed_forward=dense_moe_losn",
+   "++model.decoder_layer.feed_forward.gate_scale=false",
+   "++model.decoder_layer.feed_forward.l2_rank=true",
+   "model.encoder_depth=6",
+   "~model.encoder_fusion",
+   "seed=1"
+  ]
+ },
+ {
+  "jid": "nist:nofusion:s2",
+  "rid": "495zlnhq",
+  "args": [
+   "data=nist",
+   "model=transformer_vit",
+   "model/ffn@model.decoder_layer.feed_forward=dense_moe_losn",
+   "++model.decoder_layer.feed_forward.gate_scale=false",
+   "++model.decoder_layer.feed_forward.l2_rank=true",
+   "model.encoder_depth=6",
+   "~model.encoder_fusion",
+   "seed=2"
+  ]
+ },
+ {
+  "jid": "nist:nofusion:s3",
+  "rid": "t2p6te45",
+  "args": [
+   "data=nist",
+   "model=transformer_vit",
+   "model/ffn@model.decoder_layer.feed_forward=dense_moe_losn",
+   "++model.decoder_layer.feed_forward.gate_scale=false",
+   "++model.decoder_layer.feed_forward.l2_rank=true",
+   "model.encoder_depth=6",
+   "~model.encoder_fusion",
+   "seed=3"
+  ]
+ },
+ {
+  "jid": "nist:dense_fusion:s1",
+  "rid": "xdvfcn0h",
+  "args": [
+   "data=nist",
+   "model=transformer_vit",
+   "model.encoder_depth=6",
+   "model.encoder_fusion.method=choquet_id",
+   "seed=1"
+  ]
+ },
+ {
+  "jid": "nist:dense_fusion:s2",
+  "rid": "i0s6rzsu",
+  "args": [
+   "data=nist",
+   "model=transformer_vit",
+   "model.encoder_depth=6",
+   "model.encoder_fusion.method=choquet_id",
+   "seed=2"
+  ]
+ },
+ {
+  "jid": "nist:dense_fusion:s3",
+  "rid": "lgzhu1lr",
+  "args": [
+   "data=nist",
+   "model=transformer_vit",
+   "model.encoder_depth=6",
+   "model.encoder_fusion.method=choquet_id",
+   "seed=3"
+  ]
+ },
+ {
+  "jid": "nist:nococa:s1",
+  "rid": "41zkmyfy",
+  "args": [
+   "data=nist",
+   "model=transformer_vit",
+   "model/ffn@model.decoder_layer.feed_forward=dense_moe_losn",
+   "++model.decoder_layer.feed_forward.gate_scale=false",
+   "++model.decoder_layer.feed_forward.l2_rank=true",
+   "model.encoder_depth=6",
+   "model.encoder_fusion.method=choquet_id",
+   "model/loss@model.loss_strategy=ce",
+   "seed=1"
+  ]
+ },
+ {
+  "jid": "nist:nococa:s2",
+  "rid": "mbjke5x2",
+  "args": [
+   "data=nist",
+   "model=transformer_vit",
+   "model/ffn@model.decoder_layer.feed_forward=dense_moe_losn",
+   "++model.decoder_layer.feed_forward.gate_scale=false",
+   "++model.decoder_layer.feed_forward.l2_rank=true",
+   "model.encoder_depth=6",
+   "model.encoder_fusion.method=choquet_id",
+   "model/loss@model.loss_strategy=ce",
+   "seed=2"
+  ]
+ },
+ {
+  "jid": "nist:nococa:s3",
+  "rid": "erhir0mk",
+  "args": [
+   "data=nist",
+   "model=transformer_vit",
+   "model/ffn@model.decoder_layer.feed_forward=dense_moe_losn",
+   "++model.decoder_layer.feed_forward.gate_scale=false",
+   "++model.decoder_layer.feed_forward.l2_rank=true",
+   "model.encoder_depth=6",
+   "model.encoder_fusion.method=choquet_id",
+   "model/loss@model.loss_strategy=ce",
+   "seed=3"
+  ]
+ },
+ {
+  "jid": "nist:fu_mean:s1",
+  "rid": "3cvctzfb",
+  "args": [
+   "data=nist",
+   "model=transformer_vit",
+   "model/ffn@model.decoder_layer.feed_forward=dense_moe_losn",
+   "++model.decoder_layer.feed_forward.gate_scale=false",
+   "++model.decoder_layer.feed_forward.l2_rank=true",
+   "model.encoder_depth=6",
+   "model.encoder_fusion.method=simple_mean",
+   "seed=1"
+  ]
+ },
+ {
+  "jid": "nist:fu_mean:s2",
+  "rid": "l6povpsg",
+  "args": [
+   "data=nist",
+   "model=transformer_vit",
+   "model/ffn@model.decoder_layer.feed_forward=dense_moe_losn",
+   "++model.decoder_layer.feed_forward.gate_scale=false",
+   "++model.decoder_layer.feed_forward.l2_rank=true",
+   "model.encoder_depth=6",
+   "model.encoder_fusion.method=simple_mean",
+   "seed=2"
+  ]
+ },
+ {
+  "jid": "nist:fu_mean:s3",
+  "rid": "ayfhehpw",
+  "args": [
+   "data=nist",
+   "model=transformer_vit",
+   "model/ffn@model.decoder_layer.feed_forward=dense_moe_losn",
+   "++model.decoder_layer.feed_forward.gate_scale=false",
+   "++model.decoder_layer.feed_forward.l2_rank=true",
+   "model.encoder_depth=6",
+   "model.encoder_fusion.method=simple_mean",
+   "seed=3"
+  ]
+ },
+ {
+  "jid": "nist:fu_gate:s1",
+  "rid": "znuqo8ls",
+  "args": [
+   "data=nist",
+   "model=transformer_vit",
+   "model/ffn@model.decoder_layer.feed_forward=dense_moe_losn",
+   "++model.decoder_layer.feed_forward.gate_scale=false",
+   "++model.decoder_layer.feed_forward.l2_rank=true",
+   "model.encoder_depth=6",
+   "model.encoder_fusion.method=standard",
+   "seed=1"
+  ]
+ },
+ {
+  "jid": "nist:fu_gate:s2",
+  "rid": "j4wl57mc",
+  "args": [
+   "data=nist",
+   "model=transformer_vit",
+   "model/ffn@model.decoder_layer.feed_forward=dense_moe_losn",
+   "++model.decoder_layer.feed_forward.gate_scale=false",
+   "++model.decoder_layer.feed_forward.l2_rank=true",
+   "model.encoder_depth=6",
+   "model.encoder_fusion.method=standard",
+   "seed=2"
+  ]
+ },
+ {
+  "jid": "nist:fu_gate:s3",
+  "rid": "9gi83l5b",
+  "args": [
+   "data=nist",
+   "model=transformer_vit",
+   "model/ffn@model.decoder_layer.feed_forward=dense_moe_losn",
+   "++model.decoder_layer.feed_forward.gate_scale=false",
+   "++model.decoder_layer.feed_forward.l2_rank=true",
+   "model.encoder_depth=6",
+   "model.encoder_fusion.method=standard",
+   "seed=3"
+  ]
+ },
+ {
+  "jid": "nist:full_l0:s1",
+  "rid": "f0jcz3cq",
+  "args": [
+   "data=nist",
+   "model=transformer_vit",
+   "model/ffn@model.decoder_layer.feed_forward=dense_moe_losn",
+   "++model.decoder_layer.feed_forward.gate_scale=false",
+   "++model.decoder_layer.feed_forward.l2_rank=true",
+   "model.encoder_depth=6",
+   "model.encoder_fusion.method=choquet_id",
+   "model.fusion_reg_loss=false",
+   "seed=1"
+  ]
+ },
+ {
+  "jid": "nist:full_l0:s2",
+  "rid": "4tapi044",
+  "args": [
+   "data=nist",
+   "model=transformer_vit",
+   "model/ffn@model.decoder_layer.feed_forward=dense_moe_losn",
+   "++model.decoder_layer.feed_forward.gate_scale=false",
+   "++model.decoder_layer.feed_forward.l2_rank=true",
+   "model.encoder_depth=6",
+   "model.encoder_fusion.method=choquet_id",
+   "model.fusion_reg_loss=false",
+   "seed=2"
+  ]
+ },
+ {
+  "jid": "nist:full_l0:s3",
+  "rid": "yjndxua5",
+  "args": [
+   "data=nist",
+   "model=transformer_vit",
+   "model/ffn@model.decoder_layer.feed_forward=dense_moe_losn",
+   "++model.decoder_layer.feed_forward.gate_scale=false",
+   "++model.decoder_layer.feed_forward.l2_rank=true",
+   "model.encoder_depth=6",
+   "model.encoder_fusion.method=choquet_id",
+   "model.fusion_reg_loss=false",
+   "seed=3"
+  ]
+ },
+ {
+  "jid": "nist:full_formula:s1",
+  "rid": "qv8o9xjy",
+  "args": [
+   "data=nist",
+   "'data.formula_tokenizer_path=${paths.formula_tokenizer_sim}'",
+   "data.formula_vocab_size=106",
+   "data.max_formula_len=12",
+   "model=transformer_vit",
+   "model/ffn@model.decoder_layer.feed_forward=dense_moe_losn",
+   "++model.decoder_layer.feed_forward.gate_scale=false",
+   "++model.decoder_layer.feed_forward.l2_rank=true",
+   "model.encoder_depth=6",
+   "model.encoder_fusion.method=choquet_id",
+   "model.formula_encoder=true",
+   "model.loss_strategy.weights.contrastive=0.1",
+   "seed=1"
+  ]
+ },
+ {
+  "jid": "nist:full_formula:s2",
+  "rid": "zr95b4sz",
+  "args": [
+   "data=nist",
+   "'data.formula_tokenizer_path=${paths.formula_tokenizer_sim}'",
+   "data.formula_vocab_size=106",
+   "data.max_formula_len=12",
+   "model=transformer_vit",
+   "model/ffn@model.decoder_layer.feed_forward=dense_moe_losn",
+   "++model.decoder_layer.feed_forward.gate_scale=false",
+   "++model.decoder_layer.feed_forward.l2_rank=true",
+   "model.encoder_depth=6",
+   "model.encoder_fusion.method=choquet_id",
+   "model.formula_encoder=true",
+   "model.loss_strategy.weights.contrastive=0.1",
+   "seed=2"
+  ]
+ },
+ {
+  "jid": "nist:full_formula:s3",
+  "rid": "lg6xw99f",
+  "args": [
+   "data=nist",
+   "'data.formula_tokenizer_path=${paths.formula_tokenizer_sim}'",
+   "data.formula_vocab_size=106",
+   "data.max_formula_len=12",
+   "model=transformer_vit",
+   "model/ffn@model.decoder_layer.feed_forward=dense_moe_losn",
+   "++model.decoder_layer.feed_forward.gate_scale=false",
+   "++model.decoder_layer.feed_forward.l2_rank=true",
+   "model.encoder_depth=6",
+   "model.encoder_fusion.method=choquet_id",
+   "model.formula_encoder=true",
+   "model.loss_strategy.weights.contrastive=0.1",
+   "seed=3"
+  ]
+ },
+ {
+  "jid": "nist:dense_formula:s1",
+  "rid": "j6pm0av0",
+  "args": [
+   "data=nist",
+   "'data.formula_tokenizer_path=${paths.formula_tokenizer_sim}'",
+   "data.formula_vocab_size=106",
+   "data.max_formula_len=12",
+   "model=transformer_vit",
+   "model.encoder_depth=6",
+   "~model.encoder_fusion",
+   "model.formula_encoder=true",
+   "model.loss_strategy.weights.contrastive=0.1",
+   "seed=1"
+  ]
+ },
+ {
+  "jid": "nist:dense_formula:s2",
+  "rid": "gsn4pcvd",
+  "args": [
+   "data=nist",
+   "'data.formula_tokenizer_path=${paths.formula_tokenizer_sim}'",
+   "data.formula_vocab_size=106",
+   "data.max_formula_len=12",
+   "model=transformer_vit",
+   "model.encoder_depth=6",
+   "~model.encoder_fusion",
+   "model.formula_encoder=true",
+   "model.loss_strategy.weights.contrastive=0.1",
+   "seed=2"
+  ]
+ },
+ {
+  "jid": "nist:dense_formula:s3",
+  "rid": "llvy95t4",
+  "args": [
+   "data=nist",
+   "'data.formula_tokenizer_path=${paths.formula_tokenizer_sim}'",
+   "data.formula_vocab_size=106",
+   "data.max_formula_len=12",
+   "model=transformer_vit",
+   "model.encoder_depth=6",
+   "~model.encoder_fusion",
+   "model.formula_encoder=true",
+   "model.loss_strategy.weights.contrastive=0.1",
+   "seed=3"
+  ]
+ },
+ {
+  "jid": "nist_noaug:full:s1",
+  "rid": "v48owduy",
+  "args": [
+   "data=nist",
+   "data.augmentations=[]",
+   "model=transformer_vit",
+   "model/ffn@model.decoder_layer.feed_forward=dense_moe_losn",
+   "++model.decoder_layer.feed_forward.gate_scale=false",
+   "++model.decoder_layer.feed_forward.l2_rank=true",
+   "model.encoder_depth=6",
+   "model.encoder_fusion.method=choquet_id",
+   "seed=1"
+  ]
+ },
+ {
+  "jid": "nist_noaug:full:s2",
+  "rid": "6leqyljr",
+  "args": [
+   "data=nist",
+   "data.augmentations=[]",
+   "model=transformer_vit",
+   "model/ffn@model.decoder_layer.feed_forward=dense_moe_losn",
+   "++model.decoder_layer.feed_forward.gate_scale=false",
+   "++model.decoder_layer.feed_forward.l2_rank=true",
+   "model.encoder_depth=6",
+   "model.encoder_fusion.method=choquet_id",
+   "seed=2"
+  ]
+ },
+ {
+  "jid": "nist_noaug:full:s3",
+  "rid": "durichcb",
+  "args": [
+   "data=nist",
+   "data.augmentations=[]",
+   "model=transformer_vit",
+   "model/ffn@model.decoder_layer.feed_forward=dense_moe_losn",
+   "++model.decoder_layer.feed_forward.gate_scale=false",
+   "++model.decoder_layer.feed_forward.l2_rank=true",
+   "model.encoder_depth=6",
+   "model.encoder_fusion.method=choquet_id",
+   "seed=3"
+  ]
+ },
+ {
+  "jid": "scratch:full:s1",
+  "rid": "yyvztmzb",
+  "args": [
+   "data=nist",
+   "model=transformer_vit",
+   "model/ffn@model.decoder_layer.feed_forward=dense_moe_losn",
+   "++model.decoder_layer.feed_forward.gate_scale=false",
+   "++model.decoder_layer.feed_forward.l2_rank=true",
+   "model.encoder_depth=6",
+   "model.encoder_fusion.method=choquet_id",
+   "seed=1"
+  ]
+ },
+ {
+  "jid": "scratch:full:s2",
+  "rid": "c25bkmq4",
+  "args": [
+   "data=nist",
+   "model=transformer_vit",
+   "model/ffn@model.decoder_layer.feed_forward=dense_moe_losn",
+   "++model.decoder_layer.feed_forward.gate_scale=false",
+   "++model.decoder_layer.feed_forward.l2_rank=true",
+   "model.encoder_depth=6",
+   "model.encoder_fusion.method=choquet_id",
+   "seed=2"
+  ]
+ },
+ {
+  "jid": "scratch:full:s3",
+  "rid": "nxtk2h4i",
+  "args": [
+   "data=nist",
+   "model=transformer_vit",
+   "model/ffn@model.decoder_layer.feed_forward=dense_moe_losn",
+   "++model.decoder_layer.feed_forward.gate_scale=false",
+   "++model.decoder_layer.feed_forward.l2_rank=true",
+   "model.encoder_depth=6",
+   "model.encoder_fusion.method=choquet_id",
+   "seed=3"
+  ]
+ },
+ {
+  "jid": "nist_scaffold:full:s1",
+  "rid": "5pdbevgu",
+  "args": [
+   "data=nist",
+   "'data.split_manifest=${paths.splits}/nist_scaffold.parquet'",
+   "model=transformer_vit",
+   "model/ffn@model.decoder_layer.feed_forward=dense_moe_losn",
+   "++model.decoder_layer.feed_forward.gate_scale=false",
+   "++model.decoder_layer.feed_forward.l2_rank=true",
+   "model.encoder_depth=6",
+   "model.encoder_fusion.method=choquet_id",
+   "seed=1"
+  ]
+ },
+ {
+  "jid": "nist_scaffold:full:s2",
+  "rid": "n5jqa9rs",
+  "args": [
+   "data=nist",
+   "'data.split_manifest=${paths.splits}/nist_scaffold.parquet'",
+   "model=transformer_vit",
+   "model/ffn@model.decoder_layer.feed_forward=dense_moe_losn",
+   "++model.decoder_layer.feed_forward.gate_scale=false",
+   "++model.decoder_layer.feed_forward.l2_rank=true",
+   "model.encoder_depth=6",
+   "model.encoder_fusion.method=choquet_id",
+   "seed=2"
+  ]
+ },
+ {
+  "jid": "nist_scaffold:full:s3",
+  "rid": "lpz3j94o",
+  "args": [
+   "data=nist",
+   "'data.split_manifest=${paths.splits}/nist_scaffold.parquet'",
+   "model=transformer_vit",
+   "model/ffn@model.decoder_layer.feed_forward=dense_moe_losn",
+   "++model.decoder_layer.feed_forward.gate_scale=false",
+   "++model.decoder_layer.feed_forward.l2_rank=true",
+   "model.encoder_depth=6",
+   "model.encoder_fusion.method=choquet_id",
+   "seed=3"
+  ]
+ },
+ {
+  "jid": "nist_scaffold:dense:s1",
+  "rid": "l0ape32x",
+  "args": [
+   "data=nist",
+   "'data.split_manifest=${paths.splits}/nist_scaffold.parquet'",
+   "model=transformer_vit",
+   "model.encoder_depth=6",
+   "~model.encoder_fusion",
+   "seed=1"
+  ]
+ },
+ {
+  "jid": "nist_scaffold:dense:s2",
+  "rid": "5168vy4g",
+  "args": [
+   "data=nist",
+   "'data.split_manifest=${paths.splits}/nist_scaffold.parquet'",
+   "model=transformer_vit",
+   "model.encoder_depth=6",
+   "~model.encoder_fusion",
+   "seed=2"
+  ]
+ },
+ {
+  "jid": "nist_scaffold:dense:s3",
+  "rid": "p4w9ekpu",
+  "args": [
+   "data=nist",
+   "'data.split_manifest=${paths.splits}/nist_scaffold.parquet'",
+   "model=transformer_vit",
+   "model.encoder_depth=6",
+   "~model.encoder_fusion",
+   "seed=3"
+  ]
+ },
+ {
+  "jid": "nist:nofusion_ce:s1",
+  "rid": "xjn2ovr6",
+  "args": [
+   "data=nist",
+   "model=transformer_vit",
+   "model/ffn@model.decoder_layer.feed_forward=dense_moe_losn",
+   "++model.decoder_layer.feed_forward.gate_scale=false",
+   "++model.decoder_layer.feed_forward.l2_rank=true",
+   "model.encoder_depth=6",
+   "~model.encoder_fusion",
+   "model/loss@model.loss_strategy=ce",
+   "seed=1"
+  ]
+ },
+ {
+  "jid": "nist:nofusion_ce:s2",
+  "rid": "q6twcbnp",
+  "args": [
+   "data=nist",
+   "model=transformer_vit",
+   "model/ffn@model.decoder_layer.feed_forward=dense_moe_losn",
+   "++model.decoder_layer.feed_forward.gate_scale=false",
+   "++model.decoder_layer.feed_forward.l2_rank=true",
+   "model.encoder_depth=6",
+   "~model.encoder_fusion",
+   "model/loss@model.loss_strategy=ce",
+   "seed=2"
+  ]
+ },
+ {
+  "jid": "nist:nofusion_ce:s3",
+  "rid": "36d5g3iy",
+  "args": [
+   "data=nist",
+   "model=transformer_vit",
+   "model/ffn@model.decoder_layer.feed_forward=dense_moe_losn",
+   "++model.decoder_layer.feed_forward.gate_scale=false",
+   "++model.decoder_layer.feed_forward.l2_rank=true",
+   "model.encoder_depth=6",
+   "~model.encoder_fusion",
+   "model/loss@model.loss_strategy=ce",
+   "seed=3"
+  ]
+ },
+ {
+  "jid": "nist:nofusion_cw01:s1",
+  "rid": "xfxgzcpq",
+  "args": [
+   "data=nist",
+   "model=transformer_vit",
+   "model/ffn@model.decoder_layer.feed_forward=dense_moe_losn",
+   "++model.decoder_layer.feed_forward.gate_scale=false",
+   "++model.decoder_layer.feed_forward.l2_rank=true",
+   "model.encoder_depth=6",
+   "~model.encoder_fusion",
+   "model.loss_strategy.weights.contrastive=0.1",
+   "seed=1"
+  ]
+ },
+ {
+  "jid": "nist:nofusion_cw01:s2",
+  "rid": "39rmewxx",
+  "args": [
+   "data=nist",
+   "model=transformer_vit",
+   "model/ffn@model.decoder_layer.feed_forward=dense_moe_losn",
+   "++model.decoder_layer.feed_forward.gate_scale=false",
+   "++model.decoder_layer.feed_forward.l2_rank=true",
+   "model.encoder_depth=6",
+   "~model.encoder_fusion",
+   "model.loss_strategy.weights.contrastive=0.1",
+   "seed=2"
+  ]
+ },
+ {
+  "jid": "nist:nofusion_cw01:s3",
+  "rid": "vv0y2u8g",
+  "args": [
+   "data=nist",
+   "model=transformer_vit",
+   "model/ffn@model.decoder_layer.feed_forward=dense_moe_losn",
+   "++model.decoder_layer.feed_forward.gate_scale=false",
+   "++model.decoder_layer.feed_forward.l2_rank=true",
+   "model.encoder_depth=6",
+   "~model.encoder_fusion",
+   "model.loss_strategy.weights.contrastive=0.1",
+   "seed=3"
+  ]
+ },
+ {
+  "jid": "nist:dense_ce:s1",
+  "rid": "fagoqoqf",
+  "args": [
+   "data=nist",
+   "model=transformer_vit",
+   "model.encoder_depth=6",
+   "~model.encoder_fusion",
+   "model/loss@model.loss_strategy=ce",
+   "seed=1"
+  ]
+ },
+ {
+  "jid": "nist:dense_ce:s2",
+  "rid": "3vw1wi7g",
+  "args": [
+   "data=nist",
+   "model=transformer_vit",
+   "model.encoder_depth=6",
+   "~model.encoder_fusion",
+   "model/loss@model.loss_strategy=ce",
+   "seed=2"
+  ]
+ },
+ {
+  "jid": "nist:dense_ce:s3",
+  "rid": "iqljky7s",
+  "args": [
+   "data=nist",
+   "model=transformer_vit",
+   "model.encoder_depth=6",
+   "~model.encoder_fusion",
+   "model/loss@model.loss_strategy=ce",
+   "seed=3"
+  ]
+ },
+ {
+  "jid": "nist:dense_fusion_ce:s1",
+  "rid": "p86q6ndx",
+  "args": [
+   "data=nist",
+   "model=transformer_vit",
+   "model.encoder_depth=6",
+   "model.encoder_fusion.method=choquet_id",
+   "model/loss@model.loss_strategy=ce",
+   "seed=1"
+  ]
+ },
+ {
+  "jid": "nist:dense_fusion_ce:s2",
+  "rid": "kw3iwuvq",
+  "args": [
+   "data=nist",
+   "model=transformer_vit",
+   "model.encoder_depth=6",
+   "model.encoder_fusion.method=choquet_id",
+   "model/loss@model.loss_strategy=ce",
+   "seed=2"
+  ]
+ },
+ {
+  "jid": "nist:dense_fusion_ce:s3",
+  "rid": "tufdgncm",
+  "args": [
+   "data=nist",
+   "model=transformer_vit",
+   "model.encoder_depth=6",
+   "model.encoder_fusion.method=choquet_id",
+   "model/loss@model.loss_strategy=ce",
+   "seed=3"
+  ]
+ }
+]

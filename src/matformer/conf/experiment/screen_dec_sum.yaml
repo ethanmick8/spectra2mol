@@ -1,0 +1,13 @@
+# @package _global_
+# Decoder operator screen (ESI): unweighted sum of the 8 experts (w_k = 1, fixed). Three-layer encoder with induced-LOSN layer fusion, lambda = 1,
+# trained on NIST from scratch (+stage=scratch).
+defaults:
+  - override /model: transformer_vit
+  - override /model/ffn@model.decoder_layer.feed_forward: dense_moe_losn
+
+model:
+  decoder_layer:
+    feed_forward:
+      gate_scale: false
+      l2_rank: true
+      aggregator_trainable: false

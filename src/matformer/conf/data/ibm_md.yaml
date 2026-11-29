@@ -1,0 +1,16 @@
+# IBM-MD simulated IR (Alberts et al.) for pretraining. NIST molecules (all splits) are
+# excluded by the manifest; test = a held-out 5% of IBM-MD molecules.
+defaults:
+  - base
+
+_target_: matformer.data_modules.base.SmilesDataModule
+spectrum_mode: "continuous"
+truncated_length: ${eval:'${data.spectra_length} // ${data.patch_size} * ${data.patch_size}'}
+data_path: ${paths.ir_sim_data}
+split_manifest: ${paths.splits}/ibm_md_excl_nist.parquet
+batch_size: 256
+test_verbosity: 1
+formula_tokenizer_path: ${paths.formula_tokenizer_sim}
+formula_vocab_size: 106
+augmentations: []
+use_cache: true

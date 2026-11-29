@@ -1,0 +1,10 @@
+# @package _global_
+# Dense FFN decoder with identity-Choquet fusion, lambda = 0
+defaults:
+  - override /model: transformer_vit
+  - override /model/loss@model.loss_strategy: ce
+
+model:
+  encoder_depth: 6
+  encoder_fusion:
+    method: choquet_id

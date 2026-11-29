@@ -1,0 +1,281 @@
+apiVersion: ray.io/v1
+kind: RayCluster
+metadata:
+  name: raycluster-miz-chem
+spec:
+  rayVersion: '2.30.0'
+  headGroupSpec:
+    rayStartParams:
+      dashboard-host: '0.0.0.0'
+    template:
+      spec:
+        affinity:
+          nodeAffinity:
+          # prefer a node with no GPU - soft preference
+            preferredDuringSchedulingIgnoredDuringExecution:
+            - weight: 100
+              preference:
+                matchExpressions:
+                - key: feature.node.kubernetes.io/pci-10de.present
+                  operator: NotIn
+                  values: ["true"]
+        containers:
+        - name: ray-head
+          env:
+            - name: WANDB_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: ethan-wandb-auth
+                  key: WANDB_API_KEY
+            - name: OPENAI_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: ethan-openai-auth
+                  key: OPENAI_API_KEY
+            - name: AWS_ACCESS_KEY_ID
+              valueFrom:
+                secretKeyRef:
+                  name: ethan-aws-auth
+                  key: AWS_ACCESS_KEY_ID
+            - name: AWS_SECRET_ACCESS_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: ethan-aws-auth
+                  key: AWS_SECRET_ACCESS_KEY
+            - name: HF_TOKEN
+              valueFrom:
+                secretKeyRef:
+                  name: ethan-hf-token-secret
+                  key: HF_TOKEN
+          image: docker.io/kovaleskilab/ml-uv:smiles
+          resources:
+            limits: { cpu: "2", memory: "8G", ephemeral-storage: "5Gi" }
+            requests: { cpu: "2", memory: "8G", ephemeral-storage: "5Gi" }
+          startupProbe:
+            tcpSocket: { port: 8265 }
+            failureThreshold: 30
+            periodSeconds: 10
+          livenessProbe:
+            tcpSocket: { port: 8265 }
+          readinessProbe:
+            tcpSocket: { port: 8265 }
+  workerGroupSpecs:
+  - replicas: 1
+    minReplicas: 1
+    maxReplicas: 1
+    groupName: gpu-group
+    rayStartParams:
+      # Expose a custom resource so DataProvider actors can be pinned to this
+      # node (where the data PVC is mounted) without consuming any GPU budget.
+      resources: '"{\"data_worker\": 1}"'
+    template:
+      metadata:
+        annotations:
+          ray.io/init-container-image: "busybox:latest"
+      spec:
+        tolerations:
+        - key: "nautilus.io/regional"
+          operator: "Exists"
+          effect: "NoSchedule"
+        - key: "nautilus.io/testing"
+          operator: "Exists"
+          effect: "NoSchedule"
+        - key: "nvidia.com/gpu"
+          operator: "Exists"
+          effect: "NoSchedule"
+        affinity:
+          nodeAffinity:
+            #requiredDuringSchedulingIgnoredDuringExecution:
+              #nodeSelectorTerms:
+              #- matchExpressions:
+                #- key: nvidia.com/gpu.product
+                  #operator: In
+                  #values: 
+                    #- "NVIDIA-A100-SXM4-80GB"
+                    #- "NVIDIA-RTX-A6000"
+                    #- "NVIDIA-GeForce-RTX-3090"
+                    #- "NVIDIA-L40"
+                    #- "NVIDIA-A10"
+                    #- "NVIDIA-GeForce-RTX-1080-Ti"
+
+            # 2. SOFT CONSTRAINT: Try to get close to Mizzou if possible
+            preferredDuringSchedulingIgnoredDuringExecution:
+            - weight: 10
+              preference:
+                matchExpressions:
+                - key: topology.kubernetes.io/zone
+                  operator: In
+                  values: ["mizzou", "ksu", "unl"]
+            - weight: 5
+              preference:
+                matchExpressions:
+                - key: topology.kubernetes.io/zone
+                  operator: In
+                  values: ["mizzou", "ksu", "unl"]
+        containers:
+        - name: ray-worker
+          env:
+            - name: WANDB_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: ethan-wandb-auth
+                  key: WANDB_API_KEY
+            - name: OPENAI_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: ethan-openai-auth
+                  key: OPENAI_API_KEY
+            - name: AWS_ACCESS_KEY_ID
+              valueFrom:
+                secretKeyRef:
+                  name: ethan-aws-auth
+                  key: AWS_ACCESS_KEY_ID
+            - name: AWS_SECRET_ACCESS_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: ethan-aws-auth
+                  key: AWS_SECRET_ACCESS_KEY
+            - name: HF_TOKEN
+              valueFrom:
+                secretKeyRef:
+                  name: ethan-hf-token-secret
+                  key: HF_TOKEN
+          image: docker.io/kovaleskilab/ml-uv:smiles
+          volumeMounts:
+          - name: data-storage
+            mountPath: /app/data
+          - name: results-storage
+            mountPath: /app/results
+          resources:
+            limits: { cpu: "20", memory: "150Gi", nvidia.com/a100: "1", ephemeral-storage: "40Gi" }
+            requests: { cpu: "20", memory: "150Gi", nvidia.com/a100: "1", ephemeral-storage: "40Gi" }
+          startupProbe:
+            tcpSocket: { port: 8080 }
+            initialDelaySeconds: 15
+            periodSeconds: 5
+            failureThreshold: 20
+          livenessProbe:
+            tcpSocket: { port: 8080 }
+            initialDelaySeconds: 30
+            periodSeconds: 10
+          readinessProbe:
+            httpGet:
+              path: /healthz
+              port: 8080
+            initialDelaySeconds: 30
+            periodSeconds: 15
+            failureThreshold: 5
+        volumes:
+        - name: data-storage
+          persistentVolumeClaim:
+            claimName: smiles-data
+        - name: results-storage
+          persistentVolumeClaim:
+            claimName: smiles-results
+  - replicas: 1
+    minReplicas: 1
+    maxReplicas: 1
+    groupName: gpu-group-b
+    rayStartParams:
+      # second A100
+      resources: '"{\"gpu_b\": 1}"'
+    template:
+      metadata:
+        annotations:
+          ray.io/init-container-image: "busybox:latest"
+      spec:
+        tolerations:
+        - key: "nautilus.io/regional"
+          operator: "Exists"
+          effect: "NoSchedule"
+        - key: "nautilus.io/testing"
+          operator: "Exists"
+          effect: "NoSchedule"
+        - key: "nvidia.com/gpu"
+          operator: "Exists"
+          effect: "NoSchedule"
+        affinity:
+          nodeAffinity:
+            #requiredDuringSchedulingIgnoredDuringExecution:
+              #nodeSelectorTerms:
+              #- matchExpressions:
+                #- key: nvidia.com/gpu.product
+                  #operator: In
+                  #values: 
+                    #- "NVIDIA-A100-SXM4-80GB"
+                    #- "NVIDIA-RTX-A6000"
+                    #- "NVIDIA-GeForce-RTX-3090"
+                    #- "NVIDIA-L40"
+                    #- "NVIDIA-A10"
+                    #- "NVIDIA-GeForce-RTX-1080-Ti"
+
+            # 2. SOFT CONSTRAINT: Try to get close to Mizzou if possible
+            preferredDuringSchedulingIgnoredDuringExecution:
+            - weight: 10
+              preference:
+                matchExpressions:
+                - key: topology.kubernetes.io/zone
+                  operator: In
+                  values: ["mizzou", "ksu", "unl"]
+            - weight: 5
+              preference:
+                matchExpressions:
+                - key: topology.kubernetes.io/zone
+                  operator: In
+                  values: ["mizzou", "ksu", "unl"]
+        containers:
+        - name: ray-worker
+          env:
+            - name: WANDB_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: ethan-wandb-auth
+                  key: WANDB_API_KEY
+            - name: OPENAI_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: ethan-openai-auth
+                  key: OPENAI_API_KEY
+            - name: AWS_ACCESS_KEY_ID
+              valueFrom:
+                secretKeyRef:
+                  name: ethan-aws-auth
+                  key: AWS_ACCESS_KEY_ID
+            - name: AWS_SECRET_ACCESS_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: ethan-aws-auth
+                  key: AWS_SECRET_ACCESS_KEY
+            - name: HF_TOKEN
+              valueFrom:
+                secretKeyRef:
+                  name: ethan-hf-token-secret
+                  key: HF_TOKEN
+          image: docker.io/kovaleskilab/ml-uv:smiles
+          volumeMounts:
+          - name: data-storage
+            mountPath: /app/data
+          resources:
+            limits: { cpu: "20", memory: "150Gi", nvidia.com/a100: "1", ephemeral-storage: "40Gi" }
+            requests: { cpu: "20", memory: "150Gi", nvidia.com/a100: "1", ephemeral-storage: "40Gi" }
+          startupProbe:
+            tcpSocket: { port: 8080 }
+            initialDelaySeconds: 15
+            periodSeconds: 5
+            failureThreshold: 20
+          livenessProbe:
+            tcpSocket: { port: 8080 }
+            initialDelaySeconds: 30
+            periodSeconds: 10
+          readinessProbe:
+            httpGet:
+              path: /healthz
+              port: 8080
+            initialDelaySeconds: 30
+            periodSeconds: 15
+            failureThreshold: 5
+        volumes:
+        - name: data-storage
+          persistentVolumeClaim:
+            claimName: smiles-data
+        # no smiles-results: it is ReadWriteOnce (rbd) and already attached to gpu-group's pod

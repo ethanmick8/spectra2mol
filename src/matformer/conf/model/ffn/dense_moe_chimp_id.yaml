@@ -1,0 +1,10 @@
+# Dense 8/8, params-matched (8 x d_model/2 = one 4*d_model FFN); identity-indexed
+# 2-additive Choquet: criteria are the named experts, so interaction coefficients
+# describe specific expert pairs.
+_target_: matformer.models.components.moe.MoEBlock
+d_model: ${model.d_model}
+d_ffn: ${eval:'${model.d_model} // 2'}
+num_experts: 8
+top_k: 8
+expert_logic: chimp_id
+homogeneous: True

@@ -1,0 +1,105 @@
+_target_: pytorch_lightning.Trainer
+
+accelerator: auto
+devices: auto
+max_epochs: 200 # safety cap only: runs stop on convergence (EarlyStopping); see ConvergenceLogger
+precision: "16-mixed" # "32"
+gradient_clip_val: 1.0  # prevents fp16 overflow at Noam warmup peak; safe for all variants
+log_every_n_steps: 100
+
+#logger: False
+logger: ${logger}
+
+# --- Callbacks Configuration ---
+callbacks:
+  # 1. Model Checkpointing
+  # first ModelCheckpoint = the evaluated / fine-tuned-from checkpoint (test ckpt_path="best", best-model.ckpt)
+  - _target_: pytorch_lightning.callbacks.ModelCheckpoint
+    monitor: ${model.checkpoint_metric} # greedy val Top-1 by default; the test set is never used for selection
+    mode: ${model.checkpoint_mode}
+    save_top_k: 1
+    save_last: False
+    #every_n_epochs: 3 #5 #10
+    dirpath: ${paths.checkpoints}
+    filename: "best-model"
+    auto_insert_metric_name: False
+  # 1b. (removed 2026-11-18) best-loss.ckpt on the val generation loss: never loaded, 0.5 GB per run on a
+  #     full PVC. The best-loss epoch is still recorded by ConvergenceLogger (convergence/best_loss_epoch).
+
+  # 2. Early Stopping, on the checkpoint metric (val loss bottoms out epochs before Top-1 peaks)
+  - _target_: pytorch_lightning.callbacks.EarlyStopping
+    monitor: ${model.checkpoint_metric}
+    mode: ${model.checkpoint_mode}
+    patience: 10 # epochs; > 2 LR halvings of the plateau scheduler (patience 3)
+    min_delta: ${model.early_stopping_min_delta}
+
+  # 2b. Convergence record (stopping reason, best epoch, final LR) in the run summary
+  - _target_: matformer.utils.callbacks.convergence.ConvergenceLogger
+    monitor: ${model.checkpoint_metric}
+    mode: ${model.checkpoint_mode}
+    loss_monitor: ${model.selection_metric}
+
+  # 2c. Wall-clock / memory profile (timing/* in the run summary)
+  - _target_: matformer.utils.callbacks.timing.TimingLogger
+
+  # 3. Learning Rate Monitoring
+  - _target_: pytorch_lightning.callbacks.LearningRateMonitor
+    logging_interval: "step"
+
+  # 4. (Custom) Smiles Pred Loggers
+  #- _target_: matformer.utils.callbacks.validation.ValSmilesLogger
+  #  draw_structures: False
+  - _target_: matformer.utils.callbacks.testing.TestSmilesLogger
+    predictions_dir: ${paths.predictions} # per-sample predictions for scripts/eval
+    draw_structures: False
+    verbosity: ${data.test_verbosity}
+    umap_table: False
+    conformal: False
+    alpha: 0.5
+    fragment_analysis: True
+    mcs: False
+    narrowing: False #True
+    narrowing_ref_path: "/app/data/smiles_ir/pubchem_ref_100k"
+    embedding_umap: True
+    rag_enabled: False          # set True to activate retrieval-augmented memory injection
+    rag_index_path: null        # pre-built CoCa index .npz; null = build from train set
+    rag_k: 10                   # number of retrieved neighbours to inject into memory
+    rag_rerank_weight: 0.0      # > 0 re-ranks beams by Tanimoto to retrieved mols
+    rag_coca_weight: 0.0       # > 0 re-ranks beams by CoCa cosine sim (no index needed)
+    # CoCa large-gallery retrieval: rank each true SMILES against an external
+    # distractor corpus (e.g. PubChem) in addition to the in-test set. Logs
+    # coca/retrieval_r{1,5,10}_corpus. Gallery latents are checkpoint-specific,
+    # so they are (re)built at test start from the current model.
+    coca_gallery_index_path: null   # prebuilt CoCa gallery .npz (CocaRetrieverIndex.save_npz)
+    coca_gallery_smiles_path: null  # raw SMILES / CID-SMILES file; encoded through the model at test start
+    coca_gallery_max: 100000        # cap on distractor corpus size
+  #- _target_: matformer.utils.callbacks.validation.MoERoutingLogger
+  #  num_experts: ${model.decoder_layer.num_experts}
+  #  log_every_n_epochs: 3
+
+  # Periodic top-K generation eval during training (runs beam search on a val subset every N epochs).
+  # Logs val/periodic/top1 and val/periodic/top10. Expensive — tune max_samples to control cost.
+  #- _target_: matformer.utils.callbacks.validation.PeriodicTopKCallback
+  #  every_n_epochs: 5
+  #  max_samples: 256
+
+  # MoE expert behavior analysis (test-only; no-op during training/validation).
+  # Produces: expert×FG attribution heatmaps, expert output UMAP, routing entropy/Gini
+  # per layer, expert cosine similarity matrices, and aggregation parameter plots
+  # (LOSN rank weights or Chimp 2-additive capacities depending on expert_logic).
+  #
+  # max_umap_tokens: how many token positions to store outputs for UMAP.
+  #   Each token costs top_k * d_model float32 values. 4000 ≈ 80 MB for K=8, D=512.
+  # umap_layer_idx:  which decoder MoE layer to use for UMAP (-1 = last decoder layer).
+  # token_offset:    set to 1 if tokenizer prepends a BOS token to the generated sequence.
+  - _target_: matformer.utils.callbacks.moe_analysis.MoETestAnalyzer
+    max_umap_tokens: 4000
+    umap_layer_idx: -1
+    token_offset: 0
+
+  # Spectral attention / pool-weight / layer-gate visualisations (test-only).
+  # Produces up to 5 W&B plots showing how each CoCa pooling method weights
+  # the spectrum and how the FuzzyEncoderFusion gate distributes across layers.
+  # n_batches: number of test batches to accumulate before averaging (more = smoother).
+  - _target_: matformer.utils.callbacks.spectral_analysis.SpectralAnalysisLogger
+    n_batches: 20

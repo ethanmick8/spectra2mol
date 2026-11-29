@@ -1,0 +1,50 @@
+{
+  "name": "ibm_md_excl_nist",
+  "created": "2026-10-26T19:28:54+00:00",
+  "source": {
+    "path": "/app/data/smiles_ir/IR_sim_data_isolated.parquet",
+    "rows": 633748,
+    "size_bytes": 10554290237,
+    "note": "built from an exact copy (NIST) or a column extract (smiles/flag, same row order)"
+  },
+  "settings": {
+    "data": "/app/data/smiles_ir/IR_sim_data_isolated.parquet",
+    "name": "ibm_md_excl_nist",
+    "scheme": "random",
+    "fractions": [
+      0.9,
+      0.05,
+      0.05
+    ],
+    "seed": 42,
+    "key_mode": "inchikey_nostereo",
+    "exclude": [
+      "/app/data/smiles_ir/splits/nist_random.parquet"
+    ],
+    "exclude_flag": [],
+    "multi_spectra": "first"
+  },
+  "flow": {
+    "rows": 633748,
+    "unique_molecules": 633585,
+    "excluded_rows_by_reason": {
+      "duplicate": 163,
+      "overlap:nist_random": 3
+    },
+    "rows_by_split": {
+      "train": 570224,
+      "val": 31679,
+      "test": 31679
+    },
+    "molecules_by_split": {
+      "train": 570224,
+      "val": 31679,
+      "test": 31679
+    },
+    "groups_by_split": {
+      "train": 570224,
+      "val": 31679,
+      "test": 31679
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "qm9s_excl_nist",
+  "created": "2026-10-26T19:29:00+00:00",
+  "source": {
+    "path": "/app/data/smiles_ir/IR_qm9s_data.parquet",
+    "rows": 129817,
+    "size_bytes": 1819719886,
+    "note": "built from an exact copy (NIST) or a column extract (smiles/flag, same row order)"
+  },
+  "settings": {
+    "data": "/app/data/smiles_ir/IR_qm9s_data.parquet",
+    "name": "qm9s_excl_nist",
+    "scheme": "random",
+    "fractions": [
+      0.8,
+      0.1,
+      0.1
+    ],
+    "seed": 42,
+    "key_mode": "inchikey_nostereo",
+    "exclude": [
+      "/app/data/smiles_ir/splits/nist_random.parquet"
+    ],
+    "exclude_flag": [
+      -1
+    ],
+    "multi_spectra": "first"
+  },
+  "flow": {
+    "rows": 129817,
+    "unique_molecules": 125817,
+    "excluded_rows_by_reason": {
+      "duplicate": 3907,
+      "flag": 2376,
+      "overlap:nist_random": 734
+    },
+    "rows_by_split": {
+      "train": 98240,
+      "val": 12280,
+      "test": 12280
+    },
+    "molecules_by_split": {
+      "train": 98240,
+      "val": 12280,
+      "test": 12280
+    },
+    "groups_by_split": {
+      "train": 98240,
+      "val": 12280,
+      "test": 12280
+    }
+  }
+}

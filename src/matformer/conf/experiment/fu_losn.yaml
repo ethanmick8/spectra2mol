@@ -1,0 +1,14 @@
+# @package _global_
+# Fusion operator: induced LOSN over the 6 encoder layers, fMoE decoder, lambda = 1 (depth screen, ESI)
+defaults:
+  - override /model: transformer_vit
+  - override /model/ffn@model.decoder_layer.feed_forward: dense_moe_losn
+
+model:
+  encoder_depth: 6
+  encoder_fusion:
+    method: losn
+  decoder_layer:
+    feed_forward:                   # dense MoE: 8 experts x D/2, all active, induced LOSN
+      gate_scale: false
+      l2_rank: true

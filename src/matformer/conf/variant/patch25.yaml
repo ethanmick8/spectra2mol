@@ -1,0 +1,4 @@
+# @package _global_
+# Patch width 25 points (69 patches) instead of 75
+data:
+  patch_size: 25

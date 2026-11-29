@@ -1,0 +1,45 @@
+# Root config. The paper's models are composed from experiment presets:
+#   python -m matformer.main +experiment=<arm> +stage=<pretrain|ibm_test|finetune|scratch> seed=<1|2|3>
+# (conf/experiment/*.yaml, conf/stage/*.yaml; `python -m matformer.paper plan` prints every command).
+defaults:
+  - base_config
+  - model: transformer_vit
+  - data: nist
+  - trainer: default
+  - logger: wandb
+  - samples: default
+  - _self_
+
+hydra:
+  run:
+    dir: ${paths.outputs}/hydra/${now:%Y-%m-%d}/${now:%H-%M-%S}
+
+# --- Global Configuration ---
+project_name: "smiles-revision-main"  # W&B project (WANDB_MODE=offline needs no account)
+run_name: "run"
+mode: train
+version: "1.0.0"
+matmul_precision: "high"
+seed: 42
+debug: False
+freeze_encoder_initially: False
+gpu_fraction: 1.0     # GPU share requested per run; < 1 lets runs share the GPU (e.g. 0.25 = four at once)
+ray_address: auto     # auto: running Ray cluster; local: private single-node instance (no cluster)
+analysis_level: full  # full: all test-time analyses/figures; core: metrics + prediction export only
+
+# --- Single source of truth: paths (root from $MATFORMER_ROOT, default /app as in the Docker image) ---
+paths:
+  project_root: ${oc.env:MATFORMER_ROOT,/app}
+  results: "${paths.project_root}/results"
+  splits: "${paths.project_root}/data/smiles_ir/splits"       # manifests from scripts/data/make_splits.py
+  outputs: "${paths.project_root}/data/outputs"
+  checkpoints: "${paths.outputs}/checkpoints"                  # per-run subdirs (W&B run id)
+  predictions: "${paths.outputs}/predictions"                  # per-run test predictions + metrics
+  data_cache: "${paths.outputs}/data_cache"                    # preprocessed dataset cache
+  legacy_checkpoints: null                                     # extra read-only checkpoint root (optional)
+  ir_exp_data_high_res: "${paths.project_root}/data/smiles_ir/IR_exp_data_filtered_v2.parquet"  # NIST
+  ir_sim_data: "${paths.project_root}/data/smiles_ir/IR_sim_data_isolated.parquet"             # IBM-MD
+  ape_vocab: "${paths.project_root}/data/smiles_ir/vocab_ape_pubchem100k.json"  # unused by the paper models
+  ma_tokenizer: ${asset:tokenizers/smiles}               # SMILES tokenizer (47 tokens; src/matformer/assets)
+  formula_tokenizer_sim: ${asset:tokenizers/formula_sim}  # formula tokens of IBM-MD (106)
+  formula_tokenizer_exp: ${asset:tokenizers/formula_exp}  # formula tokens of NIST (65; unused by the paper models)

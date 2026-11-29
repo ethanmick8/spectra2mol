@@ -1,0 +1,13 @@
+# @package _global_
+# Plain backbone (dense FFN, no fusion, lambda = 0) with learned absolute positions instead of RoPE
+defaults:
+  - override /model: transformer_vit
+  - override /model/loss@model.loss_strategy: ce
+
+model:
+  encoder_depth: 6
+  encoder_fusion: null              # decoder reads the last encoder layer only
+  encoder_layer:
+    pos_enc: learned
+  decoder_layer:
+    pos_enc: learned

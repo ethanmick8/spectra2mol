@@ -1,0 +1,9 @@
+# [ablation] Dense MoE (all 8 experts active), params-matched to dense baseline.
+# d_ffn/expert = D/2 → Total = Activated = 8D².  Aggregation: Choquet-2Additive.
+_target_: matformer.models.components.moe.MoEBlock
+d_model: ${model.d_model}
+d_ffn: ${eval:'${model.d_model} // 2'}
+num_experts: 8
+top_k: 8
+expert_logic: chimp
+homogeneous: True

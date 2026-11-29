@@ -1,0 +1,4 @@
+# @package _global_
+# Bemis-Murcko scaffold split of NIST instead of the random split
+data:
+  split_manifest: ${paths.splits}/nist_scaffold.parquet

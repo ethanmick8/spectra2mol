@@ -1,0 +1,12 @@
+# Train to convergence: after `model.lr_warmup` linear warm-up steps the LR is constant
+# until val/gen_loss stops improving, then halved (patience in epochs). EarlyStopping
+# (trainer config, same metric, longer patience) ends the run once halving no longer helps;
+# max_epochs is only a safety cap. The best-val checkpoint is the one evaluated.
+_target_: torch.optim.lr_scheduler.ReduceLROnPlateau
+_partial_: True
+mode: min
+factor: 0.5
+patience: 3          # epochs without improvement before halving the LR
+threshold: 1.e-3     # relative improvement that counts
+threshold_mode: rel
+min_lr: 1.e-6

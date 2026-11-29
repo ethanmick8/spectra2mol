@@ -1,0 +1,69 @@
+[build-system]
+requires = ["setuptools>=64.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "matformer"
+version = "1.0.0"
+description = "Formula-free molecular structure elucidation from IR spectra: fuzzy encoder layer fusion and fMoE decoders (code of the paper)"
+authors = [
+    {name = "Ethan Mick", email = "ethanmick741@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.10"
+# The exact environment of the paper's runs is requirements.txt (the cluster image, see Dockerfile).
+dependencies = [
+    "torch>=2.7.1,<3",
+    "pytorch-lightning>=2.5.1,<3",
+    "hydra-core>=1.3.2,<2",
+    "transformers>=4.52.4,<5",
+    "tokenizers>=0.21",
+    "datasets",
+    "wandb>=0.22.3",
+    "ray[default]>=2.53.0",
+    "rdkit>=2025.3.3",
+    "numpy>=2.2",
+    "pandas>=2.3",
+    "pyarrow>=19",
+    "scipy>=1.15",
+    "scikit-learn>=1.7",
+    "matplotlib>=3.10",
+    "seaborn>=0.13.2",
+    "pillow",
+    "umap-learn>=0.5.9",
+    "fvcore>=0.1.5.post20221221",
+    "torchjd>=0.8.1",
+    "tqdm",
+    "requests",
+    "regex",
+    "click",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=9.0.2", "ruff>=0.11.13"]
+counts = ["deepchem>=2.8.0"]   # data.formula_as_counts (atom-count formula features); not used by the paper models
+
+[tool.uv.sources]
+torch = [
+    { index = "pytorch-cu128" },
+]
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.setuptools.package-data]
+# This tells python to treat the .yaml files as part of the package
+"matformer" = ["conf/*.yaml", "conf/**/*.yaml", "conf/**/*.md", "assets/**/*"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["matformer*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: end-to-end runs that take minutes (deselect with -m 'not slow')"]

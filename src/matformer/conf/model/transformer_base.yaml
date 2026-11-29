@@ -1,0 +1,359 @@
+defaults:
+  - loss@loss_strategy: coca # options: ce | coca
+  - scheduler@lr_scheduler: plateau # plateau (to convergence) | onecycle (fixed budget)
+  # Feed-forward block per layer. Swap the option to change FFN type, e.g.
+  #   python main.py model/ffn@model.decoder_layer.feed_forward=moe
+  - ffn@encoder_layer.feed_forward: standard # standard | glu | moe
+  - ffn@decoder_layer.feed_forward: standard # standard | glu | moe
+
+# Tell Hydra not to recursively instantiate sub-configs.
+# BaseSmilesTransformer.__init__ handles instantiation of all components
+# internally via the isinstance(tokenizer, DictConfig) branch.
+# This is required when aux_heads entries contain _target_ keys, because
+# Hydra cannot store instantiated nn.Module objects back into OmegaConf containers.
+_recursive_: false
+
+# Parameters
+
+d_model: 512
+num_heads: 8
+encoder_depth: 3 #4
+decoder_depth: 4
+
+# Model Components
+
+# Positional encoding. The per-layer attention strategy is selected by
+# encoder_layer.pos_enc / decoder_layer.pos_enc (rope | sin | learned); these
+# tune the absolute-PE variants and are ignored under rope (no input encoding).
+pos_max_len: 5000 # max positions for the sin/learned input encoding
+pos_dropout: 0.0  # dropout on the absolute input encoding
+
+smiles_embedding:
+  _target_: torch.nn.Embedding
+  num_embeddings: ${data.smiles_vocab_size}
+  embedding_dim: ${model.d_model}
+
+# ENCODER ------------------------------
+
+encoder_layer:
+  _target_: matformer.models.components.encoder.CustomEncoderLayer
+  d_model: ${model.d_model}
+  nhead: ${model.num_heads}
+  dropout: 0.05
+  batch_first: True
+  max_seq_len: ${data.max_smiles_len}
+  pos_enc: rope # rope | sin | learned
+  # feed_forward injected by the `ffn@encoder_layer.feed_forward` default above.
+
+# Built as a factory: Model calls it with (encoder_layer, num_layers=encoder_depth),
+# so this stays partial and does not bind num_layers here.
+encoder:
+  _target_: matformer.models.components.encoder.CustomTransformerEncoder
+  _partial_: true
+  return_all_layers: true # (encoder_fusion requirement)
+
+# comment out to disable encoder fusion
+encoder_fusion:
+  _target_: matformer.models.components.fusion.EncoderFusion
+  d_model: ${model.d_model}
+  num_layers: ${eval:'${model.encoder_depth} + int(${model.include_embed})'} # fused sources
+  method: losn # standard | simple_mean | losn | elos | choquet | choquet_norm | choquet_id | concat
+  gate_scale: true # gate-ordered methods scale inputs by the gate so it learns
+  reg_l1: 0.01 # L1 on Choquet interaction terms (applied when fusion_reg_loss)
+  source: states # states (layer outputs) | deltas (per-layer residual updates added to the last layer; needs include_embed)
+
+# DECODER ------------------------------
+
+decoder_layer:
+  _target_: matformer.models.components.decoder.CustomDecoderLayer
+  d_model: ${model.d_model}
+  nhead: ${model.num_heads}
+  dropout: 0.1
+  batch_first: True
+  max_seq_len: ${data.max_smiles_len}
+  pos_enc: rope # rope | sin | learned
+  # feed_forward injected by the `ffn@decoder_layer.feed_forward` default above.
+
+final_output_head:
+  _target_: torch.nn.Sequential
+
+  _args_:
+    - _target_: torch.nn.Dropout
+      p: 0.15
+
+    - _target_: torch.nn.Linear
+      in_features: ${model.d_model}
+      out_features: ${data.smiles_vocab_size}
+
+# Coca CONTRASTIVE ------------------------------
+
+# Adds N spectrum-agnostic unimodal self-attention layers that encode SMILES to a CLS token,
+# then aligns that CLS with mean-pooled encoder memory via symmetric InfoNCE (both sides learned).
+# Set coca_encoder_depth: 0 to disable (default — fully backward compatible).
+coca_encoder_depth: 2
+
+# Unimodal (SMILES) encoder
+
+coca_encoder_layer:
+  _target_: torch.nn.TransformerEncoderLayer
+  d_model: ${model.d_model}
+  nhead: ${model.num_heads}
+  dim_feedforward: ${eval:'4 * ${model.d_model}'}
+  dropout: 0.1
+  batch_first: True
+  norm_first: True
+
+# Projections
+
+coca_latent_dim: 512
+
+coca_smiles_proj:
+  _target_: torch.nn.Linear
+  in_features: ${model.d_model}
+  out_features: ${model.coca_latent_dim}
+  bias: false
+
+coca_spectrum_proj:
+  _target_: torch.nn.Linear
+  in_features: ${model.d_model}
+  out_features: ${model.coca_latent_dim}
+  bias: false
+
+# Pooling
+
+coca_spectrum_pool:
+  _target_: matformer.models.components.fusion.CocaSpectrumPool
+  d_model: ${model.d_model}
+  num_heads: ${model.num_heads}
+  method: mean # mean | attention | losn | choquet
+  choquet_groups: 8 # relevant for method: choquet
+
+# GENERAL ------------------------------
+
+tokenizer: ${data.tokenizer}
+trained_vocab_path: ${paths.ape_vocab}
+
+use_differential_lr: False
+encoder_lr: 5.e-6 # set if above is True
+
+optimizer:
+  _target_: torch.optim.Adam
+  _partial_: True
+  lr: 5.e-4 #1.e-4
+  betas: [0.9, 0.999] # default
+  weight_decay: 0.0 # default
+
+# lr_scheduler: selected in the defaults list (conf/model/scheduler/)
+
+#lr_scheduler:
+#  _target_: torch.optim.lr_scheduler.CosineAnnealingWarmRestarts
+#  _partial_: True
+#  T_0: 8
+#  T_mult: 1
+#  eta_min: 1.e-6
+
+# Noam schedule (Vaswani 2017) — used by Wu et al. with warmup_steps=3000.
+# Requires paired Adam settings: lr=1.0, betas=[0.9, 0.98], eps=1e-9.
+# Peak LR ≈ d_model^(-0.5) × warmup_steps^0.5 ≈ 8e-4 at d_model=512, warmup=3000.
+# Does not require total_steps upfront; decays as 1/√step after warmup.
+#optimizer:
+#  _target_: torch.optim.Adam
+#  _partial_: True
+#  lr: 1.0
+#  betas: [0.9, 0.98]
+#  eps: 1.e-9
+#  weight_decay: 0.0
+#
+#lr_scheduler:
+#  _target_: matformer.utils.schedulers.NoamLR
+#  _partial_: True
+#  d_model: ${model.d_model}
+#  warmup_steps: 3000
+#  factor: 1.0
+
+lr_warmup: 1000 # linear warm-up, optimiser steps (from 1% of the LR); ignored by onecycle
+selection_metric: val/gen_loss # LR-plateau / HPO metric (val generation CE); best-loss.ckpt is kept on it
+val_greedy_top1: true # log greedy val Top-1 (val/top1_greedy) every epoch
+val_greedy_max_samples: 4096 # cap per epoch (fixed val order: the same molecules each time); null = all
+checkpoint_metric: val/top1_greedy # best-model.ckpt + early stopping; val/gen_loss (mode min) = old protocol
+checkpoint_mode: max
+early_stopping_min_delta: 0.0 # 1.e-3 with checkpoint_metric val/gen_loss (old protocol)
+moe_aux_loss_weight: 0.0 #0.01
+moe_diversity_loss_weight: 0.0
+aux_warmdown_epochs: 10 # linearly decay aux head weights to 0 over this many epochs (0 = constant)
+testing_sample_num: 50 # beam width; the evaluator keeps the top-10 unique valid molecules
+length_penalty_alpha: 0.7 # GNMT length penalty for the final beam ranking (0 = none)
+decode_max_len: 100 # = data.max_smiles_len
+test_attributions: false # attention + GradCAM maps at test time (Fig. 3); doubles test cost
+
+# encoder-decoder formula contribution analysis / control - 4 options
+formula_encoder: false # prepend 10 formula tokens to spectrum patches in encoder
+formula_decoder: false # irrlevant # append 10 formula tokens to encoder memory for decoder cross-attn
+formula_mask_padding: ${eval:'not ${oc.select:data.formula_as_counts,false}'} # mask formula pad tokens in the encoder (off for count vectors)
+formula_mask_memory: false # also hide them from the decoder cross-attention (off: comparability with runs before 2026-11-20)
+coca_spectrum_only: false # CoCa latent pools the spectrum patches only (skips prepended formula tokens: no formula shortcut)
+
+formula_embedding:
+  _target_: matformer.models.components.custom_embedding.FormulaEmbedding
+  d_model: ${model.d_model}
+  formula_vocab_size: ${data.formula_vocab_size}
+  pad_token_id: 0
+
+# fusion of encoder layers
+#losn, elos, choquet or lambda fuzzy (with _norm variants), standard, simple_mean, or none
+#encoder_fusion: "losn"
+fusion_reg_loss: True # adds encoder_fusion.regularization_loss() (Choquet methods only)
+capacity_lr_mult: 1.0 # LR multiplier for all 2-additive Choquet capacities (fusion, evidence)
+evidence_fg_weight: 0.0 # > 0: BCE of the first 11 evidence concepts vs functional-group labels (needs data.compute_fg_labels)
+include_embed: False # whether to include the embedding as a layer to fuse
+
+# Auxiliary prediction heads (all optional; runs only during training)
+# Each head pools the encoder memory, applies a linear projection, and computes
+# a task-specific loss that is added to the total loss weighted by `weight`.
+# Set weight: 0.0 to disable a head without removing it from the config.
+aux_heads: {}
+#  fg_classification:
+#    _target_: matformer.utils.aux_heads.FGClassificationHead
+#    d_model: ${model.d_model}
+#    weight: 0.1
+#    hidden_dim: 256        # optional — omit for a single linear layer
+    #pos_weight: null       # optional - weighting on fg imbalance
+#    pos_weight: [0.459,0.229,0.273,0.149,0.055,0.284,0.156,0.077,0.067,0.157,0.044]
+#  formula_regression:
+#    _target_: matformer.utils.aux_heads.FormulaRegressionHead
+#    d_model: ${model.d_model}
+#    weight: 0.1
+#  isomer_contrastive:
+#    _target_: matformer.utils.aux_heads.IsomerContrastiveHead
+#    d_model: ${model.d_model}
+#    weight: 0.05
+#    margin: 0.3
+
+# Fingerprint alignment head (Morgan ECFP InfoNCE contrastive loss):
+# Aligns encoder latent with a learned projection of Morgan fingerprints.
+# Fingerprints encode molecular substructure — functional groups, connectivity —
+# the same information the decoder must reconstruct. Requires no extra labels;
+# fingerprints are precomputed in the data pipeline (batch[4]) from training SMILES.
+# Returns zero loss gracefully on val/test batches (no fingerprints there).
+#
+#aux_heads:
+#  fp_predict:
+#        _target_: matformer.utils.aux_heads.FingerprintPredictionHead
+#        d_model: ${model.d_model}
+#        fp_bits: 2048
+#        weight: 0.03
+#  fp_align:
+#    _target_: matformer.utils.aux_heads.FingerprintAlignmentHead
+#    d_model: ${model.d_model}
+#    fp_bits: 2048
+#    weight: 0.1
+#    temperature: 0.07
+
+# Formula alignment head (requires formula tokenization — batch[2] = token IDs):
+# Pushes encoder to produce IR embeddings that align (cosine similarity) with
+# a formula token embedding. The formula embedding is internal to the head and
+# discarded at inference — no formula input reaches the encoder or decoder.
+#
+#aux_heads:
+#  formula_align:
+#    _target_: matformer.utils.aux_heads.FormulaAlignmentHead
+#    d_model: ${model.d_model}
+#    formula_vocab_size: ${data.formula_vocab_size}
+#    pad_token_id: 0
+#    weight: 0.1 #0.8
+    # contrastive: false # old align
+
+# Legacy atom-count heads (only valid when batch[2] = atom count vectors [B, 10],
+# i.e. when formula tokenization is NOT active — will raise AssertionError otherwise):
+#
+#aux_heads:
+#  atom_count:
+#    _target_: matformer.utils.aux_heads.AtomCountHead
+#    d_model: ${model.d_model}
+#    max_formula_len: 10
+#    weight: 0.5
+
+# Formula regression head — predicts atom counts [H,C,O,N,S,P,F,Cl,Br,I] from pooled
+# encoder output via MSE regression.  Requires batch[2] = atom count vectors [B,10].
+# IMPORTANT: name this head exactly 'formula_regression' to activate beam reranking
+# at inference — _rerank_by_formula() looks for that key in self.aux_heads.
+#
+#aux_heads:
+#  formula_regression:
+#    _target_: matformer.utils.aux_heads.FormulaRegressionHead
+#    d_model: ${model.d_model}
+#    weight: 0.1
+
+# Isomer contrastive head — pushes apart encoder representations of constitutional
+# isomers (same molecular formula, different structure) that happen to land in the
+# same batch.  Requires no extra labels; uses batch[2] for formula comparison.
+# Works with both batch[2] formats ([B,10] counts or [B,L] token IDs).
+# Returns zero loss gracefully when no same-formula pairs exist in the batch.
+#
+# Tip: combine with formula_regression for maximum benefit — formula_regression
+# teaches the encoder what the formula is; isomer_contrastive teaches it to go
+# beyond the formula and encode structural differences.
+#
+#aux_heads:
+#  formula_regression:
+#    _target_: matformer.utils.aux_heads.FormulaRegressionHead
+#    d_model: ${model.d_model}
+#    weight: 0.1
+#  isomer_contrastive:
+#    _target_: matformer.utils.aux_heads.IsomerContrastiveHead
+#    d_model: ${model.d_model}
+#    weight: 0.05
+#    margin: 0.3  # push isomer cos-sim below this threshold
+
+# Decoder-side formula alignment head (uses decoder hidden states instead of encoder memory).
+# Pools decoder output [B, L, d_model] → mean → [B, d_model], then aligns with formula embedding.
+# Requires formula tokenization — batch[2] = token IDs [B, max_formula_len].
+#
+#decoder_aux_heads: {} 
+#decoder_aux_heads:
+#  dec_fp:
+#      _target_: matformer.utils.aux_heads.DecoderFingerprintHead
+#      d_model: ${model.d_model}
+#      fp_bits: 2048
+#      weight: 0.1
+#  dec_formula_align:
+#    _target_: matformer.utils.aux_heads.DecoderFormulaHead
+#    d_model: ${model.d_model}
+#    formula_vocab_size: ${data.formula_vocab_size}
+#    pad_token_id: 0
+#    weight: 0.1
+#    contrastive: true
+#    temperature: 0.1
+#  atom_presence:
+#    _target_: matformer.utils.aux_heads.AtomPresenceHead
+#    d_model: ${model.d_model}
+#    weight: 0.05
+#  unsaturation:
+#    _target_: matformer.utils.aux_heads.UnsaturationHead
+#    d_model: ${model.d_model}
+#    weight: 0.05
+#  mol_weight:
+#    _target_: matformer.utils.aux_heads.MolWeightHead
+#    d_model: ${model.d_model}
+#    weight: 0.5
+
+# Consistency loss between paired encoder/decoder aux head representations.
+# Each pair [enc_head_name, dec_head_name] computes cosine distance between their
+# L2-normalized projections and adds it to the total loss (also subject to warmdown decay).
+# Set consistency_loss_weight: 0.0 (or omit) to disable.
+consistency_loss_weight: 0.05
+consistency_pairs:
+  - [formula_align, dec_formula_align]
+
+# Choquet over spectral-band evidence (components.fusion.EvidenceChoquet): num_tokens extra memory
+# tokens from a per-concept 2-additive Choquet integral over K wavenumber bands. Off by default;
+# switch on with model.evidence_choquet.enabled=true (additive=true: the no-interaction control).
+evidence_choquet:
+  enabled: false
+  _target_: matformer.models.components.fusion.EvidenceChoquet
+  d_model: ${model.d_model}
+  num_bands: 8
+  num_concepts: 64
+  num_tokens: 4
+  additive: false
+  init: random

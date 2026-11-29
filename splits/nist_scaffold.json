@@ -1,0 +1,47 @@
+{
+  "name": "nist_scaffold",
+  "created": "2026-10-26T19:28:42+00:00",
+  "source": {
+    "path": "/app/data/smiles_ir/IR_exp_data_filtered_v2.parquet",
+    "rows": 3994,
+    "size_bytes": 65380462,
+    "note": "built from an exact copy (NIST) or a column extract (smiles/flag, same row order)"
+  },
+  "settings": {
+    "data": "/app/data/smiles_ir/IR_exp_data_filtered_v2.parquet",
+    "name": "nist_scaffold",
+    "scheme": "scaffold",
+    "fractions": [
+      0.8,
+      0.1,
+      0.1
+    ],
+    "seed": 42,
+    "key_mode": "inchikey_nostereo",
+    "exclude": [],
+    "exclude_flag": [],
+    "multi_spectra": "first"
+  },
+  "flow": {
+    "rows": 3994,
+    "unique_molecules": 3889,
+    "excluded_rows_by_reason": {
+      "duplicate": 105
+    },
+    "rows_by_split": {
+      "train": 3129,
+      "val": 375,
+      "test": 385
+    },
+    "molecules_by_split": {
+      "train": 3129,
+      "val": 375,
+      "test": 385
+    },
+    "groups_by_split": {
+      "train": 10,
+      "val": 39,
+      "test": 279
+    }
+  }
+}

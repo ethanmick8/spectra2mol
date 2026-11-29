@@ -1,0 +1,12 @@
+# @package _global_
+# NIST test at beam width 10 of a fine-tuned (or NIST-trained) checkpoint (run_id= or ckpt_path=): the paper's
+# NIST numbers. Predictions go to a separate directory, so the fine-tune's beam-50 predictions are kept.
+defaults:
+  - override /data: nist
+
+mode: test
+analysis_level: core
+model:
+  testing_sample_num: 10
+paths:
+  predictions: ${paths.outputs}/predictions_b10

@@ -1,0 +1,9 @@
+# @package _global_
+# Dense FFN decoder, no fusion, lambda = 0 (plain backbone)
+defaults:
+  - override /model: transformer_vit
+  - override /model/loss@model.loss_strategy: ce
+
+model:
+  encoder_depth: 6
+  encoder_fusion: null              # decoder reads the last encoder layer only

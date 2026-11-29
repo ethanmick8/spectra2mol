@@ -1,0 +1,13 @@
+# [ablation] dense_moe_std with the crisp linear router replaced by the fuzzy (FCM membership)
+# router. Experts, top_k and standard aggregation are identical, so this vs dense_moe_std
+# isolates the gate. fuzzy_mode=pure drops the linear term (membership-only gate).
+defaults:
+  - dense_moe_std
+  - _self_
+
+gate_type: fuzzy
+fuzzy_mode: hybrid
+fuzzy_dim: 64
+fuzzy_m: 2.0
+fuzzy_orthogonal: true
+fuzzy_alpha_init: 1.0

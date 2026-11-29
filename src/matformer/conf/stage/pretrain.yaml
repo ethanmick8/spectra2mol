@@ -1,0 +1,13 @@
+# @package _global_
+# IBM-MD pretraining (train split; test on 8 batches, the full test is stage ibm_test)
+defaults:
+  - override /data: ibm_md
+
+mode: train
+analysis_level: core
+model:
+  testing_sample_num: 10
+data:
+  train_fraction: 1.0
+trainer:
+  limit_test_batches: 8

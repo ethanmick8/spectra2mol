@@ -1,0 +1,9 @@
+_target_: matformer.utils.losses.SingleLossManager
+name: "ce"
+loss_fn:
+  _target_: matformer.utils.losses.CrossEntropyComp
+  # token_weights: optional per-token loss multipliers (off by default: plain token-mean CE).
+  # ids MUST match the in-use tokenizer's ids. Previously used setting, enable with e.g.
+  #   model.loss_strategy.loss_fn.token_weights='{16: 3.0, 18: 3.5, 25: 3.0, 12: 1.5, 13: 1.5}'
+  #   (16 Cl, 18 S, 25 s, 12 N, 13 n)
+  token_weights: null

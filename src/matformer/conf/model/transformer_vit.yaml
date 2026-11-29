@@ -1,0 +1,11 @@
+defaults:
+  - transformer_base   # inherit shared model config
+  - patching@patch_embedding: linear  # options: linear | intra_patch | swin
+
+_target_: matformer.models.transformer_vit.SmilesViT
+
+patch_size: ${data.patch_size}
+use_cls_token: false #true  # prepend learnable CLS token; its output is used by aux heads instead of mean-pool
+
+#encoder_layer:
+#  max_seq_len: ${eval:'${data.spectra_length} // ${data.patch_size} + 1'}  # encoder sees N_patches, not max_smiles_len
