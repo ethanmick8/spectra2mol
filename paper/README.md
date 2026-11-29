@@ -62,6 +62,6 @@ the released ones (`--ledger ledger.csv`, default; `<dir>` = the archived `outpu
   run for each test instead.
 - **Beam-10 NIST tests** of our runs were re-decodes of the fine-tuned checkpoints with W&B disabled
   (`provenance/beam10_redecode_jobs.json`); the headline arm's were decoded on a workstation from the same
-  checkpoints (`location=local` in the ledger).
+  checkpoints (`predictions_b10_workstation/` in the archive).
 - **Screens** ran in the W&B project `smiles-revision-screen`; where a screen run was repeated, the ledger takes the
   latest finished run (the repeats gave identical results).

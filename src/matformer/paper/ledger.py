@@ -23,8 +23,8 @@ PROJECT = "ethanmick-research/smiles-revision-main"
 FIELDS = ["job", "arm", "stage", "variant", "seed", "queue_job", "wandb_project", "run_id", "checkpoint",
           "predictions", "location", "logged_top1", "logged_top5", "logged_top10", "note"]
 
-# beam-10 NIST decodes of the headline arm: made locally from its checkpoints (results/rerank_tta/beam10)
-LOCAL_B10 = {"full_cw01": "results/fragments/inputs/{rid}/test_predictions.parquet"}
+# beam-10 NIST decodes of the headline arm: made on a workstation from its checkpoints, archived under this path
+LOCAL_B10 = {"full_cw01": "predictions_b10_workstation/{rid}/test_predictions.parquet"}
 # baseline prediction files under the outputs root, by (baseline, seed): (IBM-MD, NIST)
 MMA = "mma/results/full_spec{sfx}/predictions-{split}-b10.parquet"
 BASE_FILES = {
@@ -97,7 +97,7 @@ def build() -> list[dict]:
             elif qarm in LOCAL_B10 and not variant:
                 rows.append(dict(job=b10, arm=arm, stage="nist_test", variant="", seed=seed[1:], queue_job=qjid,
                                  wandb_project="", run_id=rid, checkpoint="",
-                                 predictions=LOCAL_B10[qarm].format(rid=rid), location="local",
+                                 predictions=LOCAL_B10[qarm].format(rid=rid), location="archive",
                                  note="beam-10 decode of the fine-tuned checkpoint on a workstation"))
     # ESI screens (W&B project smiles-revision-screen; run names screen<stage>_<arm>_s<seed>, latest finished run)
     screens = json.load(open(os.path.join(PROV, "screen_runs.json")))
