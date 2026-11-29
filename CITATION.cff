@@ -1,0 +1,34 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: >-
+  spectra2mol: code for Data Fusion and Contrastive
+  Alignment for Unconstrained IR Molecular Structure
+  Elucidation
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - given-names: Ethan J.
+    family-names: Mick
+    email: ejmcmk@missouri.edu
+    affiliation: University of Missouri
+    orcid: 'https://orcid.org/0000-0002-3982-5128'
+  - given-names: Campbell A.
+    family-names: Sweet
+    email: campbellasweet@missouri.edu
+    affiliation: University of Missouri
+    orcid: 'https://orcid.org/0009-0002-4910-820X'
+  - given-names: Matthias J.
+    family-names: Young
+    email: matthias.young@missouri.edu
+    affiliation: University of Missouri
+    orcid: 'https://orcid.org/0000-0001-7384-4333'
+  - given-names: Derek T.
+    family-names: Anderson
+    email: andersondt@missouri.edu
+    affiliation: University of Missouri
+repository-code: 'https://github.com/ethanmick8/spectra2mol'
+license: MIT
